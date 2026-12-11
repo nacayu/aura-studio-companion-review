@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+build/
+build-qt/
+dist/
+research/
+release-preview/
+release-v*/
+*-preview.zip
+.venv/
+*.spec
+# Earlier local prototypes, retained outside the shared product.
+/aura_controller.py
+/light_test.py
