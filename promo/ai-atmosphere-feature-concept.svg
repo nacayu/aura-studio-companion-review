@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2240" viewBox="0 0 1440 2240">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d19"/><stop offset=".55" stop-color="#101a30"/><stop offset="1" stop-color="#171328"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#76e0ff"/><stop offset=".55" stop-color="#9c9cff"/><stop offset="1" stop-color="#d89cff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#74dfff" stop-opacity=".5"/><stop offset="1" stop-color="#74dfff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b2942"/><stop offset="1" stop-color="#111827"/></linearGradient>
+ <clipPath id="screen"><rect x="70" y="440" width="1300" height="690" rx="36"/></clipPath>
+</defs>
+<rect width="1440" height="2240" fill="url(#bg)"/>
+<circle cx="1210" cy="240" r="380" fill="url(#glow)"/>
+<image href="../assets/aura-studio-companion.png" x="70" y="62" width="76" height="76"/>
+<text x="170" y="98" fill="#f3f7ff" font-family="Segoe UI,Microsoft YaHei UI,sans-serif" font-size="27" font-weight="700" letter-spacing="3">AI ATMOSPHERE STUDIO</text>
+<rect x="1055" y="74" width="315" height="60" rx="30" fill="#332b4e" stroke="#736293"/>
+<text x="1212" y="113" text-anchor="middle" fill="#f4ddff" font-family="Microsoft YaHei UI,sans-serif" font-size="22">交互概念 · 下一步方向</text>
+<text x="70" y="252" fill="#f7f9ff" font-family="Microsoft YaHei UI,sans-serif" font-size="88" font-weight="750">让音乐，被看见。</text>
+<text x="75" y="316" fill="#b8c5d9" font-family="Microsoft YaHei UI,sans-serif" font-size="28">从本地声音特征到可预览、可确认的灯光场景</text>
+<rect x="70" y="350" width="1300" height="66" rx="24" fill="#2b2032" stroke="#815073"/>
+<text x="104" y="393" fill="#ffd9ee" font-family="Microsoft YaHei UI,sans-serif" font-size="23">概念说明：自然语言生成、歌曲理解与节拍同步是设计方向，不代表当前版本已实现。</text>
+<rect x="70" y="440" width="1300" height="690" rx="36" fill="#e9edf5"/>
+<g clip-path="url(#screen)">
+ <image href="screenshots/02-ai-atmosphere-studio.png" x="70" y="440" width="1300" height="690" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<text x="70" y="1214" fill="#f6f8ff" font-family="Microsoft YaHei UI,sans-serif" font-size="43" font-weight="700">下一步体验提案</text>
+<text x="70" y="1260" fill="#a2b3cc" font-family="Microsoft YaHei UI,sans-serif" font-size="24">把“听见音乐”推进到“为音乐创作灯光”，每次写入音响前先给用户预览与确认。</text>
+<g font-family="Microsoft YaHei UI,sans-serif">
+ <rect x="70" y="1300" width="300" height="212" rx="28" fill="url(#panel)" stroke="#33445e"/>
+ <circle cx="112" cy="1344" r="18" fill="#70dbff"/><text x="146" y="1353" fill="#80e2ff" font-size="22" font-weight="700">已实现</text>
+ <text x="100" y="1410" fill="#f4f7ff" font-size="29" font-weight="700">本机音乐分析</text>
+ <text x="100" y="1460" fill="#b2c1d8" font-size="22">能量 / 粗略频段</text>
+ <text x="100" y="1492" fill="#8192ac" font-size="19">不做语义情绪识别</text>
+ <path d="M385 1405h58m-14-14 14 14-14 14" stroke="#8796b7" stroke-width="4" fill="none"/>
+ <rect x="465" y="1300" width="300" height="212" rx="28" fill="url(#panel)" stroke="#655276" stroke-dasharray="10 8"/>
+ <circle cx="507" cy="1344" r="18" fill="#c99cff"/><text x="541" y="1353" fill="#dfc1ff" font-size="22" font-weight="700">设计方向</text>
+ <text x="495" y="1410" fill="#f4f7ff" font-size="29" font-weight="700">AI 场景草案</text>
+ <text x="495" y="1460" fill="#b2c1d8" font-size="22">主题 / 色彩 / 步骤</text>
+ <text x="495" y="1492" fill="#8192ac" font-size="19">生成后先预览</text>
+ <path d="M780 1405h58m-14-14 14 14-14 14" stroke="#8796b7" stroke-width="4" fill="none"/>
+ <rect x="860" y="1300" width="230" height="212" rx="28" fill="url(#panel)" stroke="#655276" stroke-dasharray="10 8"/>
+ <circle cx="902" cy="1344" r="18" fill="#c99cff"/><text x="936" y="1353" fill="#dfc1ff" font-size="22" font-weight="700">设计方向</text>
+ <text x="890" y="1410" fill="#f4f7ff" font-size="29" font-weight="700">用户确认</text>
+ <text x="890" y="1460" fill="#b2c1d8" font-size="22">再应用到音响</text>
+ <text x="890" y="1492" fill="#8192ac" font-size="19">保留停止与恢复</text>
+ <path d="M1105 1405h58m-14-14 14 14-14 14" stroke="#8796b7" stroke-width="4" fill="none"/>
+ <rect x="1185" y="1300" width="185" height="212" rx="28" fill="url(#panel)" stroke="#33445e"/>
+ <circle cx="1227" cy="1344" r="18" fill="#70dbff"/><text x="1261" y="1353" fill="#80e2ff" font-size="22" font-weight="700">已实现</text>
+ <text x="1215" y="1410" fill="#f4f7ff" font-size="26" font-weight="700">MCP / BLE</text>
+ <text x="1215" y="1460" fill="#b2c1d8" font-size="21">灯光与场景</text>
+ <text x="1215" y="1492" fill="#8192ac" font-size="19">本机连接</text>
+</g>
+<text x="70" y="1605" fill="#f6f8ff" font-family="Microsoft YaHei UI,sans-serif" font-size="43" font-weight="700">当前基础能力</text>
+<g font-family="Microsoft YaHei UI,sans-serif" font-size="24">
+ <rect x="70" y="1640" width="630" height="146" rx="26" fill="#f5f7fb"/>
+ <text x="105" y="1694" fill="#1b2b45" font-size="29" font-weight="700">已在项目里</text>
+ <text x="105" y="1745" fill="#596b85">音乐能量随动 · 屏幕平均色 · 场景与计划</text>
+ <rect x="740" y="1640" width="630" height="146" rx="26" fill="#f5f7fb"/>
+ <text x="775" y="1694" fill="#1b2b45" font-size="29" font-weight="700">由 MCP 调用</text>
+ <text x="775" y="1745" fill="#596b85">查询状态 · 控灯光/EQ/待机 · 播放作品</text>
+</g>
+<rect x="70" y="1830" width="1300" height="210" rx="30" fill="#17233a" stroke="#354767"/>
+<text x="110" y="1887" fill="#8de3ff" font-family="Microsoft YaHei UI,sans-serif" font-size="26" font-weight="700">给开发者的适配入口</text>
+<text x="110" y="1940" fill="#eff5ff" font-family="Microsoft YaHei UI,sans-serif" font-size="26">Adapter Skill  →  profiles.py  →  transport.py  →  MCP / 桌面 UI  →  实机校验</text>
+<text x="110" y="1995" fill="#aabbd3" font-family="Microsoft YaHei UI,sans-serif" font-size="22">macOS 移植指南已提供；Mac 应用和以上 AI 规划能力仍待贡献者实现。</text>
+<text x="70" y="2120" fill="#91a1ba" font-family="Microsoft YaHei UI,sans-serif" font-size="20">非官方预览 · 一台 Aura Studio 5 + Windows 11 验证 · github.com/nacayu/aura-studio-companion-review</text>
+</svg>
