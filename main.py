@@ -2,9 +2,10 @@
 import asyncio
 import concurrent.futures
 import json
+import os
 import sys
 from PySide6.QtCore import Qt, QThread, Signal, QRectF, QSize
-from PySide6.QtGui import QColor, QPainter, QPen, QLinearGradient, QRadialGradient, QPainterPath, QFont
+from PySide6.QtGui import QColor, QPainter, QPen, QLinearGradient, QRadialGradient, QPainterPath, QFont, QIcon
 from PySide6.QtWidgets import (QApplication, QWidget, QMainWindow, QHBoxLayout,
     QVBoxLayout, QGridLayout, QFrame, QLabel, QPushButton, QSlider,
     QStackedWidget, QSizePolicy, QScrollArea, QBoxLayout, QColorDialog,
@@ -448,9 +449,16 @@ def check_runtime(path):
     with open(path,'w',encoding='utf-8') as output: json.dump(result,output,ensure_ascii=False)
     return 0 if all(value=='ok' for value in result.values()) else 1
 
+def asset_path(name):
+    base = getattr(sys, '_MEIPASS', os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(base, name)
+
 if __name__=='__main__':
     if len(sys.argv)==3 and sys.argv[1]=='--diagnose':
         sys.exit(asyncio.run(run_diagnostic(sys.argv[2])))
     if len(sys.argv)==3 and sys.argv[1]=='--check-runtime':
         sys.exit(check_runtime(sys.argv[2]))
-    app=QApplication(sys.argv); app.setApplicationName('Aura Studio Companion'); app.setStyleSheet(STYLE); window=MainWindow(); window.show(); sys.exit(app.exec())
+    app=QApplication(sys.argv)
+    app.setApplicationName('Aura Studio Companion')
+    app.setWindowIcon(QIcon(asset_path('assets/aura-studio-companion.png')))
+    app.setStyleSheet(STYLE); window=MainWindow(); window.show(); sys.exit(app.exec())

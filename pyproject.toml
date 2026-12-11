@@ -7,6 +7,7 @@ dependencies = ["bleak>=3.1,<4", "pyside6-essentials>=6.7,<7", "numpy>=2,<3", "s
 
 [project.optional-dependencies]
 mcp = ["mcp>=1.12,<2"]
+build = ["pyinstaller>=6,<7"]
 
 [tool.uv]
 package = false

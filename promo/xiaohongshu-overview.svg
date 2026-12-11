@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2560" viewBox="0 0 1440 2560">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d19"/><stop offset=".55" stop-color="#101a30"/><stop offset="1" stop-color="#171328"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#7ddfff" stop-opacity=".42"/><stop offset="1" stop-color="#7ddfff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#76e0ff"/><stop offset=".55" stop-color="#9c9cff"/><stop offset="1" stop-color="#d89cff"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a2840"/><stop offset="1" stop-color="#151a2b"/></linearGradient>
+ <linearGradient id="shotShade" x1="0" y1="0" x2="0" y2="1"><stop offset=".65" stop-color="#07101f" stop-opacity="0"/><stop offset="1" stop-color="#07101f" stop-opacity=".82"/></linearGradient>
+ <clipPath id="shot"><rect x="70" y="430" width="1300" height="730" rx="38"/></clipPath>
+ <filter id="shadow"><feGaussianBlur stdDeviation="25"/></filter>
+</defs>
+<rect width="1440" height="2560" fill="url(#bg)"/>
+<circle cx="1270" cy="270" r="370" fill="url(#glow)"/>
+<circle cx="80" cy="1330" r="320" fill="#5965ed" opacity=".13" filter="url(#shadow)"/>
+<circle cx="1370" cy="2160" r="340" fill="#54c5eb" opacity=".10" filter="url(#shadow)"/>
+<image href="../assets/aura-studio-companion.png" x="70" y="62" width="76" height="76"/>
+<text x="170" y="93" fill="#f3f7ff" font-family="Segoe UI,Microsoft YaHei UI,sans-serif" font-size="27" font-weight="700" letter-spacing="3">AURA STUDIO COMPANION</text>
+<text x="170" y="132" fill="#8fa1bf" font-family="Segoe UI,Microsoft YaHei UI,sans-serif" font-size="22" letter-spacing="2">WINDOWS PREVIEW · COMMUNITY PROJECT</text>
+<rect x="1085" y="75" width="285" height="60" rx="30" fill="#1b2942" stroke="#51627d"/>
+<text x="1227" y="114" text-anchor="middle" fill="#ccecff" font-family="Microsoft YaHei UI,sans-serif" font-size="23">琉璃 5 桌面控制</text>
+<text x="70" y="258" fill="#f7f9ff" font-family="Microsoft YaHei UI,sans-serif" font-size="88" font-weight="750">把琉璃 5 的光影，</text>
+<text x="70" y="356" fill="url(#accent)" font-family="Microsoft YaHei UI,sans-serif" font-size="88" font-weight="750">交给你掌控。</text>
+<text x="75" y="407" fill="#b4c0d7" font-family="Microsoft YaHei UI,sans-serif" font-size="30">灯效 · 均衡器 · AI 氛围 · Codex MCP</text>
+<rect x="70" y="430" width="1300" height="730" rx="38" fill="#e9edf5"/>
+<g clip-path="url(#shot)">
+ <image href="screenshots/01-lighting-control.png" x="70" y="430" width="1300" height="730" preserveAspectRatio="xMidYMid meet"/>
+ <rect x="70" y="430" width="1300" height="730" fill="url(#shotShade)"/>
+</g>
+<rect x="100" y="1064" width="345" height="58" rx="29" fill="#091222" fill-opacity=".86" stroke="#90a8c3" stroke-opacity=".55"/>
+<text x="272" y="1102" text-anchor="middle" fill="#eef5ff" font-family="Microsoft YaHei UI,sans-serif" font-size="24">可旋转 3D 音响 · 程序化光影</text>
+<text x="70" y="1230" fill="#f4f7ff" font-family="Microsoft YaHei UI,sans-serif" font-size="43" font-weight="700">一个桌面应用，四种控制体验</text>
+<text x="70" y="1273" fill="#96a8c5" font-family="Microsoft YaHei UI,sans-serif" font-size="24">连接后读取音响状态；支持的能力以设备固件返回为准</text>
+<g font-family="Microsoft YaHei UI,sans-serif">
+ <rect x="70" y="1310" width="630" height="166" rx="28" fill="url(#card)" stroke="#31415c"/>
+ <circle cx="123" cy="1361" r="20" fill="#6edbff"/>
+ <path d="M123 1334v-10M123 1398v-10M96 1361h-10M160 1361h-10M104 1342l-7-7M149 1387l-7-7M142 1342l7-7M97 1387l7-7" stroke="#d9f8ff" stroke-width="4" stroke-linecap="round"/>
+ <text x="168" y="1368" fill="#f4f7ff" font-size="31" font-weight="700">灯光即时控制</text>
+ <text x="104" y="1430" fill="#b4c4dc" font-size="24">六种灯效 · 颜色 · 亮度 · 动态强度 · 光区</text>
+ <rect x="740" y="1310" width="630" height="166" rx="28" fill="url(#card)" stroke="#31415c"/>
+ <path d="M793 1382v-34m21 49v-65m21 50v-35m21 54v-72" stroke="#9da4ff" stroke-width="8" stroke-linecap="round"/>
+ <text x="883" y="1368" fill="#f4f7ff" font-size="31" font-weight="700">七段均衡器</text>
+ <text x="774" y="1430" fill="#b4c4dc" font-size="24">0.5 dB 微调 · 推荐曲线 · 多配置保存</text>
+ <rect x="70" y="1495" width="630" height="166" rx="28" fill="url(#card)" stroke="#31415c"/>
+ <path d="M122 1528l8 17 19 3-14 13 3 19-16-9-17 9 4-19-14-13 19-3z" fill="#f6c87c"/>
+ <text x="168" y="1553" fill="#f4f7ff" font-size="31" font-weight="700">AI 氛围工作室</text>
+ <text x="104" y="1615" fill="#b4c4dc" font-size="24">音乐能量 · 屏幕取色 · 场景作品 · 每日计划</text>
+ <rect x="740" y="1495" width="630" height="166" rx="28" fill="url(#card)" stroke="#31415c"/>
+ <circle cx="816" cy="1551" r="27" fill="none" stroke="#95a5ff" stroke-width="5"/>
+ <path d="M804 1551h24M816 1539v24" stroke="#d2d6ff" stroke-width="4" stroke-linecap="round"/>
+ <text x="883" y="1553" fill="#f4f7ff" font-size="31" font-weight="700">Codex MCP</text>
+ <text x="774" y="1615" fill="#b4c4dc" font-size="24">查状态 · 控灯光/EQ/待机 · 复用本机连接</text>
+</g>
+<text x="70" y="1744" fill="#f4f7ff" font-family="Microsoft YaHei UI,sans-serif" font-size="43" font-weight="700">三步开始使用</text>
+<g font-family="Microsoft YaHei UI,sans-serif">
+ <rect x="70" y="1780" width="410" height="215" rx="30" fill="#f5f7fb"/>
+ <text x="108" y="1837" fill="#3a70d9" font-size="26" font-weight="700">01 / PAIR</text>
+ <text x="108" y="1890" fill="#15233a" font-size="31" font-weight="700">Windows 蓝牙配对</text>
+ <text x="108" y="1944" fill="#61708b" font-size="22">设置 → 蓝牙和设备</text>
+ <rect x="515" y="1780" width="410" height="215" rx="30" fill="#f5f7fb"/>
+ <text x="553" y="1837" fill="#3a70d9" font-size="26" font-weight="700">02 / CONNECT</text>
+ <text x="553" y="1890" fill="#15233a" font-size="31" font-weight="700">打开应用并连接</text>
+ <text x="553" y="1944" fill="#61708b" font-size="22">失败时退出手机 App，再短按蓝牙键</text>
+ <rect x="960" y="1780" width="410" height="215" rx="30" fill="#f5f7fb"/>
+ <text x="998" y="1837" fill="#3a70d9" font-size="26" font-weight="700">03 / CREATE</text>
+ <text x="998" y="1890" fill="#15233a" font-size="31" font-weight="700">调光、EQ 或场景</text>
+ <text x="998" y="1944" fill="#61708b" font-size="22">音效写入需点击「应用」</text>
+</g>
+<text x="70" y="2080" fill="#f4f7ff" font-family="Microsoft YaHei UI,sans-serif" font-size="43" font-weight="700">开发者：让其他型号也接入</text>
+<rect x="70" y="2115" width="1300" height="205" rx="30" fill="#121b2e" stroke="#30415c"/>
+<g font-family="Microsoft YaHei UI,sans-serif">
+ <text x="112" y="2170" fill="#82e0ff" font-size="26" font-weight="700">适配流程</text>
+ <text x="112" y="2220" fill="#eff5ff" font-size="26">Adapter Skill</text><text x="344" y="2220" fill="#7487a5" font-size="28">→</text>
+ <text x="390" y="2220" fill="#eff5ff" font-size="26">profiles.py</text><text x="590" y="2220" fill="#7487a5" font-size="28">→</text>
+ <text x="636" y="2220" fill="#eff5ff" font-size="26">transport.py</text><text x="856" y="2220" fill="#7487a5" font-size="28">→</text>
+ <text x="901" y="2220" fill="#eff5ff" font-size="26">UI + MCP</text><text x="1080" y="2220" fill="#7487a5" font-size="28">→</text>
+ <text x="1125" y="2220" fill="#eff5ff" font-size="26">实机读写验证</text>
+ <text x="112" y="2276" fill="#a9b8d0" font-size="23">复制 Skill → 确认身份/UUID → 实现命令与状态解析 → 做设备验证并恢复原状态</text>
+</g>
+<rect x="70" y="2350" width="1300" height="142" rx="28" fill="#10243a" stroke="#31526b"/>
+<text x="108" y="2402" fill="#9be4ff" font-family="Microsoft YaHei UI,sans-serif" font-size="25" font-weight="700">项目状态</text>
+<text x="108" y="2450" fill="#eaf3ff" font-family="Microsoft YaHei UI,sans-serif" font-size="23">一台 Aura Studio 5 + Windows 11 验证 · macOS 仅有移植指南，尚无 Mac 应用</text>
+<text x="70" y="2530" fill="#91a1ba" font-family="Microsoft YaHei UI,sans-serif" font-size="20">非官方预览 · 截图为演示参数 · 源码公开但尚未设置许可证 · github.com/nacayu/aura-studio-companion-review</text>
+</svg>
