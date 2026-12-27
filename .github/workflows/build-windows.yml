@@ -1,0 +1,24 @@
+name: Build Windows exe
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Build exe
+        run: uv run --with pyinstaller python -m PyInstaller --noconfirm --clean --onefile --windowed --name AuraStudioCompanion --hidden-import winsdk.windows.media.control main.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AuraStudioCompanion-windows
+          path: dist/AuraStudioCompanion.exe
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create ${{ github.ref_name }} dist/AuraStudioCompanion.exe --title "Aura Studio Companion ${{ github.ref_name }}" --notes "Windows preview build"
