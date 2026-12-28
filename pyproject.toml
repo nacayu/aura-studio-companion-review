@@ -1,12 +1,1 @@
-[project]
-name = "aura-studio-companion"
-version = "0.3.1"
-description = "Unofficial Windows companion for Harman Kardon Aura Studio 5"
-requires-python = ">=3.11"
-dependencies = ["bleak>=3.1,<4", "pyside6-essentials>=6.7,<7", "numpy>=2,<3", "soundcard>=0.4,<1", "winsdk>=1.0.0b10; sys_platform == 'win32'"]
-
-[project.optional-dependencies]
-mcp = ["mcp>=1.12,<2"]
-
-[tool.uv]
-package = false
+W3Byb2plY3RdCm5hbWUgPSAiYXVyYS1zdHVkaW8tY29tcGFuaW9uIgp2ZXJzaW9uID0gIjAuNC4wIgpkZXNjcmlwdGlvbiA9ICJVbm9mZmljaWFsIFdpbmRvd3MgY29tcGFuaW9uIGZvciBIYXJtYW4gS2FyZG9uIEF1cmEgU3R1ZGlvIDUiCnJlcXVpcmVzLXB5dGhvbiA9ICI+PTMuMTEiCmRlcGVuZGVuY2llcyA9IFsiYmxlYWs+PTMuMSw8NCIsICJweXNpZGU2LWVzc2VudGlhbHM+PTYuNyw8NyIsICJudW1weT49Miw8MyIsICJzb3VuZGNhcmQ+PTAuNCw8MSIsICJ3aW5zZGs+PTEuMC4wYjEwOyBzeXNfcGxhdGZvcm0gPT0gJ3dpbjMyJyIsICJweWNhdz49MjAyNTEwMjM7IHN5c19wbGF0Zm9ybSA9PSAnd2luMzInIiwgImNvbXR5cGVzPj0xLjQsPDI7IHN5c19wbGF0Zm9ybSA9PSAnd2luMzInIl0KCltwcm9qZWN0Lm9wdGlvbmFsLWRlcGVuZGVuY2llc10KbWNwID0gWyJtY3A+PTEuMTIsPDIiXQoKW3Rvb2wudXZdCnBhY2thZ2UgPSBmYWxzZQo=
