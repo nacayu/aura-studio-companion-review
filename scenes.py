@@ -1,1 +1,117 @@
-IiIiVmFsaWRhdGVkLCBwb3J0YWJsZSBsaWdodGluZyBzY2VuZXMgYW5kIGxvY2FsIHByZWZlcmVuY2Ugc3RvcmFnZS4iIiIKaW1wb3J0IGpzb24KaW1wb3J0IG1hdGgKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgdGVtcGZpbGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpNT0RFUyA9IHsnb2NlYW4nOiAxNiwgJ2F1cm9yYSc6IDE3LCAnYmxvc3NvbSc6IDE4LCAnc3VucmlzZSc6IDE5LCAnZmlyZXBsYWNlJzogMjAsICdzb2xpZCc6IDIxfQpCVUlMVElOUyA9IHsKICAgICfpm6jlpJzok50nOiB7J21vZGUnOiAnYXVyb3JhJywgJ2NvbG9yJzogJyM0NjZmYTgnLCAnYnJpZ2h0bmVzcyc6IDM4LCAnZHluYW1pY3MnOiAxfSwKICAgICfmmpbph5Hml7bliLsnOiB7J21vZGUnOiAnZmlyZXBsYWNlJywgJ2NvbG9yJzogJyNlZmFhNjgnLCAnYnJpZ2h0bmVzcyc6IDQyLCAnZHluYW1pY3MnOiAxfSwKICAgICfmt7HmtbflvovliqgnOiB7J21vZGUnOiAnb2NlYW4nLCAnY29sb3InOiAnIzQwOGNiZCcsICdicmlnaHRuZXNzJzogNTUsICdkeW5hbWljcyc6IDJ9LAogICAgJ+aegeWFieaipuWigyc6IHsnbW9kZSc6ICdhdXJvcmEnLCAnY29sb3InOiAnIzkyNzFjZicsICdicmlnaHRuZXNzJzogNTIsICdkeW5hbWljcyc6IDJ9LAogICAgJ+S4k+azqOaXtuWIuyc6IHsnbW9kZSc6ICdzb2xpZCcsICdjb2xvcic6ICcjZjRkNWExJywgJ2JyaWdodG5lc3MnOiAzOCwgJ2R5bmFtaWNzJzogMX0sCn0KQUdFTlRfU1RBVEVTID0geyd3b3JraW5nJzon6Zuo5aSc6JOdJywnd2FpdGluZyc6J+aegeWFieaipuWigycsJ2RvbmUnOifmmpbph5Hml7bliLsnLCdlcnJvcic6J+a3sea1t+W+i+WKqCd9CgpkZWYgZGF0YV9kaXIoKToKICAgIHJldHVybiBQYXRoKG9zLmVudmlyb24uZ2V0KCdMT0NBTEFQUERBVEEnKSBvciBQYXRoLmhvbWUoKSAvICcubG9jYWwnIC8gJ3NoYXJlJykgLyAnQXVyYVN0dWRpb0NvbXBhbmlvbicKCmRlZiB2YWxpZGF0ZShzY2VuZSk6CiAgICBpZiBub3QgaXNpbnN0YW5jZShzY2VuZSwgZGljdCk6IHJhaXNlIFZhbHVlRXJyb3IoJ+WcuuaZr+W/hemhu+aYr+WvueixoScpCiAgICBhbGxvd2VkID0geydtb2RlJywgJ2NvbG9yJywgJ2JyaWdodG5lc3MnLCAnZHluYW1pY3MnLCAnYXJlYScsICdlbmFibGVkJ30KICAgIGlmIG5vdCBzY2VuZSBvciBzZXQoc2NlbmUpIC0gYWxsb3dlZDogcmFpc2UgVmFsdWVFcnJvcign5Zy65pmv5YyF5ZCr5LiN5pSv5oyB55qE5a2X5q61JykKICAgIG91dCA9IGRpY3Qoc2NlbmUpCiAgICBpZiAnbW9kZScgaW4gb3V0IGFuZCBvdXRbJ21vZGUnXSBub3QgaW4gTU9ERVM6IHJhaXNlIFZhbHVlRXJyb3IoJ+acquefpeeBr+aViCcpCiAgICBpZiAnY29sb3InIGluIG91dDoKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShvdXRbJ2NvbG9yJ10sIHN0cikgb3Igbm90IHJlLmZ1bGxtYXRjaChyJyNbMC05YS1mQS1GXXs2fScsIG91dFsnY29sb3InXSk6IHJhaXNlIFZhbHVlRXJyb3IoJ+minOiJsuW/hemhu+aYryAjUlJHR0JCJykKICAgICAgICBvdXRbJ2NvbG9yJ10gPSBvdXRbJ2NvbG9yJ10ubG93ZXIoKQogICAgZm9yIG5hbWUsIGxvdywgaGlnaCBpbiBbKCdicmlnaHRuZXNzJywwLDEwMCksICgnZHluYW1pY3MnLDEsMyksICgnYXJlYScsMSwzKV06CiAgICAgICAgaWYgbmFtZSBpbiBvdXQgYW5kICh0eXBlKG91dFtuYW1lXSkgaXMgbm90IGludCBvciBub3QgbG93IDw9IG91dFtuYW1lXSA8PSBoaWdoKTogcmFpc2UgVmFsdWVFcnJvcihmJ3tuYW1lfSDotoXlh7rojIPlm7QnKQogICAgaWYgJ2VuYWJsZWQnIGluIG91dCBhbmQgdHlwZShvdXRbJ2VuYWJsZWQnXSkgaXMgbm90IGJvb2w6IHJhaXNlIFZhbHVlRXJyb3IoJ+eBr+WFieW8gOWFs+aXoOaViCcpCiAgICByZXR1cm4gb3V0CgpkZWYgdmFsaWRhdGVfd29yayh3b3JrKToKICAgIGlmIG5vdCBpc2luc3RhbmNlKHdvcmssIGRpY3QpIG9yIHNldCh3b3JrKSAhPSB7J25hbWUnLCdzdGVwcyd9OiByYWlzZSBWYWx1ZUVycm9yKCfkvZzlk4HmoLzlvI/ml6DmlYgnKQogICAgbmFtZT13b3JrWyduYW1lJ10KICAgIGlmIG5vdCBpc2luc3RhbmNlKG5hbWUsc3RyKSBvciBub3QgbmFtZS5zdHJpcCgpIG9yIGxlbihuYW1lLnN0cmlwKCkpPjQwOiByYWlzZSBWYWx1ZUVycm9yKCflkI3np7DpnIDkuLogMSDoh7MgNDAg5Liq5a2X56ymJykKICAgIHN0ZXBzPXdvcmtbJ3N0ZXBzJ10KICAgIGlmIG5vdCBpc2luc3RhbmNlKHN0ZXBzLGxpc3QpIG9yIG5vdCAxIDw9IGxlbihzdGVwcykgPD0gMjQ6IHJhaXNlIFZhbHVlRXJyb3IoJ+S9nOWTgemcgOimgSAxIOiHsyAyNCDkuKrlnLrmma8nKQogICAgcmVzdWx0PVtdCiAgICBmb3Igc3RlcCBpbiBzdGVwczoKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShzdGVwLGRpY3QpIG9yIHNldChzdGVwKSE9eydzZWNvbmRzJywnc2NlbmUnfTogcmFpc2UgVmFsdWVFcnJvcign5Zy65pmv5q2l6aqk5qC85byP5peg5pWIJykKICAgICAgICBzZWNvbmRzPXN0ZXBbJ3NlY29uZHMnXQogICAgICAgIGlmIGlzaW5zdGFuY2Uoc2Vjb25kcyxib29sKSBvciBub3QgaXNpbnN0YW5jZShzZWNvbmRzLChpbnQsZmxvYXQpKSBvciBub3QgbWF0aC5pc2Zpbml0ZShzZWNvbmRzKSBvciBub3QgMiA8PSBzZWNvbmRzIDw9IDM2MDA6IHJhaXNlIFZhbHVlRXJyb3IoJ+avj+S4quWcuuaZr+aMgee7reaXtumXtOW6lOS4uiAyIOiHsyAzNjAwIOenkicpCiAgICAgICAgcmVzdWx0LmFwcGVuZCh7J3NlY29uZHMnOmZsb2F0KHNlY29uZHMpLCdzY2VuZSc6dmFsaWRhdGUoc3RlcFsnc2NlbmUnXSl9KQogICAgcmV0dXJuIHsnbmFtZSc6bmFtZS5zdHJpcCgpLCdzdGVwcyc6cmVzdWx0fQoKZGVmIGxvYWQocGF0aD1Ob25lKToKICAgIHBhdGg9UGF0aChwYXRoIG9yIGRhdGFfZGlyKCkvJ2xpZ2h0aW5nLXNjZW5lcy5qc29uJykKICAgIGlmIG5vdCBwYXRoLmV4aXN0cygpOiByZXR1cm4gW10KICAgIHRyeToKICAgICAgICBwYXlsb2FkPWpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykpCiAgICAgICAgaWYgcGF5bG9hZC5nZXQoJ3ZlcnNpb24nKSE9MSBvciBub3QgaXNpbnN0YW5jZShwYXlsb2FkLmdldCgnd29ya3MnKSxsaXN0KTogcmFpc2UgVmFsdWVFcnJvcign5qC85byP5peg5pWIJykKICAgICAgICB3b3Jrcz1bdmFsaWRhdGVfd29yayh4KSBmb3IgeCBpbiBwYXlsb2FkWyd3b3JrcyddXQogICAgICAgIGlmIGxlbih3b3Jrcyk+MTAwIG9yIGxlbih7eFsnbmFtZSddLmNhc2Vmb2xkKCkgZm9yIHggaW4gd29ya3N9KSE9bGVuKHdvcmtzKTogcmFpc2UgVmFsdWVFcnJvcign5L2c5ZOB6YeN5aSN5oiW6L+H5aSaJykKICAgICAgICByZXR1cm4gd29ya3MKICAgIGV4Y2VwdCAoVmFsdWVFcnJvcixUeXBlRXJyb3IsS2V5RXJyb3IsT1NFcnJvcixBdHRyaWJ1dGVFcnJvcikgYXMgZXhjOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ+aXoOazleivu+WPluWcuuaZr+aWh+S7tu+8m+WOn+aWh+S7tuacquS/ruaUuScpIGZyb20gZXhjCgpkZWYgc3RvcmUod29ya3MscGF0aD1Ob25lKToKICAgIHBhdGg9UGF0aChwYXRoIG9yIGRhdGFfZGlyKCkvJ2xpZ2h0aW5nLXNjZW5lcy5qc29uJykKICAgICMgUmVmdXNlIHRvIG92ZXJ3cml0ZSBtYWxmb3JtZWQgZXhpc3RpbmcgZGF0YS4KICAgIGxvYWQocGF0aCkKICAgIHdvcmtzPVt2YWxpZGF0ZV93b3JrKHgpIGZvciB4IGluIHdvcmtzXQogICAgaWYgbGVuKHdvcmtzKT4xMDAgb3IgbGVuKHt4WyduYW1lJ10uY2FzZWZvbGQoKSBmb3IgeCBpbiB3b3Jrc30pIT1sZW4od29ya3MpOiByYWlzZSBWYWx1ZUVycm9yKCfkvZzlk4Hph43lpI3miJbov4flpJonKQogICAgcGF0aC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpCiAgICB0bXA9Tm9uZQogICAgdHJ5OgogICAgICAgIHdpdGggdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKCd3JyxlbmNvZGluZz0ndXRmLTgnLGRpcj1wYXRoLnBhcmVudCxkZWxldGU9RmFsc2UpIGFzIGY6CiAgICAgICAgICAgIHRtcD1mLm5hbWU7IGpzb24uZHVtcCh7J3ZlcnNpb24nOjEsJ3dvcmtzJzp3b3Jrc30sZixlbnN1cmVfYXNjaWk9RmFsc2UsaW5kZW50PTIpCiAgICAgICAgb3MucmVwbGFjZSh0bXAscGF0aCk7IHRtcD1Ob25lCiAgICBmaW5hbGx5OgogICAgICAgIGlmIHRtcCBhbmQgb3MucGF0aC5leGlzdHModG1wKTogb3MudW5saW5rKHRtcCkKCmRlZiBzdWdnZXN0KHRleHQpOgogICAgIiIiT2ZmbGluZSBrZXl3b3JkIHN1Z2dlc3Rpb247IGl0IGlzIG5vdCBhIGxhbmd1YWdlIG1vZGVsLiIiIgogICAgaWYgbm90IGlzaW5zdGFuY2UodGV4dCxzdHIpOiByYWlzZSBWYWx1ZUVycm9yKCfngbXmhJ/mj4/ov7DlupTkuLrmloflrZcnKQogICAgdGV4dD10ZXh0Lmxvd2VyKCkKICAgIGlmIGFueSh4IGluIHRleHQgZm9yIHggaW4gKCfmtbcnLCfok50nLCfpm6gnLCdvY2VhbicsJ2JsdWUnKSk6IGtleT0n6Zuo5aSc6JOdJwogICAgZWxpZiBhbnkoeCBpbiB0ZXh0IGZvciB4IGluICgn5p6B5YWJJywn57SrJywn5qKmJywnYXVyb3JhJywncHVycGxlJykpOiBrZXk9J+aegeWFieaipuWigycKICAgIGVsaWYgYW55KHggaW4gdGV4dCBmb3IgeCBpbiAoJ+W+i+WKqCcsJ+aRh+a7micsJ+eUteWtkCcsJ2RhbmNlJywncm9jaycpKToga2V5PSfmt7HmtbflvovliqgnCiAgICBlbGlmIGFueSh4IGluIHRleHQgZm9yIHggaW4gKCfkuJPms6gnLCfpmIXor7snLCflt6XkvZwnLCdmb2N1cycsJ3JlYWQnKSk6IGtleT0n5LiT5rOo5pe25Yi7JwogICAgZWxzZToga2V5PSfmmpbph5Hml7bliLsnCiAgICBzY2VuZT1kaWN0KEJVSUxUSU5TW2tleV0pCiAgICBpZiBhbnkoeCBpbiB0ZXh0IGZvciB4IGluICgn5pqXJywn5aScJywn5p+UJywnZGltJywnbmlnaHQnKSk6IHNjZW5lWydicmlnaHRuZXNzJ109bWluKHNjZW5lWydicmlnaHRuZXNzJ10sMzApOyBzY2VuZVsnZHluYW1pY3MnXT0xCiAgICBpZiBhbnkoeCBpbiB0ZXh0IGZvciB4IGluICgn5Lqu5LiA54K5Jywn5piO5LquJywnYnJpZ2h0JykpOiBzY2VuZVsnYnJpZ2h0bmVzcyddPW1pbig4MCxzY2VuZVsnYnJpZ2h0bmVzcyddKzE1KQogICAgcmV0dXJuIGtleSxzY2VuZQoKZGVmIGxvYWRfcHJlZmVyZW5jZXMocGF0aD1Ob25lKToKICAgIHBhdGg9UGF0aChwYXRoIG9yIGRhdGFfZGlyKCkvJ3N0dWRpby1wcmVmZXJlbmNlcy5qc29uJykKICAgIGlmIG5vdCBwYXRoLmV4aXN0cygpOiByZXR1cm4geyd2ZXJzaW9uJzoxLCdzb25ncyc6e319CiAgICB0cnk6CiAgICAgICAgZGF0YT1qc29uLmxvYWRzKHBhdGgucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpKQogICAgICAgIGlmIGRhdGEuZ2V0KCd2ZXJzaW9uJykhPTEgb3Igbm90IGlzaW5zdGFuY2UoZGF0YS5nZXQoJ3NvbmdzJyksZGljdCk6IHJhaXNlIFZhbHVlRXJyb3IoJ+agvOW8j+aXoOaViCcpCiAgICAgICAgaWYgbGVuKGRhdGFbJ3NvbmdzJ10pPjUwMCBvciBhbnkobm90IGlzaW5zdGFuY2UoayxzdHIpIG9yIHR5cGUodikgaXMgbm90IGludCBvciBub3QgMDw9djw9MiBmb3Igayx2IGluIGRhdGFbJ3NvbmdzJ10uaXRlbXMoKSk6IHJhaXNlIFZhbHVlRXJyb3IoJ+atjOabsuWBj+WlveaXoOaViCcpCiAgICAgICAgcmV0dXJuIGRhdGEKICAgIGV4Y2VwdCAoVmFsdWVFcnJvcixUeXBlRXJyb3IsQXR0cmlidXRlRXJyb3IsT1NFcnJvcikgYXMgZXhjOiByYWlzZSBWYWx1ZUVycm9yKCfml6Dms5Xor7vlj5bmsJvlm7TlgY/lpb3vvJvljp/mlofku7bmnKrkv67mlLknKSBmcm9tIGV4YwoKZGVmIHJlbWVtYmVyX3NvbmcodGl0bGUsYXJ0aXN0LHN0eWxlLHBhdGg9Tm9uZSk6CiAgICBpZiBub3QgaXNpbnN0YW5jZSh0aXRsZSxzdHIpIG9yIG5vdCBpc2luc3RhbmNlKGFydGlzdCxzdHIpIG9yIG5vdCB0aXRsZSBvciBsZW4odGl0bGUpPjMwMCBvciBsZW4oYXJ0aXN0KT4zMDAgb3IgdHlwZShzdHlsZSkgaXMgbm90IGludCBvciBzdHlsZSBub3QgaW4gKDAsMSwyKTogcmFpc2UgVmFsdWVFcnJvcign5q2M5puy5L+h5oGv5peg5pWIJykKICAgIHBhdGg9UGF0aChwYXRoIG9yIGRhdGFfZGlyKCkvJ3N0dWRpby1wcmVmZXJlbmNlcy5qc29uJyk7IGRhdGE9bG9hZF9wcmVmZXJlbmNlcyhwYXRoKQogICAga2V5PSh0aXRsZSsnXHUwMDAwJythcnRpc3QpLmNhc2Vmb2xkKCk7IGRhdGFbJ3NvbmdzJ11ba2V5XT1zdHlsZQogICAgaWYgbGVuKGRhdGFbJ3NvbmdzJ10pPjUwMDogcmFpc2UgVmFsdWVFcnJvcign5q2M5puy5YGP5aW95bey6L6+5YiwIDUwMCDmnaEnKQogICAgcGF0aC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpOyB0bXA9Tm9uZQogICAgdHJ5OgogICAgICAgIHdpdGggdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKCd3JyxlbmNvZGluZz0ndXRmLTgnLGRpcj1wYXRoLnBhcmVudCxkZWxldGU9RmFsc2UpIGFzIGY6CiAgICAgICAgICAgIHRtcD1mLm5hbWU7IGpzb24uZHVtcChkYXRhLGYsZW5zdXJlX2FzY2lpPUZhbHNlLGluZGVudD0yKQogICAgICAgIG9zLnJlcGxhY2UodG1wLHBhdGgpOyB0bXA9Tm9uZQogICAgZmluYWxseToKICAgICAgICBpZiB0bXAgYW5kIG9zLnBhdGguZXhpc3RzKHRtcCk6IG9zLnVubGluayh0bXApCgpkZWYgY2xlYXJfc29uZ19wcmVmZXJlbmNlcyhwYXRoPU5vbmUpOgogICAgcGF0aD1QYXRoKHBhdGggb3IgZGF0YV9kaXIoKS8nc3R1ZGlvLXByZWZlcmVuY2VzLmpzb24nKQogICAgbG9hZF9wcmVmZXJlbmNlcyhwYXRoKQogICAgaWYgcGF0aC5leGlzdHMoKTogcGF0aC51bmxpbmsoKQo=
+"""Validated, portable lighting scenes and local preference storage."""
+import json
+import math
+import os
+import re
+import tempfile
+from pathlib import Path
+
+MODES = {'ocean': 16, 'aurora': 17, 'blossom': 18, 'sunrise': 19, 'fireplace': 20, 'solid': 21}
+BUILTINS = {
+    '雨夜蓝': {'mode': 'aurora', 'color': '#466fa8', 'brightness': 38, 'dynamics': 1},
+    '暖金时刻': {'mode': 'fireplace', 'color': '#efaa68', 'brightness': 42, 'dynamics': 1},
+    '深海律动': {'mode': 'ocean', 'color': '#408cbd', 'brightness': 55, 'dynamics': 2},
+    '极光梦境': {'mode': 'aurora', 'color': '#9271cf', 'brightness': 52, 'dynamics': 2},
+    '专注时刻': {'mode': 'solid', 'color': '#f4d5a1', 'brightness': 38, 'dynamics': 1},
+}
+AGENT_STATES = {'working':'雨夜蓝','waiting':'极光梦境','done':'暖金时刻','error':'深海律动'}
+
+def data_dir():
+    return Path(os.environ.get('LOCALAPPDATA') or Path.home() / '.local' / 'share') / 'AuraStudioCompanion'
+
+def validate(scene):
+    if not isinstance(scene, dict): raise ValueError('场景必须是对象')
+    allowed = {'mode', 'color', 'brightness', 'dynamics', 'area', 'enabled'}
+    if not scene or set(scene) - allowed: raise ValueError('场景包含不支持的字段')
+    out = dict(scene)
+    if 'mode' in out and out['mode'] not in MODES: raise ValueError('未知灯效')
+    if 'color' in out:
+        if not isinstance(out['color'], str) or not re.fullmatch(r'#[0-9a-fA-F]{6}', out['color']): raise ValueError('颜色必须是 #RRGGBB')
+        out['color'] = out['color'].lower()
+    for name, low, high in [('brightness',0,100), ('dynamics',1,3), ('area',1,3)]:
+        if name in out and (type(out[name]) is not int or not low <= out[name] <= high): raise ValueError(f'{name} 超出范围')
+    if 'enabled' in out and type(out['enabled']) is not bool: raise ValueError('灯光开关无效')
+    return out
+
+def validate_work(work):
+    if not isinstance(work, dict) or set(work) != {'name','steps'}: raise ValueError('作品格式无效')
+    name=work['name']
+    if not isinstance(name,str) or not name.strip() or len(name.strip())>40: raise ValueError('名称需为 1 至 40 个字符')
+    steps=work['steps']
+    if not isinstance(steps,list) or not 1 <= len(steps) <= 24: raise ValueError('作品需要 1 至 24 个场景')
+    result=[]
+    for step in steps:
+        if not isinstance(step,dict) or set(step)!={'seconds','scene'}: raise ValueError('场景步骤格式无效')
+        seconds=step['seconds']
+        if isinstance(seconds,bool) or not isinstance(seconds,(int,float)) or not math.isfinite(seconds) or not 2 <= seconds <= 3600: raise ValueError('每个场景持续时间应为 2 至 3600 秒')
+        result.append({'seconds':float(seconds),'scene':validate(step['scene'])})
+    return {'name':name.strip(),'steps':result}
+
+def load(path=None):
+    path=Path(path or data_dir()/'lighting-scenes.json')
+    if not path.exists(): return []
+    try:
+        payload=json.loads(path.read_text(encoding='utf-8'))
+        if payload.get('version')!=1 or not isinstance(payload.get('works'),list): raise ValueError('格式无效')
+        works=[validate_work(x) for x in payload['works']]
+        if len(works)>100 or len({x['name'].casefold() for x in works})!=len(works): raise ValueError('作品重复或过多')
+        return works
+    except (ValueError,TypeError,KeyError,OSError,AttributeError) as exc:
+        raise ValueError('无法读取场景文件；原文件未修改') from exc
+
+def store(works,path=None):
+    path=Path(path or data_dir()/'lighting-scenes.json')
+    # Refuse to overwrite malformed existing data.
+    load(path)
+    works=[validate_work(x) for x in works]
+    if len(works)>100 or len({x['name'].casefold() for x in works})!=len(works): raise ValueError('作品重复或过多')
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=None
+    try:
+        with tempfile.NamedTemporaryFile('w',encoding='utf-8',dir=path.parent,delete=False) as f:
+            tmp=f.name; json.dump({'version':1,'works':works},f,ensure_ascii=False,indent=2)
+        os.replace(tmp,path); tmp=None
+    finally:
+        if tmp and os.path.exists(tmp): os.unlink(tmp)
+
+def suggest(text):
+    """Offline keyword suggestion; it is not a language model."""
+    if not isinstance(text,str): raise ValueError('灵感描述应为文字')
+    text=text.lower()
+    if any(x in text for x in ('海','蓝','雨','ocean','blue')): key='雨夜蓝'
+    elif any(x in text for x in ('极光','紫','梦','aurora','purple')): key='极光梦境'
+    elif any(x in text for x in ('律动','摇滚','电子','dance','rock')): key='深海律动'
+    elif any(x in text for x in ('专注','阅读','工作','focus','read')): key='专注时刻'
+    else: key='暖金时刻'
+    scene=dict(BUILTINS[key])
+    if any(x in text for x in ('暗','夜','柔','dim','night')): scene['brightness']=min(scene['brightness'],30); scene['dynamics']=1
+    if any(x in text for x in ('亮一点','明亮','bright')): scene['brightness']=min(80,scene['brightness']+15)
+    return key,scene
+
+def load_preferences(path=None):
+    path=Path(path or data_dir()/'studio-preferences.json')
+    if not path.exists(): return {'version':1,'songs':{}}
+    try:
+        data=json.loads(path.read_text(encoding='utf-8'))
+        if data.get('version')!=1 or not isinstance(data.get('songs'),dict): raise ValueError('格式无效')
+        if len(data['songs'])>500 or any(not isinstance(k,str) or type(v) is not int or not 0<=v<=2 for k,v in data['songs'].items()): raise ValueError('歌曲偏好无效')
+        return data
+    except (ValueError,TypeError,AttributeError,OSError) as exc: raise ValueError('无法读取氛围偏好；原文件未修改') from exc
+
+def remember_song(title,artist,style,path=None):
+    if not isinstance(title,str) or not isinstance(artist,str) or not title or len(title)>300 or len(artist)>300 or type(style) is not int or style not in (0,1,2): raise ValueError('歌曲信息无效')
+    path=Path(path or data_dir()/'studio-preferences.json'); data=load_preferences(path)
+    key=(title+'\u0000'+artist).casefold(); data['songs'][key]=style
+    if len(data['songs'])>500: raise ValueError('歌曲偏好已达到 500 条')
+    path.parent.mkdir(parents=True,exist_ok=True); tmp=None
+    try:
+        with tempfile.NamedTemporaryFile('w',encoding='utf-8',dir=path.parent,delete=False) as f:
+            tmp=f.name; json.dump(data,f,ensure_ascii=False,indent=2)
+        os.replace(tmp,path); tmp=None
+    finally:
+        if tmp and os.path.exists(tmp): os.unlink(tmp)
+
+def clear_song_preferences(path=None):
+    path=Path(path or data_dir()/'studio-preferences.json')
+    load_preferences(path)
+    if path.exists(): path.unlink()

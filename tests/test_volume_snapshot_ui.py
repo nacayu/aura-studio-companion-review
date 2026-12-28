@@ -1,1 +1,318 @@
-aW1wb3J0IGFzeW5jaW8KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgdW5pdHRlc3QKCm9zLmVudmlyb24uc2V0ZGVmYXVsdCgnUVRfUVBBX1BMQVRGT1JNJywgJ29mZnNjcmVlbicpCgpmcm9tIGRlc2lnbiBpbXBvcnQgU1RZTEUKaW1wb3J0IHNuYXBzaG90IGFzIHNuYXBzaG90X21vZHVsZQpmcm9tIHRyYW5zcG9ydCBpbXBvcnQgTGlnaHRpbmcKZnJvbSB2b2x1bWUgaW1wb3J0IENvbXB1dGVyVm9sdW1lLCBWb2x1bWVVbmF2YWlsYWJsZSwgaXNfYXVyYV9zdHVkaW9fNV9uYW1lLCBzZWxlY3RfYXVyYV9kZXZpY2UKCgpjbGFzcyBGYWtlRW5kcG9pbnRWb2x1bWU6CiAgICBkZWYgX19pbml0X18oc2VsZiwgcGVyY2VudD00MCwgbXV0ZWQ9RmFsc2UpOgogICAgICAgIHNlbGYuc2NhbGFyID0gcGVyY2VudCAvIDEwMC4wCiAgICAgICAgc2VsZi5tdXRlZCA9IG11dGVkCgogICAgZGVmIEdldE1hc3RlclZvbHVtZUxldmVsU2NhbGFyKHNlbGYpOgogICAgICAgIHJldHVybiBzZWxmLnNjYWxhcgoKICAgIGRlZiBTZXRNYXN0ZXJWb2x1bWVMZXZlbFNjYWxhcihzZWxmLCB2YWx1ZSwgX2NvbnRleHQpOgogICAgICAgIHNlbGYuc2NhbGFyID0gdmFsdWUKCiAgICBkZWYgR2V0TXV0ZShzZWxmKToKICAgICAgICByZXR1cm4gMSBpZiBzZWxmLm11dGVkIGVsc2UgMAoKICAgIGRlZiBTZXRNdXRlKHNlbGYsIHZhbHVlLCBfY29udGV4dCk6CiAgICAgICAgc2VsZi5tdXRlZCA9IGJvb2wodmFsdWUpCgoKY2xhc3MgRmFrZURldmljZToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBuYW1lLCBwZXJjZW50PTQwLCBtdXRlZD1GYWxzZSwgc3RhdGU9MSk6CiAgICAgICAgc2VsZi5GcmllbmRseU5hbWUgPSBuYW1lCiAgICAgICAgc2VsZi5zdGF0ZSA9IHN0YXRlCiAgICAgICAgc2VsZi5FbmRwb2ludFZvbHVtZSA9IEZha2VFbmRwb2ludFZvbHVtZShwZXJjZW50LCBtdXRlZCkKCgpjbGFzcyBWb2x1bWVUZXN0cyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9uYW1lX21hdGNoaW5nX2lzX3NwZWNpZmljKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShpc19hdXJhX3N0dWRpb181X25hbWUoJ0F1cmEgU3R1ZGlvIDUnKSkKICAgICAgICBzZWxmLmFzc2VydFRydWUoaXNfYXVyYV9zdHVkaW9fNV9uYW1lKCdTcGVha2VycyAoQXVyYS1TdHVkaW8tNSknKSkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGlzX2F1cmFfc3R1ZGlvXzVfbmFtZSgnQXVyYSBTdHVkaW8gNCcpKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UoaXNfYXVyYV9zdHVkaW9fNV9uYW1lKCdIZWFkcGhvbmVzJykpCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShpc19hdXJhX3N0dWRpb181X25hbWUoTm9uZSkpCgogICAgZGVmIHRlc3Rfc2VsZWN0c19vbmx5X2FjdGl2ZV9hdXJhX2VuZHBvaW50KHNlbGYpOgogICAgICAgIGhlYWRwaG9uZXMgPSBGYWtlRGV2aWNlKCdIZWFkcGhvbmVzJywgcGVyY2VudD0xMCkKICAgICAgICBpbmFjdGl2ZSA9IEZha2VEZXZpY2UoJ0F1cmEgU3R1ZGlvIDUnLCBwZXJjZW50PTIwLCBzdGF0ZT0yKQogICAgICAgIGF1cmEgPSBGYWtlRGV2aWNlKCdTcGVha2VycyAoQXVyYSBTdHVkaW8gNSknLCBwZXJjZW50PTQwKQogICAgICAgIHNlbGYuYXNzZXJ0SXMoc2VsZWN0X2F1cmFfZGV2aWNlKFtoZWFkcGhvbmVzLCBpbmFjdGl2ZSwgYXVyYV0pLCBhdXJhKQogICAgICAgIHNlbGYuYXNzZXJ0SXNOb25lKHNlbGVjdF9hdXJhX2RldmljZShbaGVhZHBob25lcywgaW5hY3RpdmVdKSkKCiAgICBkZWYgdGVzdF9yZWFkX3NldF9wZXJjZW50X2FuZF9tdXRlX3dpdGhfcmVhZGJhY2soc2VsZik6CiAgICAgICAgYXVyYSA9IEZha2VEZXZpY2UoJ0F1cmEgU3R1ZGlvIDUnLCBwZXJjZW50PTQwLCBtdXRlZD1UcnVlKQogICAgICAgIG90aGVyID0gRmFrZURldmljZSgnSGVhZHBob25lcycsIHBlcmNlbnQ9MTApCiAgICAgICAgY29udHJvbGxlciA9IENvbXB1dGVyVm9sdW1lKGxhbWJkYTogW290aGVyLCBhdXJhXSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbnRyb2xsZXIucmVhZCgpLnBlcmNlbnQsIDQwKQogICAgICAgIHN0YXRlID0gY29udHJvbGxlci5zZXRfcGVyY2VudCg2NSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKChzdGF0ZS5wZXJjZW50LCBzdGF0ZS5tdXRlZCksICg2NSwgRmFsc2UpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwob3RoZXIuRW5kcG9pbnRWb2x1bWUuc2NhbGFyLCAwLjEwKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShjb250cm9sbGVyLnNldF9tdXRlZChUcnVlKS5tdXRlZCkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGNvbnRyb2xsZXIuc2V0X211dGVkKEZhbHNlKS5tdXRlZCkKCiAgICBkZWYgdGVzdF91bmF2YWlsYWJsZV9hbmRfaW52YWxpZF9wZXJjZW50KHNlbGYpOgogICAgICAgIGNvbnRyb2xsZXIgPSBDb21wdXRlclZvbHVtZShsYW1iZGE6IFtGYWtlRGV2aWNlKCdIZWFkcGhvbmVzJyldKQogICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoVm9sdW1lVW5hdmFpbGFibGUpOgogICAgICAgICAgICBjb250cm9sbGVyLnJlYWQoKQogICAgICAgIGF1cmEgPSBDb21wdXRlclZvbHVtZShsYW1iZGE6IFtGYWtlRGV2aWNlKCdBdXJhIFN0dWRpbyA1JyldKQogICAgICAgIGZvciB2YWx1ZSBpbiAoLTEsIDEwMSwgVHJ1ZSwgMS41KToKICAgICAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhWYWx1ZUVycm9yKToKICAgICAgICAgICAgICAgIGF1cmEuc2V0X3BlcmNlbnQodmFsdWUpCgoKY2xhc3MgRmFrZVNlc3Npb246CiAgICBkZWYgX19pbml0X18oc2VsZik6CiAgICAgICAgc2VsZi5saWdodCA9IExpZ2h0aW5nKAogICAgICAgICAgICBlbmFibGVkPUZhbHNlLCBicmlnaHRuZXNzPTIwLCBwYXR0ZXJuPTE3LCBkeW5hbWljcz0xLCBlbGVtZW50PTEsCiAgICAgICAgICAgIHBhdHRlcm5fYnJpZ2h0bmVzcz17MTY6IDYwLCAxNzogMjV9LAogICAgICAgICAgICBjb2xvcnM9ezE2OiAoMHhjMCwgMSwgMiwgMyksIDE3OiAoMHhjMCwgOSwgOSwgOSl9KQogICAgICAgIHNlbGYuZXFfZ2FpbnMgPSBbMS4wXSAqIDcKICAgICAgICBzZWxmLnN0YW5kYnkgPSA2MDAKICAgICAgICBzZWxmLmNhbGxzID0gW10KCiAgICBkZWYgX3JlcGxhY2Uoc2VsZiwgKipjaGFuZ2VzKToKICAgICAgICB2YWx1ZXMgPSBkaWN0KAogICAgICAgICAgICBlbmFibGVkPXNlbGYubGlnaHQuZW5hYmxlZCwgYnJpZ2h0bmVzcz1zZWxmLmxpZ2h0LmJyaWdodG5lc3MsCiAgICAgICAgICAgIHBhdHRlcm49c2VsZi5saWdodC5wYXR0ZXJuLCBkeW5hbWljcz1zZWxmLmxpZ2h0LmR5bmFtaWNzLAogICAgICAgICAgICBlbGVtZW50PXNlbGYubGlnaHQuZWxlbWVudCwKICAgICAgICAgICAgcGF0dGVybl9icmlnaHRuZXNzPXNlbGYubGlnaHQucGF0dGVybl9icmlnaHRuZXNzLAogICAgICAgICAgICBjb2xvcnM9c2VsZi5saWdodC5jb2xvcnMpCiAgICAgICAgdmFsdWVzLnVwZGF0ZShjaGFuZ2VzKQogICAgICAgIHNlbGYubGlnaHQgPSBMaWdodGluZygqKnZhbHVlcykKICAgICAgICByZXR1cm4gc2VsZi5saWdodAoKICAgIGFzeW5jIGRlZiBzZXRfcGF0dGVybihzZWxmLCBwYXR0ZXJuKToKICAgICAgICBzZWxmLmNhbGxzLmFwcGVuZCgoJ3BhdHRlcm4nLCBwYXR0ZXJuKSk7IHJldHVybiBzZWxmLl9yZXBsYWNlKHBhdHRlcm49cGF0dGVybikKCiAgICBhc3luYyBkZWYgc2V0X2NvbG9yKHNlbGYsIHBhdHRlcm4sIGNvbG9yKToKICAgICAgICBzZWxmLmNhbGxzLmFwcGVuZCgoJ2NvbG9yJywgcGF0dGVybiwgY29sb3IpKQogICAgICAgIGNvbG9ycyA9IGRpY3Qoc2VsZi5saWdodC5jb2xvcnMpOyBjb2xvcnNbcGF0dGVybl0gPSB0dXBsZShjb2xvcikKICAgICAgICByZXR1cm4gc2VsZi5fcmVwbGFjZShjb2xvcnM9Y29sb3JzKQoKICAgIGFzeW5jIGRlZiBzZXRfYnJpZ2h0bmVzcyhzZWxmLCB2YWx1ZSk6CiAgICAgICAgc2VsZi5jYWxscy5hcHBlbmQoKCdicmlnaHRuZXNzJywgdmFsdWUpKTsgcmV0dXJuIHNlbGYuX3JlcGxhY2UoYnJpZ2h0bmVzcz12YWx1ZSkKCiAgICBhc3luYyBkZWYgc2V0X2R5bmFtaWNzKHNlbGYsIHZhbHVlKToKICAgICAgICBzZWxmLmNhbGxzLmFwcGVuZCgoJ2R5bmFtaWNzJywgdmFsdWUpKTsgcmV0dXJuIHNlbGYuX3JlcGxhY2UoZHluYW1pY3M9dmFsdWUpCgogICAgYXN5bmMgZGVmIHNldF9lbGVtZW50KHNlbGYsIHZhbHVlKToKICAgICAgICBzZWxmLmNhbGxzLmFwcGVuZCgoJ2VsZW1lbnQnLCB2YWx1ZSkpOyByZXR1cm4gc2VsZi5fcmVwbGFjZShlbGVtZW50PXZhbHVlKQoKICAgIGFzeW5jIGRlZiBzZXRfc3dpdGNoKHNlbGYsIHZhbHVlKToKICAgICAgICBzZWxmLmNhbGxzLmFwcGVuZCgoJ3N3aXRjaCcsIHZhbHVlKSk7IHJldHVybiBzZWxmLl9yZXBsYWNlKGVuYWJsZWQ9Ym9vbCh2YWx1ZSkpCgogICAgYXN5bmMgZGVmIHJlYWRfZXF1YWxpemVyKHNlbGYpOgogICAgICAgIHJldHVybiBbKDEyNSAqICgyICoqIGkpLCBnYWluLCAxLCAxLjApIGZvciBpLCBnYWluIGluIGVudW1lcmF0ZShzZWxmLmVxX2dhaW5zKV0KCiAgICBhc3luYyBkZWYgc2V0X2VxdWFsaXplcihzZWxmLCBnYWlucyk6CiAgICAgICAgc2VsZi5jYWxscy5hcHBlbmQoKCdlcXVhbGl6ZXInLCBsaXN0KGdhaW5zKSkpOyBzZWxmLmVxX2dhaW5zID0gbGlzdChnYWlucykKICAgICAgICByZXR1cm4gYXdhaXQgc2VsZi5yZWFkX2VxdWFsaXplcigpCgogICAgYXN5bmMgZGVmIHNldF9zdGFuZGJ5KHNlbGYsIHNlY29uZHMpOgogICAgICAgIHNlbGYuY2FsbHMuYXBwZW5kKCgnc3RhbmRieScsIHNlY29uZHMpKTsgc2VsZi5zdGFuZGJ5ID0gc2Vjb25kcwogICAgICAgIHJldHVybiBzZWNvbmRzLCBzZWNvbmRzCgogICAgYXN5bmMgZGVmIHJlZnJlc2goc2VsZik6CiAgICAgICAgcmV0dXJuIHNlbGYubGlnaHQKCgpjbGFzcyBTbmFwc2hvdFRlc3RzKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiB0ZXN0X2NhcHR1cmVfYW5kX3Jlc3RvcmVfY29ubmVjdGlvbl9zdGF0ZShzZWxmKToKICAgICAgICBvcmlnaW5hbCA9IExpZ2h0aW5nKAogICAgICAgICAgICBlbmFibGVkPVRydWUsIGJyaWdodG5lc3M9NjQsIHBhdHRlcm49MTYsIGR5bmFtaWNzPTIsIGVsZW1lbnQ9MywKICAgICAgICAgICAgcGF0dGVybl9icmlnaHRuZXNzPXsxNjogNjAsIDE3OiAyNX0sCiAgICAgICAgICAgIGNvbG9ycz17MTY6ICgweGMwLCAxMCwgMjAsIDMwKX0pCiAgICAgICAgYmFuZHMgPSBbKDEyNSwgLTEuMCwgMSwgMS4wKSwgKDI1MCwgMC41LCAxLCAxLjApXQogICAgICAgIHNuYXAgPSBzbmFwc2hvdF9tb2R1bGUuY2FwdHVyZShvcmlnaW5hbCwgYmFuZHMsIDM2MDApCiAgICAgICAgc2Vzc2lvbiA9IEZha2VTZXNzaW9uKCkKICAgICAgICByZXN1bHQgPSBhc3luY2lvLnJ1bihzbmFwc2hvdF9tb2R1bGUucmVzdG9yZShzZXNzaW9uLCBzbmFwKSkKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVzdWx0Wydjb25maXJtZWQnXSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlc3Npb24ubGlnaHQuZW5hYmxlZCwgVHJ1ZSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlc3Npb24ubGlnaHQuYnJpZ2h0bmVzcywgNjQpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZXNzaW9uLmxpZ2h0LnBhdHRlcm4sIDE2KQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2Vzc2lvbi5saWdodC5keW5hbWljcywgMikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlc3Npb24ubGlnaHQuZWxlbWVudCwgMykKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlc3Npb24ubGlnaHQuY29sb3JzWzE2XSwgKDB4YzAsIDEwLCAyMCwgMzApKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2Vzc2lvbi5lcV9nYWlucywgWy0xLjAsIDAuNV0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZXNzaW9uLnN0YW5kYnksIDM2MDApCgoKY2xhc3MgQnV0dG9uU3R5bGVUZXN0cyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9ub19wdXNoYnV0dG9uX3N0YXRlX2NoYW5nZXNfYm9yZGVyX3dpZHRoKHNlbGYpOgogICAgICAgIHdpZHRocyA9IHNldCgpCiAgICAgICAgZm9yIGxpbmUgaW4gU1RZTEUuc3BsaXRsaW5lcygpOgogICAgICAgICAgICBpZiAnUVB1c2hCdXR0b24nIGluIGxpbmU6CiAgICAgICAgICAgICAgICB3aWR0aHMudXBkYXRlKHJlLmZpbmRhbGwocidib3JkZXI6KFxkKylweCcsIGxpbmUpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwod2lkdGhzLCB7JzEnfSkKCiAgICBkZWYgdGVzdF9jaGVja2VkX2J1dHRvbnNfa2VlcF9iYXNlX2ZvbnRfd2VpZ2h0KHNlbGYpOgogICAgICAgIGZvciBzZWxlY3RvciBpbiAoJ1FQdXNoQnV0dG9uI25hdjpjaGVja2VkJywgJ1FQdXNoQnV0dG9uI291dGxpbmU6Y2hlY2tlZCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAnUVB1c2hCdXR0b24jcGF0dGVybjpjaGVja2VkJyk6CiAgICAgICAgICAgIGxpbmUgPSBuZXh0KGl0ZW0gZm9yIGl0ZW0gaW4gU1RZTEUuc3BsaXRsaW5lcygpIGlmIHNlbGVjdG9yIGluIGl0ZW0pCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0SW4oJ2ZvbnQtd2VpZ2h0OjUwMCcsIGxpbmUpCgoKY2xhc3MgRmFrZVZvbHVtZUNvbnRyb2xsZXI6CiAgICBkZWYgX19pbml0X18oc2VsZik6CiAgICAgICAgZnJvbSB2b2x1bWUgaW1wb3J0IFZvbHVtZVN0YXRlCiAgICAgICAgc2VsZi5zdGF0ZSA9IFZvbHVtZVN0YXRlKCdBdXJhIFN0dWRpbyA1JywgNDAsIEZhbHNlKQogICAgICAgIHNlbGYuY2FsbHMgPSBbXQoKICAgIGRlZiByZWFkKHNlbGYpOgogICAgICAgIHJldHVybiBzZWxmLnN0YXRlCgogICAgZGVmIHNldF9wZXJjZW50KHNlbGYsIHBlcmNlbnQpOgogICAgICAgIGZyb20gdm9sdW1lIGltcG9ydCBWb2x1bWVTdGF0ZQogICAgICAgIHNlbGYuY2FsbHMuYXBwZW5kKCgncGVyY2VudCcsIHBlcmNlbnQpKQogICAgICAgIHNlbGYuc3RhdGUgPSBWb2x1bWVTdGF0ZShzZWxmLnN0YXRlLmRldmljZV9uYW1lLCBwZXJjZW50LCBGYWxzZSkKICAgICAgICByZXR1cm4gc2VsZi5zdGF0ZQoKICAgIGRlZiBzZXRfbXV0ZWQoc2VsZiwgbXV0ZWQpOgogICAgICAgIGZyb20gdm9sdW1lIGltcG9ydCBWb2x1bWVTdGF0ZQogICAgICAgIHNlbGYuY2FsbHMuYXBwZW5kKCgnbXV0ZWQnLCBtdXRlZCkpCiAgICAgICAgc2VsZi5zdGF0ZSA9IFZvbHVtZVN0YXRlKHNlbGYuc3RhdGUuZGV2aWNlX25hbWUsIHNlbGYuc3RhdGUucGVyY2VudCwgbXV0ZWQpCiAgICAgICAgcmV0dXJuIHNlbGYuc3RhdGUKCgpjbGFzcyBNYWluV2luZG93Vm9sdW1lQW5kR2VvbWV0cnlUZXN0cyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBAY2xhc3NtZXRob2QKICAgIGRlZiBzZXRVcENsYXNzKGNscyk6CiAgICAgICAgZnJvbSBQeVNpZGU2LlF0V2lkZ2V0cyBpbXBvcnQgUUFwcGxpY2F0aW9uCiAgICAgICAgY2xzLmFwcCA9IFFBcHBsaWNhdGlvbi5pbnN0YW5jZSgpIG9yIFFBcHBsaWNhdGlvbihbXSkKCiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgaW1wb3J0IHRlbXBmaWxlCiAgICAgICAgZnJvbSBQeVNpZGU2LlF0Q29yZSBpbXBvcnQgUVNldHRpbmdzCiAgICAgICAgaW1wb3J0IG1haW4KICAgICAgICBzZWxmLnRlbXAgPSB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKQogICAgICAgIHNldHRpbmdzID0gUVNldHRpbmdzKG9zLnBhdGguam9pbihzZWxmLnRlbXAubmFtZSwgJ3NldHRpbmdzLmluaScpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIFFTZXR0aW5ncy5JbmlGb3JtYXQpCiAgICAgICAgc2VsZi5jb250cm9sbGVyID0gRmFrZVZvbHVtZUNvbnRyb2xsZXIoKQogICAgICAgIHNlbGYud2luZG93ID0gbWFpbi5NYWluV2luZG93KHNldHRpbmdzPXNldHRpbmdzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZvbHVtZV9jb250cm9sbGVyPXNlbGYuY29udHJvbGxlcikKICAgICAgICBzZWxmLndpbmRvdy5zaG93KCkKICAgICAgICBzZWxmLl93YWl0X3ZvbHVtZSgpCgogICAgZGVmIHRlYXJEb3duKHNlbGYpOgogICAgICAgIHNlbGYud2luZG93LmNsb3NlKCkKICAgICAgICBzZWxmLmFwcC5wcm9jZXNzRXZlbnRzKCkKICAgICAgICBzZWxmLnRlbXAuY2xlYW51cCgpCgogICAgZGVmIF93YWl0X3ZvbHVtZShzZWxmKToKICAgICAgICBpbXBvcnQgdGltZQogICAgICAgIGRlYWRsaW5lID0gdGltZS5tb25vdG9uaWMoKSArIDQKICAgICAgICB3aGlsZSBzZWxmLndpbmRvdy52b2x1bWVfdGFzayBpcyBub3QgTm9uZSBhbmQgdGltZS5tb25vdG9uaWMoKSA8IGRlYWRsaW5lOgogICAgICAgICAgICBzZWxmLmFwcC5wcm9jZXNzRXZlbnRzKCk7IHRpbWUuc2xlZXAoMC4wMSkKICAgICAgICBzZWxmLmFwcC5wcm9jZXNzRXZlbnRzKCkKCiAgICBkZWYgdGVzdF92b2x1bWVfdWlfcmVhZHNfYW5kX3dyaXRlc19tYXRjaGluZ19lbmRwb2ludChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydFRydWUoc2VsZi53aW5kb3cudm9sdW1lX3NsaWRlci5pc0VuYWJsZWQoKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYud2luZG93LnZvbHVtZV9zbGlkZXIudmFsdWUoKSwgNDApCiAgICAgICAgc2VsZi53aW5kb3cudm9sdW1lX3NsaWRlci5zZXRWYWx1ZSg1NSkKICAgICAgICBzZWxmLndpbmRvdy52b2x1bWVfc2xpZGVyLnNsaWRlclJlbGVhc2VkLmVtaXQoKQogICAgICAgIHNlbGYuX3dhaXRfdm9sdW1lKCkKICAgICAgICBzZWxmLmFzc2VydEluKCgncGVyY2VudCcsIDU1KSwgc2VsZi5jb250cm9sbGVyLmNhbGxzKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi53aW5kb3cudm9sdW1lX3ZhbHVlLnRleHQoKSwgJzU1JScpCiAgICAgICAgc2VsZi53aW5kb3cudm9sdW1lX211dGUuY2xpY2soKQogICAgICAgIHNlbGYuX3dhaXRfdm9sdW1lKCkKICAgICAgICBzZWxmLmFzc2VydEluKCgnbXV0ZWQnLCBUcnVlKSwgc2VsZi5jb250cm9sbGVyLmNhbGxzKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi53aW5kb3cudm9sdW1lX211dGUudGV4dCgpLCAn5Y+W5raI6Z2Z6Z+zJykKCiAgICBkZWYgdGVzdF9jaGVja2VkX2FuZF9mb2N1c2VkX2J1dHRvbnNfZG9fbm90X2NoYW5nZV9zaXplKHNlbGYpOgogICAgICAgIHNlbGYud2luZG93Lm5hdmlnYXRlKDApCiAgICAgICAgc2VsZi5hcHAucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgYnV0dG9ucyA9IGxpc3Qoc2VsZi53aW5kb3cucGF0dGVybnMudmFsdWVzKCkpICsgXAogICAgICAgICAgICBsaXN0KHNlbGYud2luZG93LnNwZWVkX2J1dHRvbnMudmFsdWVzKCkpICsgXAogICAgICAgICAgICBsaXN0KHNlbGYud2luZG93LmFyZWFfYnV0dG9ucy52YWx1ZXMoKSkKICAgICAgICBiZWZvcmUgPSBbKGJ1dHRvbi53aWR0aCgpLCBidXR0b24uaGVpZ2h0KCkpIGZvciBidXR0b24gaW4gYnV0dG9uc10KICAgICAgICBmb3IgYnV0dG9uIGluIGJ1dHRvbnM6CiAgICAgICAgICAgIGJ1dHRvbi5zZXRDaGVja2VkKFRydWUpCiAgICAgICAgICAgIGJ1dHRvbi5zZXRGb2N1cygpCiAgICAgICAgICAgIHNlbGYuYXBwLnByb2Nlc3NFdmVudHMoKQogICAgICAgICAgICBidXR0b24uc2V0Q2hlY2tlZChGYWxzZSkKICAgICAgICBhZnRlciA9IFsoYnV0dG9uLndpZHRoKCksIGJ1dHRvbi5oZWlnaHQoKSkgZm9yIGJ1dHRvbiBpbiBidXR0b25zXQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoYmVmb3JlLCBhZnRlcikKCiAgICBkZWYgdGVzdF9zdHVkaW9fcmVzdG9yZV9idXR0b25fYW5kX2luaXRpYWxfb3BlcmF0aW9uX3RleHQoc2VsZik6CiAgICAgICAgc3R1ZGlvID0gc2VsZi53aW5kb3cuc3R1ZGlvCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShzdHVkaW8ucmVzdG9yZV9idXR0b24uaXNFbmFibGVkKCkpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzdHVkaW8ub3BlcmF0aW9uLnRleHQoKSwgJ+etieW+heS9oOeahOeBteaEnycpCiAgICAgICAgZnJvbSB0cmFuc3BvcnQgaW1wb3J0IExpZ2h0aW5nCiAgICAgICAgc3R1ZGlvLnVwZGF0ZV9saWdodChMaWdodGluZyhUcnVlLCA1MCwgMTcsIDIsIDEsIHsxNzogNTB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgezE3OiAoMHhjMCwgMSwgMiwgMyl9KSkKICAgICAgICBzdHVkaW8uc2V0X2Nvbm5lY3RlZChUcnVlKQogICAgICAgIHN0dWRpby5jYXB0dXJlX3NuYXBzaG90KCkKICAgICAgICBzZWxmLmFzc2VydFRydWUoc3R1ZGlvLnJlc3RvcmVfYnV0dG9uLmlzRW5hYmxlZCgpKQogICAgICAgIHN0dWRpby5zZXRfY29ubmVjdGVkKEZhbHNlKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2Uoc3R1ZGlvLnJlc3RvcmVfYnV0dG9uLmlzRW5hYmxlZCgpKQoKICAgIGRlZiB0ZXN0X3dvcmtzaG9wX3N0ZXBzX3JlbnVtYmVyX2FuZF9jb2xvcl9pc192aXNpYmxlKHNlbGYpOgogICAgICAgIHN0dWRpbyA9IHNlbGYud2luZG93LnN0dWRpbwogICAgICAgIHNlbGYuYXNzZXJ0SW4oJyMnLCBzdHVkaW8uZWRpdF9jb2xvci50ZXh0KCkpCiAgICAgICAgZm9yIF8gaW4gcmFuZ2UoMyk6CiAgICAgICAgICAgIHN0dWRpby5hZGRfc3RlcCgpCiAgICAgICAgc3R1ZGlvLnN0ZXBfbGlzdC5zZXRDdXJyZW50Um93KDApCiAgICAgICAgc3R1ZGlvLnJlbW92ZV9zdGVwKCkKICAgICAgICBsYWJlbHMgPSBbc3R1ZGlvLnN0ZXBfbGlzdC5pdGVtKGkpLnRleHQoKSBmb3IgaSBpbiByYW5nZSgyKV0KICAgICAgICBzZWxmLmFzc2VydFRydWUobGFiZWxzWzBdLnN0YXJ0c3dpdGgoJzAxJykpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKGxhYmVsc1sxXS5zdGFydHN3aXRoKCcwMicpKQoKICAgIGRlZiB0ZXN0X2RlbGV0ZV93b3JrX3dpdGhvdXRfc2VsZWN0aW9uX2dpdmVzX2ZlZWRiYWNrKHNlbGYpOgogICAgICAgIHN0dWRpbyA9IHNlbGYud2luZG93LnN0dWRpbwogICAgICAgIHN0dWRpby53b3JrX2NvbWJvLnNldEN1cnJlbnRJbmRleCgwKQogICAgICAgIHN0dWRpby5kZWxldGVfd29yaygpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzdHVkaW8ub3BlcmF0aW9uLnRleHQoKSwgJ+ivt+WFiOmAieaLqeimgeWIoOmZpOeahOS9nOWTgScpCgogICAgZGVmIHRlc3Rfc2F2ZWRfZXFfZGVsZXRlX2F2YWlsYWJsZV9vZmZsaW5lKHNlbGYpOgogICAgICAgIGltcG9ydCBwcmVzZXRzCiAgICAgICAgZnJvbSB1bml0dGVzdC5tb2NrIGltcG9ydCBwYXRjaAogICAgICAgIHdpdGggcGF0Y2gub2JqZWN0KHByZXNldHMsICdsb2FkJywKICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm5fdmFsdWU9W3snbmFtZSc6ICflpJzpl7QnLCAnZ2FpbnMnOiBbMF0gKiA3fV0pOgogICAgICAgICAgICBzZWxmLndpbmRvdy5pc19jb25uZWN0ZWQgPSBGYWxzZQogICAgICAgICAgICBzZWxmLndpbmRvdy5lcV9sb2FkZWQgPSBGYWxzZQogICAgICAgICAgICBzZWxmLndpbmRvdy5sb2FkX3NhdmVkX3ByZXNldHMoKQogICAgICAgICAgICBzZWxmLndpbmRvdy5zZXRfZW5hYmxlZChGYWxzZSkKICAgICAgICBzZWxmLmFzc2VydFRydWUoc2VsZi53aW5kb3cuc2F2ZWRfY29tYm8uaXNFbmFibGVkKCkpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHNlbGYud2luZG93LnNhdmVkX2RlbGV0ZS5pc0VuYWJsZWQoKSkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHNlbGYud2luZG93LnNhdmVkX2FwcGx5LmlzRW5hYmxlZCgpKQoKICAgIGRlZiB0ZXN0X2VxX3plcm9fYnV0dG9uX29ubHlfemVyb2VzX3VudGlsX2FwcGx5KHNlbGYpOgogICAgICAgIGFjdGlvbnMgPSBbXQoKICAgICAgICBjbGFzcyBXb3JrZXI6CiAgICAgICAgICAgIGRlZiBzZW5kKHNlbGYsIGFjdGlvbiwgdmFsdWU9Tm9uZSwgZnV0dXJlPU5vbmUpOgogICAgICAgICAgICAgICAgYWN0aW9ucy5hcHBlbmQoKGFjdGlvbiwgdmFsdWUpKQoKICAgICAgICAgICAgZGVmIGlzUnVubmluZyhzZWxmKToKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQoKICAgICAgICBzZWxmLndpbmRvdy53b3JrZXIgPSBXb3JrZXIoKQogICAgICAgIHNlbGYud2luZG93LmlzX2Nvbm5lY3RlZCA9IFRydWUKICAgICAgICBzZWxmLndpbmRvdy5lcV9sb2FkZWQgPSBUcnVlCiAgICAgICAgc2VsZi53aW5kb3cuZXFfb3JpZ2luYWxfZ2FpbnM9WzEuMF0qNwogICAgICAgIGZvciBzbGlkZXIgaW4gc2VsZi53aW5kb3cuZXFfc2xpZGVyczogc2xpZGVyLnNldFZhbHVlKDIpCiAgICAgICAgc2VsZi53aW5kb3cuc2V0X2VuYWJsZWQoVHJ1ZSkKICAgICAgICBzZWxmLndpbmRvdy5lcV9yZXNldC5jbGljaygpCiAgICAgICAgIyBHZW1pbmkgcm91bmQ6IHJlc2V0IG9ubHkgemVyb2VzIHRoZSBzbGlkZXJzOyB0aGUgc2luZ2xlCiAgICAgICAgIyDlupTnlKjlnYfooaHlmaggY29tbWl0IHdyaXRlcyB0byB0aGUgc3BlYWtlci4KICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGFjdGlvbnMsIFtdKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi53aW5kb3cuZXFfcmVzZXQudGV4dCgpLCAn6YeN572u5Li6IDAgZEInKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShzZWxmLndpbmRvdy5lcV9hcHBseS5pc0VuYWJsZWQoKSkKICAgICAgICBzZWxmLndpbmRvdy5lcV9hcHBseS5jbGljaygpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChhY3Rpb25zWy0xXSwgKCdlcXVhbGl6ZXInLCBbMC4wXSAqIDcpKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICB1bml0dGVzdC5tYWluKCkK
+import asyncio
+import os
+import re
+import unittest
+
+os.environ.setdefault('QT_QPA_PLATFORM', 'offscreen')
+
+from design import STYLE
+import snapshot as snapshot_module
+from transport import Lighting
+from volume import ComputerVolume, VolumeUnavailable, is_aura_studio_5_name, select_aura_device
+
+
+class FakeEndpointVolume:
+    def __init__(self, percent=40, muted=False):
+        self.scalar = percent / 100.0
+        self.muted = muted
+
+    def GetMasterVolumeLevelScalar(self):
+        return self.scalar
+
+    def SetMasterVolumeLevelScalar(self, value, _context):
+        self.scalar = value
+
+    def GetMute(self):
+        return 1 if self.muted else 0
+
+    def SetMute(self, value, _context):
+        self.muted = bool(value)
+
+
+class FakeDevice:
+    def __init__(self, name, percent=40, muted=False, state=1):
+        self.FriendlyName = name
+        self.state = state
+        self.EndpointVolume = FakeEndpointVolume(percent, muted)
+
+
+class VolumeTests(unittest.TestCase):
+    def test_name_matching_is_specific(self):
+        self.assertTrue(is_aura_studio_5_name('Aura Studio 5'))
+        self.assertTrue(is_aura_studio_5_name('Speakers (Aura-Studio-5)'))
+        self.assertFalse(is_aura_studio_5_name('Aura Studio 4'))
+        self.assertFalse(is_aura_studio_5_name('Headphones'))
+        self.assertFalse(is_aura_studio_5_name(None))
+
+    def test_selects_only_active_aura_endpoint(self):
+        headphones = FakeDevice('Headphones', percent=10)
+        inactive = FakeDevice('Aura Studio 5', percent=20, state=2)
+        aura = FakeDevice('Speakers (Aura Studio 5)', percent=40)
+        self.assertIs(select_aura_device([headphones, inactive, aura]), aura)
+        self.assertIsNone(select_aura_device([headphones, inactive]))
+
+    def test_read_set_percent_and_mute_with_readback(self):
+        aura = FakeDevice('Aura Studio 5', percent=40, muted=True)
+        other = FakeDevice('Headphones', percent=10)
+        controller = ComputerVolume(lambda: [other, aura])
+        self.assertEqual(controller.read().percent, 40)
+        state = controller.set_percent(65)
+        self.assertEqual((state.percent, state.muted), (65, False))
+        self.assertEqual(other.EndpointVolume.scalar, 0.10)
+        self.assertTrue(controller.set_muted(True).muted)
+        self.assertFalse(controller.set_muted(False).muted)
+
+    def test_unavailable_and_invalid_percent(self):
+        controller = ComputerVolume(lambda: [FakeDevice('Headphones')])
+        with self.assertRaises(VolumeUnavailable):
+            controller.read()
+        aura = ComputerVolume(lambda: [FakeDevice('Aura Studio 5')])
+        for value in (-1, 101, True, 1.5):
+            with self.assertRaises(ValueError):
+                aura.set_percent(value)
+
+
+class FakeSession:
+    def __init__(self):
+        self.light = Lighting(
+            enabled=False, brightness=20, pattern=17, dynamics=1, element=1,
+            pattern_brightness={16: 60, 17: 25},
+            colors={16: (0xc0, 1, 2, 3), 17: (0xc0, 9, 9, 9)})
+        self.eq_gains = [1.0] * 7
+        self.standby = 600
+        self.calls = []
+
+    def _replace(self, **changes):
+        values = dict(
+            enabled=self.light.enabled, brightness=self.light.brightness,
+            pattern=self.light.pattern, dynamics=self.light.dynamics,
+            element=self.light.element,
+            pattern_brightness=self.light.pattern_brightness,
+            colors=self.light.colors)
+        values.update(changes)
+        self.light = Lighting(**values)
+        return self.light
+
+    async def set_pattern(self, pattern):
+        self.calls.append(('pattern', pattern)); return self._replace(pattern=pattern)
+
+    async def set_color(self, pattern, color):
+        self.calls.append(('color', pattern, color))
+        colors = dict(self.light.colors); colors[pattern] = tuple(color)
+        return self._replace(colors=colors)
+
+    async def set_brightness(self, value):
+        self.calls.append(('brightness', value)); return self._replace(brightness=value)
+
+    async def set_dynamics(self, value):
+        self.calls.append(('dynamics', value)); return self._replace(dynamics=value)
+
+    async def set_element(self, value):
+        self.calls.append(('element', value)); return self._replace(element=value)
+
+    async def set_switch(self, value):
+        self.calls.append(('switch', value)); return self._replace(enabled=bool(value))
+
+    async def read_equalizer(self):
+        return [(125 * (2 ** i), gain, 1, 1.0) for i, gain in enumerate(self.eq_gains)]
+
+    async def set_equalizer(self, gains):
+        self.calls.append(('equalizer', list(gains))); self.eq_gains = list(gains)
+        return await self.read_equalizer()
+
+    async def set_standby(self, seconds):
+        self.calls.append(('standby', seconds)); self.standby = seconds
+        return seconds, seconds
+
+    async def refresh(self):
+        return self.light
+
+
+class SnapshotTests(unittest.TestCase):
+    def test_capture_and_restore_connection_state(self):
+        original = Lighting(
+            enabled=True, brightness=64, pattern=16, dynamics=2, element=3,
+            pattern_brightness={16: 60, 17: 25},
+            colors={16: (0xc0, 10, 20, 30)})
+        bands = [(125, -1.0, 1, 1.0), (250, 0.5, 1, 1.0)]
+        snap = snapshot_module.capture(original, bands, 3600)
+        session = FakeSession()
+        result = asyncio.run(snapshot_module.restore(session, snap))
+        self.assertTrue(result['confirmed'])
+        self.assertEqual(session.light.enabled, True)
+        self.assertEqual(session.light.brightness, 64)
+        self.assertEqual(session.light.pattern, 16)
+        self.assertEqual(session.light.dynamics, 2)
+        self.assertEqual(session.light.element, 3)
+        self.assertEqual(session.light.colors[16], (0xc0, 10, 20, 30))
+        self.assertEqual(session.eq_gains, [-1.0, 0.5])
+        self.assertEqual(session.standby, 3600)
+
+
+class ButtonStyleTests(unittest.TestCase):
+    def test_no_pushbutton_state_changes_border_width(self):
+        widths = set()
+        for line in STYLE.splitlines():
+            if 'QPushButton' in line:
+                widths.update(re.findall(r'border:(\d+)px', line))
+        self.assertEqual(widths, {'1'})
+
+    def test_checked_buttons_keep_base_font_weight(self):
+        for selector in ('QPushButton#nav:checked', 'QPushButton#outline:checked',
+                         'QPushButton#pattern:checked'):
+            line = next(item for item in STYLE.splitlines() if selector in item)
+            self.assertIn('font-weight:500', line)
+
+
+class FakeVolumeController:
+    def __init__(self):
+        from volume import VolumeState
+        self.state = VolumeState('Aura Studio 5', 40, False)
+        self.calls = []
+
+    def read(self):
+        return self.state
+
+    def set_percent(self, percent):
+        from volume import VolumeState
+        self.calls.append(('percent', percent))
+        self.state = VolumeState(self.state.device_name, percent, False)
+        return self.state
+
+    def set_muted(self, muted):
+        from volume import VolumeState
+        self.calls.append(('muted', muted))
+        self.state = VolumeState(self.state.device_name, self.state.percent, muted)
+        return self.state
+
+
+class MainWindowVolumeAndGeometryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from PySide6.QtWidgets import QApplication
+        cls.app = QApplication.instance() or QApplication([])
+
+    def setUp(self):
+        import tempfile
+        from PySide6.QtCore import QSettings
+        import main
+        self.temp = tempfile.TemporaryDirectory()
+        settings = QSettings(os.path.join(self.temp.name, 'settings.ini'),
+                             QSettings.IniFormat)
+        self.controller = FakeVolumeController()
+        self.window = main.MainWindow(settings=settings,
+                                      volume_controller=self.controller)
+        self.window.show()
+        self._wait_volume()
+
+    def tearDown(self):
+        self.window.close()
+        self.app.processEvents()
+        self.temp.cleanup()
+
+    def _wait_volume(self):
+        import time
+        deadline = time.monotonic() + 4
+        while self.window.volume_task is not None and time.monotonic() < deadline:
+            self.app.processEvents(); time.sleep(0.01)
+        self.app.processEvents()
+
+    def test_volume_ui_reads_and_writes_matching_endpoint(self):
+        self.assertTrue(self.window.volume_slider.isEnabled())
+        self.assertEqual(self.window.volume_slider.value(), 40)
+        self.window.volume_slider.setValue(55)
+        self.window.volume_slider.sliderReleased.emit()
+        self._wait_volume()
+        self.assertIn(('percent', 55), self.controller.calls)
+        self.assertEqual(self.window.volume_value.text(), '55%')
+        self.window.volume_mute.click()
+        self._wait_volume()
+        self.assertIn(('muted', True), self.controller.calls)
+        self.assertEqual(self.window.volume_mute.text(), '取消静音')
+
+    def test_checked_and_focused_buttons_do_not_change_size(self):
+        self.window.navigate(0)
+        self.app.processEvents()
+        buttons = list(self.window.patterns.values()) + \
+            list(self.window.speed_buttons.values()) + \
+            list(self.window.area_buttons.values())
+        before = [(button.width(), button.height()) for button in buttons]
+        for button in buttons:
+            button.setChecked(True)
+            button.setFocus()
+            self.app.processEvents()
+            button.setChecked(False)
+        after = [(button.width(), button.height()) for button in buttons]
+        self.assertEqual(before, after)
+
+    def test_studio_restore_button_and_initial_operation_text(self):
+        studio = self.window.studio
+        self.assertFalse(studio.restore_button.isEnabled())
+        self.assertEqual(studio.operation.text(), '等待你的灵感')
+        from transport import Lighting
+        studio.update_light(Lighting(True, 50, 17, 2, 1, {17: 50},
+                                     {17: (0xc0, 1, 2, 3)}))
+        studio.set_connected(True)
+        studio.capture_snapshot()
+        self.assertTrue(studio.restore_button.isEnabled())
+        studio.set_connected(False)
+        self.assertFalse(studio.restore_button.isEnabled())
+
+    def test_workshop_steps_renumber_and_color_is_visible(self):
+        studio = self.window.studio
+        self.assertIn('#', studio.edit_color.text())
+        for _ in range(3):
+            studio.add_step()
+        studio.step_list.setCurrentRow(0)
+        studio.remove_step()
+        labels = [studio.step_list.item(i).text() for i in range(2)]
+        self.assertTrue(labels[0].startswith('01'))
+        self.assertTrue(labels[1].startswith('02'))
+
+    def test_delete_work_without_selection_gives_feedback(self):
+        studio = self.window.studio
+        studio.work_combo.setCurrentIndex(0)
+        studio.delete_work()
+        self.assertEqual(studio.operation.text(), '请先选择要删除的作品')
+
+    def test_saved_eq_delete_available_offline(self):
+        import presets
+        from unittest.mock import patch
+        with patch.object(presets, 'load',
+                          return_value=[{'name': '夜间', 'gains': [0] * 7}]):
+            self.window.is_connected = False
+            self.window.eq_loaded = False
+            self.window.load_saved_presets()
+            self.window.set_enabled(False)
+        self.assertTrue(self.window.saved_combo.isEnabled())
+        self.assertTrue(self.window.saved_delete.isEnabled())
+        self.assertFalse(self.window.saved_apply.isEnabled())
+
+    def test_eq_zero_button_only_zeroes_until_apply(self):
+        actions = []
+
+        class Worker:
+            def send(self, action, value=None, future=None):
+                actions.append((action, value))
+
+            def isRunning(self):
+                return False
+
+        self.window.worker = Worker()
+        self.window.is_connected = True
+        self.window.eq_loaded = True
+        self.window.eq_original_gains=[1.0]*7
+        for slider in self.window.eq_sliders: slider.setValue(2)
+        self.window.set_enabled(True)
+        self.window.eq_reset.click()
+        # Gemini round: reset only zeroes the sliders; the single
+        # 应用均衡器 commit writes to the speaker.
+        self.assertEqual(actions, [])
+        self.assertEqual(self.window.eq_reset.text(), '重置为 0 dB')
+        self.assertTrue(self.window.eq_apply.isEnabled())
+        self.window.eq_apply.click()
+        self.assertEqual(actions[-1], ('equalizer', [0.0] * 7))
+
+
+if __name__ == '__main__':
+    unittest.main()

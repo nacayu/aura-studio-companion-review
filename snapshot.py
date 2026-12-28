@@ -1,1 +1,161 @@
-IiIiQ2FwdHVyZSBhbmQgcmVzdG9yZSB0aGUgc3BlYWtlciBzdGF0ZSBzZWVuIHdoZW4gYSBzZXNzaW9uIGNvbm5lY3RzLgoKVGhpcyBpcyBpbnRlbnRpb25hbGx5IG5vdCBhIGZhY3RvcnkgcmVzZXQ6IGl0IG9ubHkgcmUtYXBwbGllcyB2YWx1ZXMgdGhhdAp3ZXJlIHJlYWQgZnJvbSB0aGUgc3BlYWtlciBhdCBjb25uZWN0aW9uIHRpbWUsIHRocm91Z2ggdGhlIHNhbWUgdmVyaWZpZWQKc2V0dGVycyB1c2VkIGJ5IHRoZSByZXN0IG9mIHRoZSBhcHAuCiIiIgpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCgoKQGRhdGFjbGFzcyhmcm96ZW49VHJ1ZSkKY2xhc3MgU25hcHNob3Q6CiAgICBlbmFibGVkOiBib29sCiAgICBicmlnaHRuZXNzOiBpbnQKICAgIHBhdHRlcm46IGludAogICAgZHluYW1pY3M6IGludAogICAgZWxlbWVudDogaW50CiAgICBjb2xvcjogdHVwbGUgPSAoKQogICAgZXF1YWxpemVyX2dhaW5zOiB0dXBsZSA9ICgpCiAgICBzdGFuZGJ5X3NlY29uZHM6IGludCB8IE5vbmUgPSBOb25lCiAgICBwYXR0ZXJuX2JyaWdodG5lc3M6IGRpY3QgPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9ZGljdCkKCgpkZWYgY2FwdHVyZShsaWdodCwgZXF1YWxpemVyX2JhbmRzPSgpLCBzdGFuZGJ5X3NlY29uZHM9Tm9uZSk6CiAgICBpZiBsaWdodCBpcyBOb25lOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ+i/mOayoeacieivu+WIsOmfs+WTjeeBr+WFieeKtuaAge+8jOaXoOazleiusOW9lei/nuaOpeaXtueKtuaAgScpCiAgICBnYWlucyA9IHR1cGxlKGZsb2F0KGJhbmRbMV0pIGZvciBiYW5kIGluIChlcXVhbGl6ZXJfYmFuZHMgb3IgKCkpKQogICAgY29sb3IgPSB0dXBsZShsaWdodC5jb2xvcnMuZ2V0KGxpZ2h0LnBhdHRlcm4sICgpKSkKICAgIHJldHVybiBTbmFwc2hvdCgKICAgICAgICBlbmFibGVkPWJvb2wobGlnaHQuZW5hYmxlZCksCiAgICAgICAgYnJpZ2h0bmVzcz1pbnQobGlnaHQuYnJpZ2h0bmVzcyksCiAgICAgICAgcGF0dGVybj1pbnQobGlnaHQucGF0dGVybiksCiAgICAgICAgZHluYW1pY3M9aW50KGxpZ2h0LmR5bmFtaWNzKSwKICAgICAgICBlbGVtZW50PWludChsaWdodC5lbGVtZW50KSwKICAgICAgICBjb2xvcj1jb2xvciwKICAgICAgICBlcXVhbGl6ZXJfZ2FpbnM9Z2FpbnMsCiAgICAgICAgc3RhbmRieV9zZWNvbmRzPXN0YW5kYnlfc2Vjb25kcywKICAgICAgICBwYXR0ZXJuX2JyaWdodG5lc3M9ZGljdChsaWdodC5wYXR0ZXJuX2JyaWdodG5lc3MpLAogICAgKQoKCmFzeW5jIGRlZiByZXN0b3JlKHNlc3Npb24sIHNuYXBzaG90KToKICAgICIiIlJlc3RvcmUgYSBjYXB0dXJlZCBzbmFwc2hvdCwgYmVzdCBlZmZvcnQsIGFuZCB2ZXJpZnkgdGhlIHJlYWQtYmFjay4KCiAgICBPbmUgZmFpbGluZyBmaWVsZCBtdXN0IG5vdCBzdHJhbmQgdGhlIHJlc3Q6IGV2ZXJ5IGZpZWxkIGlzIGF0dGVtcHRlZCwKICAgIG1pc3NpbmcvaW52YWxpZCBjYXB0dXJlZCB2YWx1ZXMgYmVjb21lIHdhcm5pbmdzLCBhbmQgYW55IGZhaWx1cmUgaXMKICAgIHJlcG9ydGVkIHRvZ2V0aGVyIGF0IHRoZSBlbmQgaW5zdGVhZCBvZiBhYm9ydGluZyBoYWxmd2F5IHNpbGVudGx5LgogICAgIiIiCiAgICBpZiBzZXNzaW9uIGlzIE5vbmUgb3IgZ2V0YXR0cihzZXNzaW9uLCAnbGlnaHQnLCBOb25lKSBpcyBOb25lOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcign6Z+z5ZON5pyq6L+e5o6lJykKICAgIHdhcm5pbmdzID0gW10KICAgIGZhaWx1cmVzID0gW10KCiAgICBhc3luYyBkZWYgYXR0ZW1wdChsYWJlbCwgY29yb19mYWN0b3J5KToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJldHVybiBhd2FpdCBjb3JvX2ZhY3RvcnkoKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICBmYWlsdXJlcy5hcHBlbmQoZid7bGFiZWx977yIe2V4Y33vvIknKQogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgIGlmIHR5cGUoc25hcHNob3QucGF0dGVybikgaXMgbm90IGludDoKICAgICAgICB3YXJuaW5ncy5hcHBlbmQoJ+i/nuaOpeaXtueahOeBr+aViOaXoOaViO+8jOW3suS/neeVmeW9k+WJjeeBr+aViCcpCiAgICBlbGlmIHNuYXBzaG90LnBhdHRlcm4gIT0gc2Vzc2lvbi5saWdodC5wYXR0ZXJuOgogICAgICAgIGlmIHNuYXBzaG90LnBhdHRlcm4gaW4gc2Vzc2lvbi5saWdodC5wYXR0ZXJuX2JyaWdodG5lc3M6CiAgICAgICAgICAgIGF3YWl0IGF0dGVtcHQoJ+eBr+aViCcsIGxhbWJkYTogc2Vzc2lvbi5zZXRfcGF0dGVybihzbmFwc2hvdC5wYXR0ZXJuKSkKICAgICAgICBlbHNlOgogICAgICAgICAgICB3YXJuaW5ncy5hcHBlbmQoJ+i/nuaOpeaXtueahOeBr+aViOW9k+WJjeS4jeWPr+eUqO+8jOW3suS/neeVmeW9k+WJjeeBr+aViCcpCgogICAgaWYgbGVuKHNuYXBzaG90LmNvbG9yKSA9PSA0IGFuZCBzbmFwc2hvdC5jb2xvclswXSA9PSAweGMwOgogICAgICAgIGN1cnJlbnRfY29sb3IgPSBzZXNzaW9uLmxpZ2h0LmNvbG9ycy5nZXQoc2Vzc2lvbi5saWdodC5wYXR0ZXJuLCAoKSkKICAgICAgICBpZiBzZXNzaW9uLmxpZ2h0LnBhdHRlcm4gPT0gc25hcHNob3QucGF0dGVybiBhbmQgbGVuKGN1cnJlbnRfY29sb3IpID09IDQgXAogICAgICAgICAgICAgICAgYW5kIGN1cnJlbnRfY29sb3JbMF0gPT0gMHhjMDoKICAgICAgICAgICAgaWYgdHVwbGUoY3VycmVudF9jb2xvcikgIT0gdHVwbGUoc25hcHNob3QuY29sb3IpOgogICAgICAgICAgICAgICAgYXdhaXQgYXR0ZW1wdCgn6aKc6ImyJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFtYmRhOiBzZXNzaW9uLnNldF9jb2xvcihzbmFwc2hvdC5wYXR0ZXJuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHR1cGxlKHNuYXBzaG90LmNvbG9yKSkpCiAgICAgICAgZWxpZiBzZXNzaW9uLmxpZ2h0LnBhdHRlcm4gPT0gc25hcHNob3QucGF0dGVybjoKICAgICAgICAgICAgd2FybmluZ3MuYXBwZW5kKCflvZPliY3nga/mlYjkuI3mlK/mjIHmgaLlpI3ov57mjqXml7bnmoTpopzoibInKQoKICAgIGZvciBsYWJlbCwgdmFsdWUsIGN1cnJlbnQsIHNldHRlciwgdmFsaWQgaW4gKAogICAgICAgICAgICAoJ+S6ruW6picsIHNuYXBzaG90LmJyaWdodG5lc3MsIHNlc3Npb24ubGlnaHQuYnJpZ2h0bmVzcywKICAgICAgICAgICAgIHNlc3Npb24uc2V0X2JyaWdodG5lc3MsCiAgICAgICAgICAgICB0eXBlKHNuYXBzaG90LmJyaWdodG5lc3MpIGlzIGludCBhbmQgMCA8PSBzbmFwc2hvdC5icmlnaHRuZXNzIDw9IDEwMCksCiAgICAgICAgICAgICgn5Yqo5oCB5by65bqmJywgc25hcHNob3QuZHluYW1pY3MsIHNlc3Npb24ubGlnaHQuZHluYW1pY3MsCiAgICAgICAgICAgICBzZXNzaW9uLnNldF9keW5hbWljcywKICAgICAgICAgICAgIHR5cGUoc25hcHNob3QuZHluYW1pY3MpIGlzIGludCBhbmQgc25hcHNob3QuZHluYW1pY3MgaW4gKDEsIDIsIDMpKSwKICAgICAgICAgICAgKCfnga/lhYnljLrln58nLCBzbmFwc2hvdC5lbGVtZW50LCBzZXNzaW9uLmxpZ2h0LmVsZW1lbnQsCiAgICAgICAgICAgICBzZXNzaW9uLnNldF9lbGVtZW50LAogICAgICAgICAgICAgdHlwZShzbmFwc2hvdC5lbGVtZW50KSBpcyBpbnQgYW5kIHNuYXBzaG90LmVsZW1lbnQgaW4gKDEsIDIsIDMpKSk6CiAgICAgICAgaWYgbm90IHZhbGlkOgogICAgICAgICAgICB3YXJuaW5ncy5hcHBlbmQoZifov57mjqXml7bnmoR7bGFiZWx95peg5pWI77yM5bey5L+d55WZ5b2T5YmNe2xhYmVsfScpCiAgICAgICAgZWxpZiB2YWx1ZSAhPSBjdXJyZW50OgogICAgICAgICAgICBhd2FpdCBhdHRlbXB0KGxhYmVsLCBsYW1iZGEgc2V0dGVyPXNldHRlciwgdmFsdWU9dmFsdWU6IHNldHRlcih2YWx1ZSkpCgogICAgaWYgdHlwZShzbmFwc2hvdC5lbmFibGVkKSBpcyBub3QgYm9vbDoKICAgICAgICB3YXJuaW5ncy5hcHBlbmQoJ+i/nuaOpeaXtueahOeBr+WFieW8gOWFs+aXoOaViO+8jOW3suS/neeVmeW9k+WJjeW8gOWFsycpCiAgICBlbGlmIHNuYXBzaG90LmVuYWJsZWQgIT0gc2Vzc2lvbi5saWdodC5lbmFibGVkOgogICAgICAgIGF3YWl0IGF0dGVtcHQoJ+eBr+WFieW8gOWFsycsIGxhbWJkYTogc2Vzc2lvbi5zZXRfc3dpdGNoKHNuYXBzaG90LmVuYWJsZWQpKQoKICAgIGVxdWFsaXplciA9IE5vbmUKICAgIGlmIHNuYXBzaG90LmVxdWFsaXplcl9nYWluczoKICAgICAgICBhc3luYyBkZWYgcmVzdG9yZV9lcSgpOgogICAgICAgICAgICBhd2FpdCBzZXNzaW9uLnJlYWRfZXF1YWxpemVyKCkKICAgICAgICAgICAgYmFuZHMgPSBhd2FpdCBzZXNzaW9uLnNldF9lcXVhbGl6ZXIobGlzdChzbmFwc2hvdC5lcXVhbGl6ZXJfZ2FpbnMpKQogICAgICAgICAgICBnYWlucyA9IFtiYW5kWzFdIGZvciBiYW5kIGluIGJhbmRzXQogICAgICAgICAgICBpZiBsZW4oZ2FpbnMpICE9IGxlbihzbmFwc2hvdC5lcXVhbGl6ZXJfZ2FpbnMpIG9yIGFueSgKICAgICAgICAgICAgICAgICAgICBhYnMoZ290IC0gd2FudGVkKSA+IDAuMDUKICAgICAgICAgICAgICAgICAgICBmb3IgZ290LCB3YW50ZWQgaW4gemlwKGdhaW5zLCBzbmFwc2hvdC5lcXVhbGl6ZXJfZ2FpbnMpKToKICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcign6Z+z5ZON5rKh5pyJ56Gu6K6k6L+e5o6l5pe255qE5Z2H6KGh5Zmo6K6+572uJykKICAgICAgICAgICAgcmV0dXJuIGdhaW5zCiAgICAgICAgZXF1YWxpemVyID0gYXdhaXQgYXR0ZW1wdCgn5Z2H6KGh5ZmoJywgcmVzdG9yZV9lcSkKICAgIGVsc2U6CiAgICAgICAgd2FybmluZ3MuYXBwZW5kKCfov57mjqXml7bmnKror7vliLDlnYfooaHlmajvvIzmnKrmgaLlpI3lnYfooaHlmagnKQoKICAgIHN0YW5kYnkgPSBOb25lCiAgICBpZiBzbmFwc2hvdC5zdGFuZGJ5X3NlY29uZHMgaXMgTm9uZToKICAgICAgICB3YXJuaW5ncy5hcHBlbmQoJ+i/nuaOpeaXtuacquivu+WIsOiHquWKqOW+heacuu+8jOacquaBouWkjeiHquWKqOW+heacuicpCiAgICBlbGlmIHR5cGUoc25hcHNob3Quc3RhbmRieV9zZWNvbmRzKSBpcyBub3QgaW50IG9yIFwKICAgICAgICAgICAgc25hcHNob3Quc3RhbmRieV9zZWNvbmRzIG5vdCBpbiAoMCwgNjAwLCAzNjAwLCA3MjAwLCAxNDQwMCk6CiAgICAgICAgd2FybmluZ3MuYXBwZW5kKCfov57mjqXml7bnmoToh6rliqjlvoXmnLrml7bpl7TkuI3lj5fmlK/mjIHvvIzmnKrmgaLlpI3oh6rliqjlvoXmnLonKQogICAgZWxzZToKICAgICAgICBhc3luYyBkZWYgcmVzdG9yZV9zdGFuZGJ5KCk6CiAgICAgICAgICAgIHNldHRpbmcsIF8gPSBhd2FpdCBzZXNzaW9uLnNldF9zdGFuZGJ5KHNuYXBzaG90LnN0YW5kYnlfc2Vjb25kcykKICAgICAgICAgICAgaWYgc2V0dGluZyAhPSBzbmFwc2hvdC5zdGFuZGJ5X3NlY29uZHM6CiAgICAgICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ+mfs+WTjeayoeacieehruiupOi/nuaOpeaXtueahOW+heacuuiuvue9ricpCiAgICAgICAgICAgIHJldHVybiBzZXR0aW5nCiAgICAgICAgc3RhbmRieSA9IGF3YWl0IGF0dGVtcHQoJ+iHquWKqOW+heacuicsIHJlc3RvcmVfc3RhbmRieSkKCiAgICBhd2FpdCBhdHRlbXB0KCfnirbmgIHor7vlm54nLCBzZXNzaW9uLnJlZnJlc2gpCiAgICBsaWdodCA9IHNlc3Npb24ubGlnaHQKICAgIG1pc21hdGNoZXMgPSBbXQogICAgaWYgdHlwZShzbmFwc2hvdC5lbmFibGVkKSBpcyBib29sIGFuZCBsaWdodC5lbmFibGVkICE9IHNuYXBzaG90LmVuYWJsZWQ6CiAgICAgICAgbWlzbWF0Y2hlcy5hcHBlbmQoJ+eBr+WFieW8gOWFsycpCiAgICBpZiB0eXBlKHNuYXBzaG90LmJyaWdodG5lc3MpIGlzIGludCBhbmQgMCA8PSBzbmFwc2hvdC5icmlnaHRuZXNzIDw9IDEwMCBcCiAgICAgICAgICAgIGFuZCBsaWdodC5icmlnaHRuZXNzICE9IHNuYXBzaG90LmJyaWdodG5lc3M6CiAgICAgICAgbWlzbWF0Y2hlcy5hcHBlbmQoJ+S6ruW6picpCiAgICBpZiB0eXBlKHNuYXBzaG90LnBhdHRlcm4pIGlzIGludCBhbmQgbGlnaHQucGF0dGVybiAhPSBzbmFwc2hvdC5wYXR0ZXJuIFwKICAgICAgICAgICAgYW5kIG5vdCBhbnkoJ+eBr+aViCcgaW4gaXRlbSBmb3IgaXRlbSBpbiB3YXJuaW5ncyk6CiAgICAgICAgbWlzbWF0Y2hlcy5hcHBlbmQoJ+eBr+aViCcpCiAgICBpZiB0eXBlKHNuYXBzaG90LmR5bmFtaWNzKSBpcyBpbnQgYW5kIHNuYXBzaG90LmR5bmFtaWNzIGluICgxLCAyLCAzKSBcCiAgICAgICAgICAgIGFuZCBsaWdodC5keW5hbWljcyAhPSBzbmFwc2hvdC5keW5hbWljczoKICAgICAgICBtaXNtYXRjaGVzLmFwcGVuZCgn5Yqo5oCB5by65bqmJykKICAgIGlmIHR5cGUoc25hcHNob3QuZWxlbWVudCkgaXMgaW50IGFuZCBzbmFwc2hvdC5lbGVtZW50IGluICgxLCAyLCAzKSBcCiAgICAgICAgICAgIGFuZCBsaWdodC5lbGVtZW50ICE9IHNuYXBzaG90LmVsZW1lbnQ6CiAgICAgICAgbWlzbWF0Y2hlcy5hcHBlbmQoJ+eBr+WFieWMuuWfnycpCiAgICAjIEEgZmllbGQgdGhhdCBhbHJlYWR5IGZhaWxlZCBpcyByZXBvcnRlZCBvbmNlLCB3aXRoIGl0cyByZWFzb24uCiAgICBtaXNtYXRjaGVzID0gW25hbWUgZm9yIG5hbWUgaW4gbWlzbWF0Y2hlcwogICAgICAgICAgICAgICAgICBpZiBub3QgYW55KGl0ZW0uc3RhcnRzd2l0aChuYW1lKSBmb3IgaXRlbSBpbiBmYWlsdXJlcyldCiAgICBpZiBmYWlsdXJlcyBvciBtaXNtYXRjaGVzOgogICAgICAgIHBhcnRzID0gW10KICAgICAgICBpZiBmYWlsdXJlczoKICAgICAgICAgICAgcGFydHMuYXBwZW5kKCfmnKrmgaLlpI3vvJonICsgJ+OAgScuam9pbihmYWlsdXJlcykpCiAgICAgICAgaWYgbWlzbWF0Y2hlczoKICAgICAgICAgICAgcGFydHMuYXBwZW5kKCfmgaLlpI3lkI7or7vlm57kuI3kuIDoh7TvvJonICsgJ+OAgScuam9pbihtaXNtYXRjaGVzKSkKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ++8mycuam9pbihwYXJ0cykpCgogICAgcmV0dXJuIHsKICAgICAgICAnY29uZmlybWVkJzogVHJ1ZSwKICAgICAgICAnd2FybmluZ3MnOiB3YXJuaW5ncywKICAgICAgICAnZXF1YWxpemVyX2dhaW5zJzogZXF1YWxpemVyLAogICAgICAgICdhdXRvX3N0YW5kYnlfc2Vjb25kcyc6IHN0YW5kYnksCiAgICB9Cg==
+"""Capture and restore the speaker state seen when a session connects.
+
+This is intentionally not a factory reset: it only re-applies values that
+were read from the speaker at connection time, through the same verified
+setters used by the rest of the app.
+"""
+from dataclasses import dataclass, field
+
+
+@dataclass(frozen=True)
+class Snapshot:
+    enabled: bool
+    brightness: int
+    pattern: int
+    dynamics: int
+    element: int
+    color: tuple = ()
+    equalizer_gains: tuple = ()
+    standby_seconds: int | None = None
+    pattern_brightness: dict = field(default_factory=dict)
+
+
+def capture(light, equalizer_bands=(), standby_seconds=None):
+    if light is None:
+        raise ValueError('还没有读到音响灯光状态，无法记录连接时状态')
+    gains = tuple(float(band[1]) for band in (equalizer_bands or ()))
+    color = tuple(light.colors.get(light.pattern, ()))
+    return Snapshot(
+        enabled=bool(light.enabled),
+        brightness=int(light.brightness),
+        pattern=int(light.pattern),
+        dynamics=int(light.dynamics),
+        element=int(light.element),
+        color=color,
+        equalizer_gains=gains,
+        standby_seconds=standby_seconds,
+        pattern_brightness=dict(light.pattern_brightness),
+    )
+
+
+async def restore(session, snapshot):
+    """Restore a captured snapshot, best effort, and verify the read-back.
+
+    One failing field must not strand the rest: every field is attempted,
+    missing/invalid captured values become warnings, and any failure is
+    reported together at the end instead of aborting halfway silently.
+    """
+    if session is None or getattr(session, 'light', None) is None:
+        raise RuntimeError('音响未连接')
+    warnings = []
+    failures = []
+
+    async def attempt(label, coro_factory):
+        try:
+            return await coro_factory()
+        except Exception as exc:
+            failures.append(f'{label}（{exc}）')
+            return None
+
+    if type(snapshot.pattern) is not int:
+        warnings.append('连接时的灯效无效，已保留当前灯效')
+    elif snapshot.pattern != session.light.pattern:
+        if snapshot.pattern in session.light.pattern_brightness:
+            await attempt('灯效', lambda: session.set_pattern(snapshot.pattern))
+        else:
+            warnings.append('连接时的灯效当前不可用，已保留当前灯效')
+
+    if len(snapshot.color) == 4 and snapshot.color[0] == 0xc0:
+        current_color = session.light.colors.get(session.light.pattern, ())
+        if session.light.pattern == snapshot.pattern and len(current_color) == 4 \
+                and current_color[0] == 0xc0:
+            if tuple(current_color) != tuple(snapshot.color):
+                await attempt('颜色',
+                              lambda: session.set_color(snapshot.pattern,
+                                                        tuple(snapshot.color)))
+        elif session.light.pattern == snapshot.pattern:
+            warnings.append('当前灯效不支持恢复连接时的颜色')
+
+    for label, value, current, setter, valid in (
+            ('亮度', snapshot.brightness, session.light.brightness,
+             session.set_brightness,
+             type(snapshot.brightness) is int and 0 <= snapshot.brightness <= 100),
+            ('动态强度', snapshot.dynamics, session.light.dynamics,
+             session.set_dynamics,
+             type(snapshot.dynamics) is int and snapshot.dynamics in (1, 2, 3)),
+            ('灯光区域', snapshot.element, session.light.element,
+             session.set_element,
+             type(snapshot.element) is int and snapshot.element in (1, 2, 3))):
+        if not valid:
+            warnings.append(f'连接时的{label}无效，已保留当前{label}')
+        elif value != current:
+            await attempt(label, lambda setter=setter, value=value: setter(value))
+
+    if type(snapshot.enabled) is not bool:
+        warnings.append('连接时的灯光开关无效，已保留当前开关')
+    elif snapshot.enabled != session.light.enabled:
+        await attempt('灯光开关', lambda: session.set_switch(snapshot.enabled))
+
+    equalizer = None
+    if snapshot.equalizer_gains:
+        async def restore_eq():
+            await session.read_equalizer()
+            bands = await session.set_equalizer(list(snapshot.equalizer_gains))
+            gains = [band[1] for band in bands]
+            if len(gains) != len(snapshot.equalizer_gains) or any(
+                    abs(got - wanted) > 0.05
+                    for got, wanted in zip(gains, snapshot.equalizer_gains)):
+                raise RuntimeError('音响没有确认连接时的均衡器设置')
+            return gains
+        equalizer = await attempt('均衡器', restore_eq)
+    else:
+        warnings.append('连接时未读到均衡器，未恢复均衡器')
+
+    standby = None
+    if snapshot.standby_seconds is None:
+        warnings.append('连接时未读到自动待机，未恢复自动待机')
+    elif type(snapshot.standby_seconds) is not int or \
+            snapshot.standby_seconds not in (0, 600, 3600, 7200, 14400):
+        warnings.append('连接时的自动待机时间不受支持，未恢复自动待机')
+    else:
+        async def restore_standby():
+            setting, _ = await session.set_standby(snapshot.standby_seconds)
+            if setting != snapshot.standby_seconds:
+                raise RuntimeError('音响没有确认连接时的待机设置')
+            return setting
+        standby = await attempt('自动待机', restore_standby)
+
+    await attempt('状态读回', session.refresh)
+    light = session.light
+    mismatches = []
+    if type(snapshot.enabled) is bool and light.enabled != snapshot.enabled:
+        mismatches.append('灯光开关')
+    if type(snapshot.brightness) is int and 0 <= snapshot.brightness <= 100 \
+            and light.brightness != snapshot.brightness:
+        mismatches.append('亮度')
+    if type(snapshot.pattern) is int and light.pattern != snapshot.pattern \
+            and not any('灯效' in item for item in warnings):
+        mismatches.append('灯效')
+    if type(snapshot.dynamics) is int and snapshot.dynamics in (1, 2, 3) \
+            and light.dynamics != snapshot.dynamics:
+        mismatches.append('动态强度')
+    if type(snapshot.element) is int and snapshot.element in (1, 2, 3) \
+            and light.element != snapshot.element:
+        mismatches.append('灯光区域')
+    # A field that already failed is reported once, with its reason.
+    mismatches = [name for name in mismatches
+                  if not any(item.startswith(name) for item in failures)]
+    if failures or mismatches:
+        parts = []
+        if failures:
+            parts.append('未恢复：' + '、'.join(failures))
+        if mismatches:
+            parts.append('恢复后读回不一致：' + '、'.join(mismatches))
+        raise RuntimeError('；'.join(parts))
+
+    return {
+        'confirmed': True,
+        'warnings': warnings,
+        'equalizer_gains': equalizer,
+        'auto_standby_seconds': standby,
+    }

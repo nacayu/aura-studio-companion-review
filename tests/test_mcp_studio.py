@@ -1,1 +1,35 @@
-aW1wb3J0IGFzeW5jaW8KaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdW5pdHRlc3QKZnJvbSB1bml0dGVzdC5tb2NrIGltcG9ydCBwYXRjaApmcm9tIG1jcCBpbXBvcnQgQ2xpZW50U2Vzc2lvbiwgU3RkaW9TZXJ2ZXJQYXJhbWV0ZXJzCmZyb20gbWNwLmNsaWVudC5zdGRpbyBpbXBvcnQgc3RkaW9fY2xpZW50CmltcG9ydCBicmlkZ2UKCmNsYXNzIE1DUEludGVncmF0aW9uVGVzdCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9tY3BfcHJvdG9jb2xfcm91dGVzX3RvX2Rlc2t0b3BfYW5kX3NhdmVzX3dvcmsoc2VsZik6CiAgICAgICAgYXN5bmMgZGVmIHJ1bihmb2xkZXIpOgogICAgICAgICAgICB3aXRoIHBhdGNoLmRpY3Qob3MuZW52aXJvbix7J0xPQ0FMQVBQREFUQSc6Zm9sZGVyfSk6CiAgICAgICAgICAgICAgICBzZXJ2ZXI9YnJpZGdlLkJyaWRnZShsYW1iZGEgcmVxdWVzdDp7J2NvbmZpcm1lZCc6VHJ1ZSwnYWN0aW9uJzpyZXF1ZXN0WydhY3Rpb24nXX0pCiAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgcGFyYW1zPVN0ZGlvU2VydmVyUGFyYW1ldGVycyhjb21tYW5kPXN5cy5leGVjdXRhYmxlLGFyZ3M9W3N0cihQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50LnBhcmVudC8nbWNwX3NlcnZlci5weScpXSxlbnY9eyoqb3MuZW52aXJvbiwnTE9DQUxBUFBEQVRBJzpmb2xkZXJ9KQogICAgICAgICAgICAgICAgICAgIGFzeW5jIHdpdGggc3RkaW9fY2xpZW50KHBhcmFtcykgYXMgKHJlYWRlcix3cml0ZXIpOgogICAgICAgICAgICAgICAgICAgICAgICBhc3luYyB3aXRoIENsaWVudFNlc3Npb24ocmVhZGVyLHdyaXRlcikgYXMgY2xpZW50OgogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXdhaXQgY2xpZW50LmluaXRpYWxpemUoKTsgdG9vbHM9YXdhaXQgY2xpZW50Lmxpc3RfdG9vbHMoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRJbignc2F2ZV9saWdodGluZ193b3JrJyxbdC5uYW1lIGZvciB0IGluIHRvb2xzLnRvb2xzXSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuYXNzZXJ0SW4oJ2NvbXB1dGVyX3ZvbHVtZV9zdGF0dXMnLFt0Lm5hbWUgZm9yIHQgaW4gdG9vbHMudG9vbHNdKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRJbignc2V0X2NvbXB1dGVyX3ZvbHVtZScsW3QubmFtZSBmb3IgdCBpbiB0b29scy50b29sc10pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQ9YXdhaXQgY2xpZW50LmNhbGxfdG9vbCgnc2V0X2xpZ2h0aW5nJyx7J2JyaWdodG5lc3MnOjQxfSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVzdWx0LmlzRXJyb3IpOyBzZWxmLmFzc2VydEVxdWFsKChyZXN1bHQuc3RydWN0dXJlZENvbnRlbnQgb3IganNvbi5sb2FkcyhyZXN1bHQuY29udGVudFswXS50ZXh0KSlbJ2FjdGlvbiddLCdzY2VuZScpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQ9YXdhaXQgY2xpZW50LmNhbGxfdG9vbCgnc2F2ZV9saWdodGluZ193b3JrJyx7J25hbWUnOifmtYvor5XkvZzlk4EnLCdzdGVwcyc6W3snc2Vjb25kcyc6NCwnc2NlbmUnOnsnYnJpZ2h0bmVzcyc6MzB9fV19KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShyZXN1bHQuaXNFcnJvcik7IHNlbGYuYXNzZXJ0VHJ1ZSgocmVzdWx0LnN0cnVjdHVyZWRDb250ZW50IG9yIGpzb24ubG9hZHMocmVzdWx0LmNvbnRlbnRbMF0udGV4dCkpWydzYXZlZCddKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0PWF3YWl0IGNsaWVudC5jYWxsX3Rvb2woJ2xpc3RfbGlnaHRpbmdfd29ya3MnLHt9KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgocmVzdWx0LnN0cnVjdHVyZWRDb250ZW50IG9yIGpzb24ubG9hZHMocmVzdWx0LmNvbnRlbnRbMF0udGV4dCkpWyd3b3JrcyddWzBdWyduYW1lJ10sJ+a1i+ivleS9nOWTgScpCiAgICAgICAgICAgICAgICBmaW5hbGx5OiBzZXJ2ZXIuY2xvc2UoKQogICAgICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgZm9sZGVyOiBhc3luY2lvLnJ1bihydW4oZm9sZGVyKSkKCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOiB1bml0dGVzdC5tYWluKCkK
+import asyncio
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+from mcp import ClientSession, StdioServerParameters
+from mcp.client.stdio import stdio_client
+import bridge
+
+class MCPIntegrationTest(unittest.TestCase):
+    def test_mcp_protocol_routes_to_desktop_and_saves_work(self):
+        async def run(folder):
+            with patch.dict(os.environ,{'LOCALAPPDATA':folder}):
+                server=bridge.Bridge(lambda request:{'confirmed':True,'action':request['action']})
+                try:
+                    params=StdioServerParameters(command=sys.executable,args=[str(Path(__file__).resolve().parent.parent/'mcp_server.py')],env={**os.environ,'LOCALAPPDATA':folder})
+                    async with stdio_client(params) as (reader,writer):
+                        async with ClientSession(reader,writer) as client:
+                            await client.initialize(); tools=await client.list_tools()
+                            self.assertIn('save_lighting_work',[t.name for t in tools.tools])
+                            self.assertIn('computer_volume_status',[t.name for t in tools.tools])
+                            self.assertIn('set_computer_volume',[t.name for t in tools.tools])
+                            result=await client.call_tool('set_lighting',{'brightness':41})
+                            self.assertFalse(result.isError); self.assertEqual((result.structuredContent or json.loads(result.content[0].text))['action'],'scene')
+                            result=await client.call_tool('save_lighting_work',{'name':'测试作品','steps':[{'seconds':4,'scene':{'brightness':30}}]})
+                            self.assertFalse(result.isError); self.assertTrue((result.structuredContent or json.loads(result.content[0].text))['saved'])
+                            result=await client.call_tool('list_lighting_works',{})
+                            self.assertEqual((result.structuredContent or json.loads(result.content[0].text))['works'][0]['name'],'测试作品')
+                finally: server.close()
+        with tempfile.TemporaryDirectory() as folder: asyncio.run(run(folder))
+
+if __name__=='__main__': unittest.main()

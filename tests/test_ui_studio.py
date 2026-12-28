@@ -1,1 +1,91 @@
-aW1wb3J0IGNvbmN1cnJlbnQuZnV0dXJlcwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQppbXBvcnQgb3MKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB0aW1lCmltcG9ydCB1bml0dGVzdApmcm9tIHVuaXR0ZXN0Lm1vY2sgaW1wb3J0IHBhdGNoCgpvcy5lbnZpcm9uLnNldGRlZmF1bHQoJ1FUX1FQQV9QTEFURk9STScsJ29mZnNjcmVlbicpCmZyb20gUHlTaWRlNi5RdENvcmUgaW1wb3J0IFFTZXR0aW5ncywgUVRpbWUKZnJvbSBQeVNpZGU2LlF0V2lkZ2V0cyBpbXBvcnQgUUFwcGxpY2F0aW9uLCBRVGFiV2lkZ2V0CmltcG9ydCBicmlkZ2UKaW1wb3J0IG1haW4KCmNsYXNzIEZha2VXb3JrZXI6CiAgICBkZWYgX19pbml0X18oc2VsZik6IHNlbGYuYWN0aW9ucz1bXQogICAgZGVmIHNlbmQoc2VsZixhY3Rpb24sdmFsdWU9Tm9uZSxmdXR1cmU9Tm9uZSk6CiAgICAgICAgc2VsZi5hY3Rpb25zLmFwcGVuZCgoYWN0aW9uLHZhbHVlKSkKICAgICAgICBpZiBmdXR1cmU6IGZ1dHVyZS5zZXRfcmVzdWx0KHsnY29uZmlybWVkJzpUcnVlLCdhY3Rpb24nOmFjdGlvbn0pCiAgICBkZWYgaXNSdW5uaW5nKHNlbGYpOiByZXR1cm4gRmFsc2UKCmNsYXNzIEZha2VNb25pdG9yOgogICAgZGVmIF9faW5pdF9fKHNlbGYsKmFyZ3MpOiBzZWxmLnN0YXJ0ZWQ9RmFsc2UKICAgIGRlZiBzdGFydChzZWxmKTogc2VsZi5zdGFydGVkPVRydWUKICAgIGRlZiBzdG9wKHNlbGYpOiBzZWxmLnN0YXJ0ZWQ9RmFsc2UKCmNsYXNzIFN0dWRpb1VJVGVzdCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBAY2xhc3NtZXRob2QKICAgIGRlZiBzZXRVcENsYXNzKGNscyk6IGNscy5hcHA9UUFwcGxpY2F0aW9uLmluc3RhbmNlKCkgb3IgUUFwcGxpY2F0aW9uKFtdKQogICAgZGVmIHNldFVwKHNlbGYpOgogICAgICAgIHNlbGYudGVtcD10ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKTsgc2VsZi5lbnY9cGF0Y2guZGljdChvcy5lbnZpcm9uLHsnTE9DQUxBUFBEQVRBJzpzZWxmLnRlbXAubmFtZX0pOyBzZWxmLmVudi5zdGFydCgpCiAgICAgICAgUVNldHRpbmdzLnNldERlZmF1bHRGb3JtYXQoUVNldHRpbmdzLkluaUZvcm1hdCk7IFFTZXR0aW5ncy5zZXRQYXRoKFFTZXR0aW5ncy5JbmlGb3JtYXQsUVNldHRpbmdzLlVzZXJTY29wZSxzZWxmLnRlbXAubmFtZSkKICAgICAgICBzZXR0aW5ncz1RU2V0dGluZ3Mob3MucGF0aC5qb2luKHNlbGYudGVtcC5uYW1lLCdzZXR0aW5ncy5pbmknKSxRU2V0dGluZ3MuSW5pRm9ybWF0KQogICAgICAgIHNlbGYud2luZG93PW1haW4uTWFpbldpbmRvdyhzZXR0aW5ncz1zZXR0aW5ncyk7IHNlbGYud2luZG93Lndvcmtlcj1GYWtlV29ya2VyKCk7IHNlbGYud2luZG93LmlzX2Nvbm5lY3RlZD1UcnVlOyBzZWxmLndpbmRvdy5zdHVkaW8uc2V0X2Nvbm5lY3RlZChUcnVlKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShvcy5wYXRoLm5vcm1jYXNlKG9zLnBhdGgubm9ybXBhdGgoc2VsZi53aW5kb3cuc3R1ZGlvLnNldHRpbmdzLmZpbGVOYW1lKCkpKS5zdGFydHN3aXRoKG9zLnBhdGgubm9ybWNhc2Uob3MucGF0aC5ub3JtcGF0aChzZWxmLnRlbXAubmFtZSkpKSkKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBzZWxmLndpbmRvdy5jbG9zZSgpOyBzZWxmLmFwcC5wcm9jZXNzRXZlbnRzKCk7IHNlbGYuZW52LnN0b3AoKTsgc2VsZi50ZW1wLmNsZWFudXAoKQogICAgZGVmIGNhbGxfYnJpZGdlKHNlbGYsYWN0aW9uLHBheWxvYWQ9Tm9uZSk6CiAgICAgICAgd2l0aCBjb25jdXJyZW50LmZ1dHVyZXMuVGhyZWFkUG9vbEV4ZWN1dG9yKG1heF93b3JrZXJzPTEpIGFzIHBvb2w6CiAgICAgICAgICAgIGZ1dHVyZT1wb29sLnN1Ym1pdChicmlkZ2UuY2FsbCxhY3Rpb24scGF5bG9hZCkKICAgICAgICAgICAgZGVhZGxpbmU9dGltZS5tb25vdG9uaWMoKSs0CiAgICAgICAgICAgIHdoaWxlIG5vdCBmdXR1cmUuZG9uZSgpIGFuZCB0aW1lLm1vbm90b25pYygpPGRlYWRsaW5lOgogICAgICAgICAgICAgICAgc2VsZi5hcHAucHJvY2Vzc0V2ZW50cygpOyB0aW1lLnNsZWVwKC4wMSkKICAgICAgICAgICAgcmV0dXJuIGZ1dHVyZS5yZXN1bHQodGltZW91dD0xKQogICAgZGVmIHRlc3RfYXBwX2JyaWRnZV9hbmRfcmVtb3RlX3dvcmtfcmV1c2Vfd29ya2VyKHNlbGYpOgogICAgICAgIHJlc3VsdD1zZWxmLmNhbGxfYnJpZGdlKCdzY2VuZScseydicmlnaHRuZXNzJzo0M30pCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJlc3VsdFsnY29uZmlybWVkJ10pOyBzZWxmLmFzc2VydEVxdWFsKHNlbGYud2luZG93Lndvcmtlci5hY3Rpb25zWy0xXSwoJ3NjZW5lJyx7J2JyaWdodG5lc3MnOjQzfSkpCiAgICAgICAgd29yaz17J25hbWUnOifmtYvor5UnLCdzdGVwcyc6W3snc2Vjb25kcyc6NCwnc2NlbmUnOnsnYnJpZ2h0bmVzcyc6MzR9fV19CiAgICAgICAgcmVzdWx0PXNlbGYuY2FsbF9icmlkZ2UoJ3BsYXlfd29yaycsd29yaykKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVzdWx0WydzdGFydGVkJ10pOyBzZWxmLmFzc2VydEVxdWFsKHNlbGYud2luZG93Lndvcmtlci5hY3Rpb25zWy0xXSwoJ3NjZW5lJyx7J2JyaWdodG5lc3MnOjM0fSkpCiAgICBkZWYgdGVzdF9tdXNpY19pc19vcHRfaW5fYW5kX21hbnVhbF9zdG9wX2VuZHNfY2FwdHVyZShzZWxmKToKICAgICAgICB3aXRoIHBhdGNoKCdzdHVkaW8ubXVzaWMuQXVkaW9Nb25pdG9yJyxGYWtlTW9uaXRvcikscGF0Y2goJ3N0dWRpby5tdXNpYy5NZWRpYU1vbml0b3InLEZha2VNb25pdG9yKToKICAgICAgICAgICAgc3R1ZGlvPXNlbGYud2luZG93LnN0dWRpbwogICAgICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHN0dWRpby5ydW5uaW5nKTsgc2VsZi5hc3NlcnRJc05vbmUoc3R1ZGlvLmF1ZGlvKQogICAgICAgICAgICBzdHVkaW8uc3RhcnRfbXVzaWMoKTsgbW9uaXRvcj1zdHVkaW8uYXVkaW8KICAgICAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHN0dWRpby5ydW5uaW5nKTsgc2VsZi5hc3NlcnRUcnVlKG1vbml0b3Iuc3RhcnRlZCkKICAgICAgICAgICAgc3R1ZGlvLm9uX2F1ZGlvKHsnbGV2ZWwnOi44LCdiYXNzJzouNSwnaGlnaCc6LjJ9KTsgc3R1ZGlvLnRpY2soKQogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYud2luZG93Lndvcmtlci5hY3Rpb25zWy0xXVswXSwnc2NlbmUnKQogICAgICAgICAgICBzZWxmLndpbmRvdy5zZW5kKCdicmlnaHRuZXNzJyw1MCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShzdHVkaW8ucnVubmluZyk7IHNlbGYuYXNzZXJ0RmFsc2UobW9uaXRvci5zdGFydGVkKQogICAgZGVmIHRlc3RfZGFpbHlfc2NoZWR1bGVfZGlzcGF0Y2hlc19vbmNlX3Blcl9kYXkoc2VsZik6CiAgICAgICAgc3R1ZGlvPXNlbGYud2luZG93LnN0dWRpbwogICAgICAgIHdvcms9eyduYW1lJzon5a6a5pe25rWL6K+VJywnc3RlcHMnOlt7J3NlY29uZHMnOjMsJ3NjZW5lJzp7J2JyaWdodG5lc3MnOjM1fX1dfQogICAgICAgIHN0dWRpby53b3JrX2NvbWJvLmFkZEl0ZW0od29ya1snbmFtZSddLHdvcmspOyBzdHVkaW8ud29ya19jb21iby5zZXRDdXJyZW50SW5kZXgoMSkKICAgICAgICBzdHVkaW8udGltZS5zZXRUaW1lKFFUaW1lKDIxLDApKTsgc3R1ZGlvLnNjaGVkdWxlLnNldENoZWNrZWQoVHJ1ZSkKICAgICAgICB3aXRoIHBhdGNoKCdzdHVkaW8uZGF0ZXRpbWUnKSBhcyBjbG9jazoKICAgICAgICAgICAgY2xvY2subm93LnJldHVybl92YWx1ZT1kYXRldGltZSgyMDI2LDEyLDEsMjEsMCwzKQogICAgICAgICAgICBzdHVkaW8udGljaygpOyBzZWxmLmFzc2VydEVxdWFsKHNlbGYud2luZG93Lndvcmtlci5hY3Rpb25zWy0xXSwoJ3NjZW5lJyx7J2JyaWdodG5lc3MnOjM1fSkpCiAgICAgICAgICAgIGNvdW50PWxlbihzZWxmLndpbmRvdy53b3JrZXIuYWN0aW9ucyk7IHN0dWRpby50aWNrKCk7IHNlbGYuYXNzZXJ0RXF1YWwobGVuKHNlbGYud2luZG93Lndvcmtlci5hY3Rpb25zKSxjb3VudCkKICAgIGRlZiB0ZXN0X3BhZ2VfbmF2aWdhdGlvbl9hbmRfY29tcGFjdF9sYXlvdXQoc2VsZik6CiAgICAgICAgc2VsZi53aW5kb3cucmVzaXplKDc4MCw2NTApOyBzZWxmLndpbmRvdy5zaG93KCk7IHNlbGYuYXBwLnByb2Nlc3NFdmVudHMoKQogICAgICAgIGZvciBpbmRleCx0aXRsZSBpbiBlbnVtZXJhdGUoKCfnga/lhYnkuI7msJvlm7QnLCflo7Dpn7PkuI7lnYfooaHlmagnLCforr7lpIfkuI7orr7nva4nLCdBSSDmsJvlm7Tlt6XkvZzlrqQnKSk6CiAgICAgICAgICAgIHNlbGYud2luZG93Lm5hdmlnYXRlKGluZGV4KTsgc2VsZi5hcHAucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi53aW5kb3cucGFnZV90aXRsZS50ZXh0KCksdGl0bGUpCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShzZWxmLndpbmRvdy5uYXZbaW5kZXhdLmlzQ2hlY2tlZCgpKQogICAgICAgIHRhYnM9c2VsZi53aW5kb3cuc3R1ZGlvLmZpbmRDaGlsZChRVGFiV2lkZ2V0KQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodGFicy5jb3VudCgpLDQpCiAgICAgICAgZm9yIGluZGV4IGluIHJhbmdlKDQpOiB0YWJzLnNldEN1cnJlbnRJbmRleChpbmRleCk7IHNlbGYuYXBwLnByb2Nlc3NFdmVudHMoKTsgc2VsZi5hc3NlcnRFcXVhbCh0YWJzLmN1cnJlbnRJbmRleCgpLGluZGV4KQogICAgZGVmIHRlc3Rfc3RhdHVzX3ByZXZpZXdfYW5kX2Nvbm5lY3Rpb25fZ3VpZGFuY2Uoc2VsZik6CiAgICAgICAgc3R1ZGlvPXNlbGYud2luZG93LnN0dWRpbwogICAgICAgICMgQ29ubmVjdGlvbiBzdGF0ZSBsaXZlcyBpbiB0aGUgc2lkZWJhciBjYXJkOyB0aGUgbXVzaWMgcGFnZQogICAgICAgICMgbXVzdCBub3QgcmVwZWF0IGl0IGEgdGhpcmQgdGltZS4KICAgICAgICBzZWxmLmFzc2VydE5vdEluKCflt7Lov57mjqUnLHN0dWRpby5tdXNpY19zdGF0dXMudGV4dCgpKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oJ+mAieaLqeWjsOmfs+adpea6kCcsc3R1ZGlvLm11c2ljX3N0YXR1cy50ZXh0KCkpCiAgICAgICAgc3R1ZGlvLmFnZW50X3N0YXRlLnNldEN1cnJlbnRJbmRleCgyKTsgc3R1ZGlvLmFnZW50X3ByZXZpZXcuY2xpY2soKQogICAgICAgIGFjdGlvbixzY2VuZT1zZWxmLndpbmRvdy53b3JrZXIuYWN0aW9uc1stMV0KICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGFjdGlvbiwnc2NlbmUnKTsgc2VsZi5hc3NlcnRFcXVhbChzY2VuZVsnbW9kZSddLCdmaXJlcGxhY2UnKQogICAgICAgIHN0dWRpby5zZXRfY29ubmVjdGVkKEZhbHNlKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2Uoc3R1ZGlvLm11c2ljX2J1dHRvbi5pc0VuYWJsZWQoKSk7IHNlbGYuYXNzZXJ0SW4oJ+i/nuaOpemfs+WTjScsc3R1ZGlvLm11c2ljX3N0YXR1cy50ZXh0KCkpCgppZiBfX25hbWVfXz09J19fbWFpbl9fJzogdW5pdHRlc3QubWFpbigpCg==
+import concurrent.futures
+from datetime import datetime
+import os
+import tempfile
+import time
+import unittest
+from unittest.mock import patch
+
+os.environ.setdefault('QT_QPA_PLATFORM','offscreen')
+from PySide6.QtCore import QSettings, QTime
+from PySide6.QtWidgets import QApplication, QTabWidget
+import bridge
+import main
+
+class FakeWorker:
+    def __init__(self): self.actions=[]
+    def send(self,action,value=None,future=None):
+        self.actions.append((action,value))
+        if future: future.set_result({'confirmed':True,'action':action})
+    def isRunning(self): return False
+
+class FakeMonitor:
+    def __init__(self,*args): self.started=False
+    def start(self): self.started=True
+    def stop(self): self.started=False
+
+class StudioUITest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls): cls.app=QApplication.instance() or QApplication([])
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory(); self.env=patch.dict(os.environ,{'LOCALAPPDATA':self.temp.name}); self.env.start()
+        QSettings.setDefaultFormat(QSettings.IniFormat); QSettings.setPath(QSettings.IniFormat,QSettings.UserScope,self.temp.name)
+        settings=QSettings(os.path.join(self.temp.name,'settings.ini'),QSettings.IniFormat)
+        self.window=main.MainWindow(settings=settings); self.window.worker=FakeWorker(); self.window.is_connected=True; self.window.studio.set_connected(True)
+        self.assertTrue(os.path.normcase(os.path.normpath(self.window.studio.settings.fileName())).startswith(os.path.normcase(os.path.normpath(self.temp.name))))
+    def tearDown(self):
+        self.window.close(); self.app.processEvents(); self.env.stop(); self.temp.cleanup()
+    def call_bridge(self,action,payload=None):
+        with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
+            future=pool.submit(bridge.call,action,payload)
+            deadline=time.monotonic()+4
+            while not future.done() and time.monotonic()<deadline:
+                self.app.processEvents(); time.sleep(.01)
+            return future.result(timeout=1)
+    def test_app_bridge_and_remote_work_reuse_worker(self):
+        result=self.call_bridge('scene',{'brightness':43})
+        self.assertTrue(result['confirmed']); self.assertEqual(self.window.worker.actions[-1],('scene',{'brightness':43}))
+        work={'name':'测试','steps':[{'seconds':4,'scene':{'brightness':34}}]}
+        result=self.call_bridge('play_work',work)
+        self.assertTrue(result['started']); self.assertEqual(self.window.worker.actions[-1],('scene',{'brightness':34}))
+    def test_music_is_opt_in_and_manual_stop_ends_capture(self):
+        with patch('studio.music.AudioMonitor',FakeMonitor),patch('studio.music.MediaMonitor',FakeMonitor):
+            studio=self.window.studio
+            self.assertFalse(studio.running); self.assertIsNone(studio.audio)
+            studio.start_music(); monitor=studio.audio
+            self.assertTrue(studio.running); self.assertTrue(monitor.started)
+            studio.on_audio({'level':.8,'bass':.5,'high':.2}); studio.tick()
+            self.assertEqual(self.window.worker.actions[-1][0],'scene')
+            self.window.send('brightness',50)
+            self.assertFalse(studio.running); self.assertFalse(monitor.started)
+    def test_daily_schedule_dispatches_once_per_day(self):
+        studio=self.window.studio
+        work={'name':'定时测试','steps':[{'seconds':3,'scene':{'brightness':35}}]}
+        studio.work_combo.addItem(work['name'],work); studio.work_combo.setCurrentIndex(1)
+        studio.time.setTime(QTime(21,0)); studio.schedule.setChecked(True)
+        with patch('studio.datetime') as clock:
+            clock.now.return_value=datetime(2026,12,1,21,0,3)
+            studio.tick(); self.assertEqual(self.window.worker.actions[-1],('scene',{'brightness':35}))
+            count=len(self.window.worker.actions); studio.tick(); self.assertEqual(len(self.window.worker.actions),count)
+    def test_page_navigation_and_compact_layout(self):
+        self.window.resize(780,650); self.window.show(); self.app.processEvents()
+        for index,title in enumerate(('灯光与氛围','声音与均衡器','设备与设置','AI 氛围工作室')):
+            self.window.navigate(index); self.app.processEvents()
+            self.assertEqual(self.window.page_title.text(),title)
+            self.assertTrue(self.window.nav[index].isChecked())
+        tabs=self.window.studio.findChild(QTabWidget)
+        self.assertEqual(tabs.count(),4)
+        for index in range(4): tabs.setCurrentIndex(index); self.app.processEvents(); self.assertEqual(tabs.currentIndex(),index)
+    def test_status_preview_and_connection_guidance(self):
+        studio=self.window.studio
+        # Connection state lives in the sidebar card; the music page
+        # must not repeat it a third time.
+        self.assertNotIn('已连接',studio.music_status.text())
+        self.assertIn('选择声音来源',studio.music_status.text())
+        studio.agent_state.setCurrentIndex(2); studio.agent_preview.click()
+        action,scene=self.window.worker.actions[-1]
+        self.assertEqual(action,'scene'); self.assertEqual(scene['mode'],'fireplace')
+        studio.set_connected(False)
+        self.assertFalse(studio.music_button.isEnabled()); self.assertIn('连接音响',studio.music_status.text())
+
+if __name__=='__main__': unittest.main()

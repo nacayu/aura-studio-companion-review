@@ -1,1 +1,137 @@
-IiIiV2luZG93cyBjb21wdXRlci1vdXRwdXQgdm9sdW1lIGZvciB0aGUgQXVyYSBTdHVkaW8gNSBlbmRwb2ludC4KClRoaXMgY29udHJvbHMgdGhlIFdpbmRvd3MgV0FTQVBJIGVuZHBvaW50IHZvbHVtZSwgbm90IGEgc3BlYWtlciBoYXJkd2FyZQp2b2x1bWUgY29tbWFuZC4gIEl0IHRoZXJlZm9yZSBhZmZlY3RzIGF1ZGlvIHBsYXllZCBmcm9tIHRoaXMgY29tcHV0ZXIgYW5kCmRvZXMgbm90IGFmZmVjdCBhdWRpbyBzZW50IHRvIHRoZSBzcGVha2VyIGRpcmVjdGx5IGZyb20gYSBwaG9uZS4KClRoZSBweWNhdy9jb210eXBlcyBpbXBvcnRzIGFyZSBkZWxpYmVyYXRlbHkgbGF6eTogaW1wb3J0aW5nIHRoaXMgbW9kdWxlIG9uCkxpbnV4IG9yIG1hY09TIChmb3IgZXhhbXBsZSBpbiB0ZXN0cykgbXVzdCBub3QgcmVxdWlyZSBXaW5kb3dzIGxpYnJhcmllcy4KIiIiCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcwppbXBvcnQgbWF0aAppbXBvcnQgcmUKaW1wb3J0IHN5cwoKCmNsYXNzIFZvbHVtZVVuYXZhaWxhYmxlKFJ1bnRpbWVFcnJvcik6CiAgICAiIiJSYWlzZWQgd2hlbiBubyBtYXRjaGluZywgYWN0aXZlIFdpbmRvd3Mgb3V0cHV0IGVuZHBvaW50IGlzIGZvdW5kLiIiIgoKCkBkYXRhY2xhc3MoZnJvemVuPVRydWUpCmNsYXNzIFZvbHVtZVN0YXRlOgogICAgZGV2aWNlX25hbWU6IHN0cgogICAgcGVyY2VudDogaW50CiAgICBtdXRlZDogYm9vbAoKCmRlZiBpc19hdXJhX3N0dWRpb181X25hbWUobmFtZSk6CiAgICAiIiJSZXR1cm4gVHJ1ZSBvbmx5IGZvciBhbiBlbmRwb2ludCBuYW1lIGlkZW50aWZ5aW5nIGFuIEF1cmEgU3R1ZGlvIDUuIiIiCiAgICBpZiBub3QgbmFtZToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIG5vcm1hbGl6ZWQgPSByZS5zdWIocidbXmEtejAtOV0rJywgJyAnLCBzdHIobmFtZSkuY2FzZWZvbGQoKSkuc3RyaXAoKQogICAgcmV0dXJuICdhdXJhIHN0dWRpbyA1JyBpbiBub3JtYWxpemVkCgoKZGVmIF9pc19hY3RpdmUoZGV2aWNlKToKICAgIHN0YXRlID0gZ2V0YXR0cihkZXZpY2UsICdzdGF0ZScsIE5vbmUpCiAgICBpZiBzdGF0ZSBpcyBOb25lOgogICAgICAgIHJldHVybiBUcnVlCiAgICAjIHB5Y2F3IGV4cG9zZXMgYW4gZW51bSB3aG9zZSBhY3RpdmUgbWVtYmVyIHN0cmluZ2lmaWVzIGFzCiAgICAjICJBdWRpb0RldmljZVN0YXRlLkFjdGl2ZSI7IG9sZGVyIHZlcnNpb25zIG1heSBleHBvc2UgdGhlIHJhdyB2YWx1ZSAxLgogICAgaWYgaXNpbnN0YW5jZShzdGF0ZSwgYm9vbCk6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBpZiBpc2luc3RhbmNlKHN0YXRlLCBpbnQpOgogICAgICAgIHJldHVybiBzdGF0ZSA9PSAxCiAgICB2YWx1ZSA9IGdldGF0dHIoc3RhdGUsICd2YWx1ZScsIE5vbmUpCiAgICBpZiBpc2luc3RhbmNlKHZhbHVlLCBpbnQpOgogICAgICAgIHJldHVybiB2YWx1ZSA9PSAxCiAgICByZXR1cm4gc3RyKHN0YXRlKS5jYXNlZm9sZCgpLmVuZHN3aXRoKCdhY3RpdmUnKQoKCmRlZiBzZWxlY3RfYXVyYV9kZXZpY2UoZGV2aWNlcyk6CiAgICAiIiJQaWNrIHRoZSBhY3RpdmUgQXVyYSBTdHVkaW8gNSBlbmRwb2ludCwgbmV2ZXIgYW5vdGhlciBkZXZpY2UuIiIiCiAgICBmb3IgZGV2aWNlIGluIGRldmljZXMgb3IgKCk6CiAgICAgICAgbmFtZSA9IGdldGF0dHIoZGV2aWNlLCAnRnJpZW5kbHlOYW1lJywgTm9uZSkgb3IgZ2V0YXR0cihkZXZpY2UsICduYW1lJywgTm9uZSkKICAgICAgICBpZiBpc19hdXJhX3N0dWRpb181X25hbWUobmFtZSkgYW5kIF9pc19hY3RpdmUoZGV2aWNlKToKICAgICAgICAgICAgcmV0dXJuIGRldmljZQogICAgcmV0dXJuIE5vbmUKCgpjbGFzcyBDb21wdXRlclZvbHVtZToKICAgICIiIlJlYWQgYW5kIHNldCB0aGUgbWF0Y2hpbmcgV2luZG93cyBlbmRwb2ludCB2b2x1bWUgd2l0aCByZWFkLWJhY2suIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRldmljZXNfcHJvdmlkZXI9Tm9uZSk6CiAgICAgICAgc2VsZi5fZGV2aWNlc19wcm92aWRlciA9IGRldmljZXNfcHJvdmlkZXIKCiAgICBkZWYgX2RldmljZShzZWxmKToKICAgICAgICBpZiBzZWxmLl9kZXZpY2VzX3Byb3ZpZGVyIGlzIG5vdCBOb25lOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBkZXZpY2VzID0gc2VsZi5fZGV2aWNlc19wcm92aWRlcigpCiAgICAgICAgICAgIGV4Y2VwdCBWb2x1bWVVbmF2YWlsYWJsZToKICAgICAgICAgICAgICAgIHJhaXNlCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICAgICAgcmFpc2UgVm9sdW1lVW5hdmFpbGFibGUoJ+aXoOazleivu+WPliBXaW5kb3dzIOi+k+WHuuiuvuWkhycpIGZyb20gZXhjCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaWYgc3lzLnBsYXRmb3JtICE9ICd3aW4zMic6CiAgICAgICAgICAgICAgICByYWlzZSBWb2x1bWVVbmF2YWlsYWJsZSgn55S16ISR6Z+z6YeP5LuF5pSv5oyBIFdpbmRvd3MnKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBmcm9tIHB5Y2F3LnB5Y2F3IGltcG9ydCBBdWRpb1V0aWxpdGllcwogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICAgICAgICAgIHJhaXNlIFZvbHVtZVVuYXZhaWxhYmxlKCdXaW5kb3dzIOmfs+mHj+e7hOS7tuS4jeWPr+eUqCcpIGZyb20gZXhjCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGRldmljZXMgPSBBdWRpb1V0aWxpdGllcy5HZXRBbGxEZXZpY2VzKCkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6CiAgICAgICAgICAgICAgICByYWlzZSBWb2x1bWVVbmF2YWlsYWJsZSgn5peg5rOV6K+75Y+WIFdpbmRvd3Mg6L6T5Ye66K6+5aSHJykgZnJvbSBleGMKICAgICAgICBkZXZpY2UgPSBzZWxlY3RfYXVyYV9kZXZpY2UoZGV2aWNlcykKICAgICAgICBpZiBkZXZpY2UgaXMgTm9uZToKICAgICAgICAgICAgcmFpc2UgVm9sdW1lVW5hdmFpbGFibGUoCiAgICAgICAgICAgICAgICAn5pyq5om+5YiwIEF1cmEgU3R1ZGlvIDUg55S16ISR6L6T5Ye66K6+5aSH77yM6K+356Gu6K6k6Z+z5ZON5bey5ZyoIFdpbmRvd3Mg5Lit6L+e5o6lJykKICAgICAgICByZXR1cm4gZGV2aWNlCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIF9zdGF0ZShkZXZpY2UpOgogICAgICAgIHRyeToKICAgICAgICAgICAgZW5kcG9pbnQgPSBkZXZpY2UuRW5kcG9pbnRWb2x1bWUKICAgICAgICAgICAgc2NhbGFyID0gZmxvYXQoZW5kcG9pbnQuR2V0TWFzdGVyVm9sdW1lTGV2ZWxTY2FsYXIoKSkKICAgICAgICAgICAgbXV0ZWQgPSBib29sKGVuZHBvaW50LkdldE11dGUoKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICAgICAgcmFpc2UgVm9sdW1lVW5hdmFpbGFibGUoJ+aXoOazleivu+WPliBXaW5kb3dzIOeUteiEkemfs+mHjycpIGZyb20gZXhjCiAgICAgICAgaWYgbm90IG1hdGguaXNmaW5pdGUoc2NhbGFyKToKICAgICAgICAgICAgcmFpc2UgVm9sdW1lVW5hdmFpbGFibGUoJ1dpbmRvd3Mg6L+U5Zue5LqG5peg5pWI55qE55S16ISR6Z+z6YePJykKICAgICAgICBwZXJjZW50ID0gbWF4KDAsIG1pbigxMDAsIHJvdW5kKHNjYWxhciAqIDEwMCkpKQogICAgICAgIG5hbWUgPSBnZXRhdHRyKGRldmljZSwgJ0ZyaWVuZGx5TmFtZScsIE5vbmUpIG9yIGdldGF0dHIoZGV2aWNlLCAnbmFtZScsICcnKQogICAgICAgIHJldHVybiBWb2x1bWVTdGF0ZShzdHIobmFtZSksIHBlcmNlbnQsIG11dGVkKQoKICAgIGRlZiByZWFkKHNlbGYpOgogICAgICAgIHJldHVybiBzZWxmLl9zdGF0ZShzZWxmLl9kZXZpY2UoKSkKCiAgICBkZWYgc2V0X3BlcmNlbnQoc2VsZiwgcGVyY2VudCk6CiAgICAgICAgaWYgaXNpbnN0YW5jZShwZXJjZW50LCBib29sKSBvciBub3QgaXNpbnN0YW5jZShwZXJjZW50LCBpbnQpIG9yIG5vdCAwIDw9IHBlcmNlbnQgPD0gMTAwOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCfnlLXohJHpn7Pph4/lupTkuLogMCDliLAgMTAwJykKICAgICAgICBkZXZpY2UgPSBzZWxmLl9kZXZpY2UoKQogICAgICAgIGVuZHBvaW50ID0gZGV2aWNlLkVuZHBvaW50Vm9sdW1lCiAgICAgICAgdHJ5OgogICAgICAgICAgICBlbmRwb2ludC5TZXRNYXN0ZXJWb2x1bWVMZXZlbFNjYWxhcihwZXJjZW50IC8gMTAwLjAsIE5vbmUpCiAgICAgICAgICAgIGlmIHBlcmNlbnQgPiAwIGFuZCBlbmRwb2ludC5HZXRNdXRlKCk6CiAgICAgICAgICAgICAgICBlbmRwb2ludC5TZXRNdXRlKDAsIE5vbmUpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6CiAgICAgICAgICAgIHJhaXNlIFZvbHVtZVVuYXZhaWxhYmxlKCfml6Dms5Xorr7nva4gV2luZG93cyDnlLXohJHpn7Pph48nKSBmcm9tIGV4YwogICAgICAgIHN0YXRlID0gc2VsZi5fc3RhdGUoZGV2aWNlKQogICAgICAgICMgU29tZSBlbmRwb2ludHMgcXVhbnRpemUgdG8gaGFyZHdhcmUgc3RlcHMsIHNvIGFsbG93IGEgc21hbGwKICAgICAgICAjIHJlYWQtYmFjayBkaWZmZXJlbmNlIHdoaWxlIHN0aWxsIGNhdGNoaW5nIGEgZmFpbGVkIHdyaXRlLgogICAgICAgIGlmIGFicyhzdGF0ZS5wZXJjZW50IC0gcGVyY2VudCkgPiAyOgogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ1dpbmRvd3Mg5rKh5pyJ56Gu6K6k5paw55qE55S16ISR6Z+z6YePJykKICAgICAgICByZXR1cm4gc3RhdGUKCiAgICBkZWYgc2V0X211dGVkKHNlbGYsIG11dGVkKToKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShtdXRlZCwgYm9vbCk6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ+mdmemfs+eKtuaAgeW6lOS4uuW4g+WwlOWAvCcpCiAgICAgICAgZGV2aWNlID0gc2VsZi5fZGV2aWNlKCkKICAgICAgICB0cnk6CiAgICAgICAgICAgIGRldmljZS5FbmRwb2ludFZvbHVtZS5TZXRNdXRlKDEgaWYgbXV0ZWQgZWxzZSAwLCBOb25lKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICByYWlzZSBWb2x1bWVVbmF2YWlsYWJsZSgn5peg5rOV6K6+572uIFdpbmRvd3Mg6Z2Z6Z+z54q25oCBJykgZnJvbSBleGMKICAgICAgICBzdGF0ZSA9IHNlbGYuX3N0YXRlKGRldmljZSkKICAgICAgICBpZiBzdGF0ZS5tdXRlZCAhPSBtdXRlZDoKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCdXaW5kb3dzIOayoeacieehruiupOmdmemfs+eKtuaAgScpCiAgICAgICAgcmV0dXJuIHN0YXRlCg==
+"""Windows computer-output volume for the Aura Studio 5 endpoint.
+
+This controls the Windows WASAPI endpoint volume, not a speaker hardware
+volume command.  It therefore affects audio played from this computer and
+does not affect audio sent to the speaker directly from a phone.
+
+The pycaw/comtypes imports are deliberately lazy: importing this module on
+Linux or macOS (for example in tests) must not require Windows libraries.
+"""
+from dataclasses import dataclass
+import math
+import re
+import sys
+
+
+class VolumeUnavailable(RuntimeError):
+    """Raised when no matching, active Windows output endpoint is found."""
+
+
+@dataclass(frozen=True)
+class VolumeState:
+    device_name: str
+    percent: int
+    muted: bool
+
+
+def is_aura_studio_5_name(name):
+    """Return True only for an endpoint name identifying an Aura Studio 5."""
+    if not name:
+        return False
+    normalized = re.sub(r'[^a-z0-9]+', ' ', str(name).casefold()).strip()
+    return 'aura studio 5' in normalized
+
+
+def _is_active(device):
+    state = getattr(device, 'state', None)
+    if state is None:
+        return True
+    # pycaw exposes an enum whose active member stringifies as
+    # "AudioDeviceState.Active"; older versions may expose the raw value 1.
+    if isinstance(state, bool):
+        return False
+    if isinstance(state, int):
+        return state == 1
+    value = getattr(state, 'value', None)
+    if isinstance(value, int):
+        return value == 1
+    return str(state).casefold().endswith('active')
+
+
+def select_aura_device(devices):
+    """Pick the active Aura Studio 5 endpoint, never another device."""
+    for device in devices or ():
+        name = getattr(device, 'FriendlyName', None) or getattr(device, 'name', None)
+        if is_aura_studio_5_name(name) and _is_active(device):
+            return device
+    return None
+
+
+class ComputerVolume:
+    """Read and set the matching Windows endpoint volume with read-back."""
+
+    def __init__(self, devices_provider=None):
+        self._devices_provider = devices_provider
+
+    def _device(self):
+        if self._devices_provider is not None:
+            try:
+                devices = self._devices_provider()
+            except VolumeUnavailable:
+                raise
+            except Exception as exc:
+                raise VolumeUnavailable('无法读取 Windows 输出设备') from exc
+        else:
+            if sys.platform != 'win32':
+                raise VolumeUnavailable('电脑音量仅支持 Windows')
+            try:
+                from pycaw.pycaw import AudioUtilities
+            except Exception as exc:
+                raise VolumeUnavailable('Windows 音量组件不可用') from exc
+            try:
+                devices = AudioUtilities.GetAllDevices()
+            except Exception as exc:
+                raise VolumeUnavailable('无法读取 Windows 输出设备') from exc
+        device = select_aura_device(devices)
+        if device is None:
+            raise VolumeUnavailable(
+                '未找到 Aura Studio 5 电脑输出设备，请确认音响已在 Windows 中连接')
+        return device
+
+    @staticmethod
+    def _state(device):
+        try:
+            endpoint = device.EndpointVolume
+            scalar = float(endpoint.GetMasterVolumeLevelScalar())
+            muted = bool(endpoint.GetMute())
+        except Exception as exc:
+            raise VolumeUnavailable('无法读取 Windows 电脑音量') from exc
+        if not math.isfinite(scalar):
+            raise VolumeUnavailable('Windows 返回了无效的电脑音量')
+        percent = max(0, min(100, round(scalar * 100)))
+        name = getattr(device, 'FriendlyName', None) or getattr(device, 'name', '')
+        return VolumeState(str(name), percent, muted)
+
+    def read(self):
+        return self._state(self._device())
+
+    def set_percent(self, percent):
+        if isinstance(percent, bool) or not isinstance(percent, int) or not 0 <= percent <= 100:
+            raise ValueError('电脑音量应为 0 到 100')
+        device = self._device()
+        endpoint = device.EndpointVolume
+        try:
+            endpoint.SetMasterVolumeLevelScalar(percent / 100.0, None)
+            if percent > 0 and endpoint.GetMute():
+                endpoint.SetMute(0, None)
+        except Exception as exc:
+            raise VolumeUnavailable('无法设置 Windows 电脑音量') from exc
+        state = self._state(device)
+        # Some endpoints quantize to hardware steps, so allow a small
+        # read-back difference while still catching a failed write.
+        if abs(state.percent - percent) > 2:
+            raise RuntimeError('Windows 没有确认新的电脑音量')
+        return state
+
+    def set_muted(self, muted):
+        if not isinstance(muted, bool):
+            raise ValueError('静音状态应为布尔值')
+        device = self._device()
+        try:
+            device.EndpointVolume.SetMute(1 if muted else 0, None)
+        except Exception as exc:
+            raise VolumeUnavailable('无法设置 Windows 静音状态') from exc
+        state = self._state(device)
+        if state.muted != muted:
+            raise RuntimeError('Windows 没有确认静音状态')
+        return state

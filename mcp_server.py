@@ -1,1 +1,213 @@
-IiIiTG9jYWwgc3RkaW8gTUNQIHNlcnZlciBmb3IgdXNlci1kaXJlY3RlZCBBdXJhIFN0dWRpbyA1IGNvbnRyb2wuCgpUaGUgc2VydmVyIG9wZW5zIGEgc2hvcnQgQkxFIHNlc3Npb24gcGVyIHRvb2wgY2FsbC4gRGlzY29ubmVjdCB0aGUgZGVza3RvcApjb250cm9sbGVyIGZpcnN0IGlmIGl0IG93bnMgdGhlIHNwZWFrZXIncyBjb250cm9sIGNvbm5lY3Rpb24uCiIiIgppbXBvcnQgYXN5bmNpbwppbXBvcnQgbWF0aApmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBhc2RpY3QKZnJvbSB0eXBpbmcgaW1wb3J0IExpdGVyYWwKZnJvbSBtY3Auc2VydmVyLmZhc3RtY3AgaW1wb3J0IEZhc3RNQ1AKZnJvbSB0cmFuc3BvcnQgaW1wb3J0IEF1cmFTZXNzaW9uCmZyb20gcHJlc2V0cyBpbXBvcnQgUkVDT01NRU5ERUQKaW1wb3J0IGJyaWRnZQppbXBvcnQgc2NlbmVzCmZyb20gY29udHJvbCBpbXBvcnQgYXBwbHlfc2NlbmUKZnJvbSB2b2x1bWUgaW1wb3J0IENvbXB1dGVyVm9sdW1lCgptY3AgPSBGYXN0TUNQKCdBdXJhIFN0dWRpbyBDb21wYW5pb24nKQpsb2NrID0gYXN5bmNpby5Mb2NrKCkKTU9ERVMgPSB7J29jZWFuJzoxNiwgJ2F1cm9yYSc6MTcsICdibG9zc29tJzoxOCwgJ3N1bnJpc2UnOjE5LCAnZmlyZXBsYWNlJzoyMCwgJ3NvbGlkJzoyMX0KCkRFU0tUT1BfTk9UX0NPTk5FQ1RFRD0n6K+35YWI5Zyo5qGM6Z2i5bqU55So6L+e5o6l6Z+z5ZONJwoKYXN5bmMgZGVmIGJyaWRnZV9vcl9ub25lKGFjdGlvbixwYXlsb2FkPU5vbmUpOgogICAgIiIiRGVza3RvcCByZXN1bHQsIG9yIE5vbmUgd2hlbiBubyBkZXNrdG9wIHNlc3Npb24gY2FuIHNlcnZlIGl0LgoKICAgIEEgZGVza3RvcCBhcHAgdGhhdCBpcyBvcGVuIGJ1dCBub3QgY29ubmVjdGVkIG11c3Qgbm90IGJsb2NrIHRoZQogICAgZGlyZWN0IEJMRSBwYXRoOiBub3RoaW5nIHdhcyBleGVjdXRlZCwgc28gZmFsbGluZyBiYWNrIGlzIHNhZmUuCiAgICAiIiIKICAgIHRyeToKICAgICAgICByZXR1cm4gYXdhaXQgYXN5bmNpby50b190aHJlYWQoYnJpZGdlLmNhbGwsYWN0aW9uLHBheWxvYWQpCiAgICBleGNlcHQgUnVudGltZUVycm9yIGFzIGV4YzoKICAgICAgICBpZiBzdHIoZXhjKT09REVTS1RPUF9OT1RfQ09OTkVDVEVEOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIHJhaXNlCgphc3luYyBkZWYgd2l0aF9zcGVha2VyKG9wZXJhdGlvbik6CiAgICBhc3luYyB3aXRoIGxvY2s6CiAgICAgICAgc3BlYWtlcj1BdXJhU2Vzc2lvbigpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBhd2FpdCBzcGVha2VyLmNvbm5lY3QoKQogICAgICAgICAgICByZXR1cm4gYXdhaXQgb3BlcmF0aW9uKHNwZWFrZXIpCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgYXdhaXQgc3BlYWtlci5jbG9zZSgpCgpAbWNwLnRvb2woKQphc3luYyBkZWYgc3BlYWtlcl9zdGF0dXMoKSAtPiBkaWN0OgogICAgIiIiUmVhZCBsaWdodGluZywgc2V2ZW4tYmFuZCBFUSBhbmQgYXV0by1zdGFuZGJ5IGZyb20gdGhlIGNvbm5lY3RlZCBzcGVha2VyLiIiIgogICAgc2hhcmVkPWF3YWl0IGJyaWRnZV9vcl9ub25lKCdyZW1vdGVfc3RhdHVzJykKICAgIGlmIHNoYXJlZCBpcyBub3QgTm9uZTogcmV0dXJuIHNoYXJlZAogICAgYXN5bmMgZGVmIHJ1bihzcGVha2VyKToKICAgICAgICB3YXJuaW5ncz1bXTsgZXF1YWxpemVyPVtdOyBzdGFuZGJ5PU5vbmUKICAgICAgICB0cnk6CiAgICAgICAgICAgIGJhbmRzPWF3YWl0IHNwZWFrZXIucmVhZF9lcXVhbGl6ZXIoKQogICAgICAgICAgICBlcXVhbGl6ZXI9W3snZnJlcXVlbmN5X2h6Jzp2WzBdLCdnYWluX2RiJzp2WzFdfSBmb3IgdiBpbiBiYW5kc10KICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICAgICAgd2FybmluZ3MuYXBwZW5kKCflnYfooaHlmajor7vlj5blpLHotKXvvJonK3N0cihleGMpKQogICAgICAgIHRyeToKICAgICAgICAgICAgc3RhbmRieSxfPWF3YWl0IHNwZWFrZXIucmVhZF9zdGFuZGJ5KCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICAgICAgd2FybmluZ3MuYXBwZW5kKCfoh6rliqjlvoXmnLror7vlj5blpLHotKXvvJonK3N0cihleGMpKQogICAgICAgIHJldHVybiB7J21vZGVsJzonQXVyYSBTdHVkaW8gNScsJ2xpZ2h0aW5nJzphc2RpY3Qoc3BlYWtlci5saWdodCksCiAgICAgICAgICAgICAgICAnZXF1YWxpemVyJzplcXVhbGl6ZXIsJ2F1dG9fc3RhbmRieV9zZWNvbmRzJzpzdGFuZGJ5LAogICAgICAgICAgICAgICAgJ3dhcm5pbmdzJzp3YXJuaW5nc30KICAgIHJldHVybiBhd2FpdCB3aXRoX3NwZWFrZXIocnVuKQoKQG1jcC50b29sKCkKYXN5bmMgZGVmIHNldF9saWdodGluZyhlbmFibGVkOiBib29sIHwgTm9uZSA9IE5vbmUsIG1vZGU6IExpdGVyYWxbJ29jZWFuJywnYXVyb3JhJywnYmxvc3NvbScsJ3N1bnJpc2UnLCdmaXJlcGxhY2UnLCdzb2xpZCddIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgYnJpZ2h0bmVzczogaW50IHwgTm9uZSA9IE5vbmUsIGNvbG9yX2hleDogc3RyIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgZHluYW1pY3M6IExpdGVyYWxbMSwyLDNdIHwgTm9uZSA9IE5vbmUsIGFyZWE6IExpdGVyYWxbMSwyLDNdIHwgTm9uZSA9IE5vbmUpIC0+IGRpY3Q6CiAgICAiIiJTZXQgcmVxdWVzdGVkIGxpZ2h0aW5nIGZpZWxkcy4gQnJpZ2h0bmVzcyAwLTEwMDsgUkdCIGNvbG9yIGlzICNSUkdHQkI7IGR5bmFtaWNzIGFyZSBsb3cvbWVkaXVtL2hpZ2g7IGFyZWEgaXMgYWxsL2NvcmUvcHJvamVjdGlvbi4gT21pdCBmaWVsZHMgdG8ga2VlcCB0aGVtLiIiIgogICAgaWYgYWxsKHYgaXMgTm9uZSBmb3IgdiBpbiAoZW5hYmxlZCxtb2RlLGJyaWdodG5lc3MsY29sb3JfaGV4LGR5bmFtaWNzLGFyZWEpKToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdQcm92aWRlIGF0IGxlYXN0IG9uZSBsaWdodGluZyBmaWVsZC4nKQogICAgc2NlbmU9e30KICAgIGlmIGVuYWJsZWQgaXMgbm90IE5vbmU6IHNjZW5lWydlbmFibGVkJ109ZW5hYmxlZAogICAgaWYgbW9kZSBpcyBub3QgTm9uZTogc2NlbmVbJ21vZGUnXT1tb2RlCiAgICBpZiBicmlnaHRuZXNzIGlzIG5vdCBOb25lOiBzY2VuZVsnYnJpZ2h0bmVzcyddPWJyaWdodG5lc3MKICAgIGlmIGNvbG9yX2hleCBpcyBub3QgTm9uZTogc2NlbmVbJ2NvbG9yJ109Y29sb3JfaGV4CiAgICBpZiBkeW5hbWljcyBpcyBub3QgTm9uZTogc2NlbmVbJ2R5bmFtaWNzJ109ZHluYW1pY3MKICAgIGlmIGFyZWEgaXMgbm90IE5vbmU6IHNjZW5lWydhcmVhJ109YXJlYQogICAgc2NlbmU9c2NlbmVzLnZhbGlkYXRlKHNjZW5lKQogICAgcmdiPXR1cGxlKGJ5dGVzLmZyb21oZXgoc2NlbmVbJ2NvbG9yJ11bMTpdKSkgaWYgJ2NvbG9yJyBpbiBzY2VuZSBlbHNlIE5vbmUKICAgIHNoYXJlZD1hd2FpdCBicmlkZ2Vfb3Jfbm9uZSgnc2NlbmUnLHNjZW5lKQogICAgaWYgc2hhcmVkIGlzIG5vdCBOb25lOiByZXR1cm4gc2hhcmVkCiAgICBhc3luYyBkZWYgcnVuKHNwZWFrZXIpOgogICAgICAgIHRhcmdldD1NT0RFU1ttb2RlXSBpZiBtb2RlIGlzIG5vdCBOb25lIGVsc2Ugc3BlYWtlci5saWdodC5wYXR0ZXJuCiAgICAgICAgaWYgdGFyZ2V0IG5vdCBpbiBzcGVha2VyLmxpZ2h0LnBhdHRlcm5fYnJpZ2h0bmVzczoKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcignVGhlIHNwZWFrZXIgZGlkIG5vdCByZXBvcnQgdGhpcyBsaWdodGluZyBtb2RlLicpCiAgICAgICAgY29sb3I9c3BlYWtlci5saWdodC5jb2xvcnMuZ2V0KHRhcmdldCwoKSkKICAgICAgICBpZiByZ2IgaXMgbm90IE5vbmUgYW5kIChsZW4oY29sb3IpIT00IG9yIGNvbG9yWzBdIT0weGMwKToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcignVGhlIHNwZWFrZXIgZGlkIG5vdCByZXBvcnQgY3VzdG9tIFJHQiBzdXBwb3J0IGZvciB0aGlzIG1vZGUuJykKICAgICAgICBpZiBtb2RlIGlzIG5vdCBOb25lIGFuZCB0YXJnZXQhPXNwZWFrZXIubGlnaHQucGF0dGVybjogYXdhaXQgc3BlYWtlci5zZXRfcGF0dGVybih0YXJnZXQpCiAgICAgICAgaWYgcmdiIGlzIG5vdCBOb25lOiBhd2FpdCBzcGVha2VyLnNldF9jb2xvcih0YXJnZXQsKDB4YzAsKnJnYikpCiAgICAgICAgaWYgYnJpZ2h0bmVzcyBpcyBub3QgTm9uZTogYXdhaXQgc3BlYWtlci5zZXRfYnJpZ2h0bmVzcyhicmlnaHRuZXNzKQogICAgICAgIGlmIGR5bmFtaWNzIGlzIG5vdCBOb25lOiBhd2FpdCBzcGVha2VyLnNldF9keW5hbWljcyhkeW5hbWljcykKICAgICAgICBpZiBhcmVhIGlzIG5vdCBOb25lOiBhd2FpdCBzcGVha2VyLnNldF9lbGVtZW50KGFyZWEpCiAgICAgICAgaWYgZW5hYmxlZCBpcyBub3QgTm9uZTogYXdhaXQgc3BlYWtlci5zZXRfc3dpdGNoKGVuYWJsZWQpCiAgICAgICAgcmV0dXJuIHsnY29uZmlybWVkJzpUcnVlLCdsaWdodGluZyc6YXNkaWN0KHNwZWFrZXIubGlnaHQpfQogICAgcmV0dXJuIGF3YWl0IHdpdGhfc3BlYWtlcihydW4pCgpAbWNwLnRvb2woKQphc3luYyBkZWYgY29tcHV0ZXJfdm9sdW1lX3N0YXR1cygpIC0+IGRpY3Q6CiAgICAiIiJSZWFkIHRoZSBXaW5kb3dzIGNvbXB1dGVyLW91dHB1dCB2b2x1bWUgZm9yIHRoZSBBdXJhIFN0dWRpbyA1IGVuZHBvaW50LiBUaGlzIGlzIG5vdCBzcGVha2VyIGhhcmR3YXJlIHZvbHVtZSBhbmQgZG9lcyBub3QgYWZmZWN0IHBob25lIEJsdWV0b290aCBwbGF5YmFjay4iIiIKICAgIHN0YXRlPWF3YWl0IGFzeW5jaW8udG9fdGhyZWFkKENvbXB1dGVyVm9sdW1lKCkucmVhZCkKICAgIHJldHVybiB7J2RldmljZV9uYW1lJzpzdGF0ZS5kZXZpY2VfbmFtZSwncGVyY2VudCc6c3RhdGUucGVyY2VudCwnbXV0ZWQnOnN0YXRlLm11dGVkLAogICAgICAgICAgICAnc2NvcGUnOid3aW5kb3dzX2NvbXB1dGVyX291dHB1dCd9CgpAbWNwLnRvb2woKQphc3luYyBkZWYgc2V0X2NvbXB1dGVyX3ZvbHVtZShwZXJjZW50OiBpbnQgfCBOb25lID0gTm9uZSwgbXV0ZWQ6IGJvb2wgfCBOb25lID0gTm9uZSkgLT4gZGljdDoKICAgICIiIlNldCBXaW5kb3dzIGNvbXB1dGVyLW91dHB1dCB2b2x1bWUgKDAtMTAwKSBhbmQvb3IgbXV0ZSBmb3IgdGhlIEF1cmEgU3R1ZGlvIDUgZW5kcG9pbnQsIHdpdGggcmVhZC1iYWNrLiBEb2VzIG5vdCBhZmZlY3QgcGhvbmUgQmx1ZXRvb3RoIHBsYXliYWNrLiIiIgogICAgaWYgcGVyY2VudCBpcyBOb25lIGFuZCBtdXRlZCBpcyBOb25lOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ1Byb3ZpZGUgcGVyY2VudCwgbXV0ZWQsIG9yIGJvdGguJykKICAgIGlmIHBlcmNlbnQgaXMgbm90IE5vbmUgYW5kICh0eXBlKHBlcmNlbnQpIGlzIG5vdCBpbnQgb3Igbm90IDAgPD0gcGVyY2VudCA8PSAxMDApOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ3BlcmNlbnQgbXVzdCBiZSBhbiBpbnRlZ2VyIDAtMTAwJykKICAgIGlmIG11dGVkIGlzIG5vdCBOb25lIGFuZCB0eXBlKG11dGVkKSBpcyBub3QgYm9vbDoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdtdXRlZCBtdXN0IGJlIGEgYm9vbGVhbicpCiAgICBkZWYgcnVuKCk6CiAgICAgICAgY29udHJvbGxlcj1Db21wdXRlclZvbHVtZSgpCiAgICAgICAgc3RhdGU9Y29udHJvbGxlci5yZWFkKCkKICAgICAgICBpZiBwZXJjZW50IGlzIG5vdCBOb25lOgogICAgICAgICAgICBzdGF0ZT1jb250cm9sbGVyLnNldF9wZXJjZW50KHBlcmNlbnQpCiAgICAgICAgaWYgbXV0ZWQgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIHN0YXRlPWNvbnRyb2xsZXIuc2V0X211dGVkKG11dGVkKQogICAgICAgIHJldHVybiBzdGF0ZQogICAgc3RhdGU9YXdhaXQgYXN5bmNpby50b190aHJlYWQocnVuKQogICAgcmV0dXJuIHsnY29uZmlybWVkJzpUcnVlLCdkZXZpY2VfbmFtZSc6c3RhdGUuZGV2aWNlX25hbWUsJ3BlcmNlbnQnOnN0YXRlLnBlcmNlbnQsCiAgICAgICAgICAgICdtdXRlZCc6c3RhdGUubXV0ZWQsJ3Njb3BlJzond2luZG93c19jb21wdXRlcl9vdXRwdXQnfQoKQG1jcC50b29sKCkKYXN5bmMgZGVmIHNldF9lcXVhbGl6ZXIoZ2FpbnNfZGI6IGxpc3RbZmxvYXRdKSAtPiBkaWN0OgogICAgIiIiU2V0IHNldmVuIEVRIGdhaW5zIGluIGZyZXF1ZW5jeSBvcmRlciAoMTI1IEh6IHRocm91Z2ggOCBrSHopLCBlYWNoIGZyb20gLTYgdG8gKzYgZEIuIFRoaXMgd3JpdGVzIHRoZSBzcGVha2VyJ3MgY3VzdG9tIEVRLiIiIgogICAgaWYgbm90IGlzaW5zdGFuY2UoZ2FpbnNfZGIsKGxpc3QsdHVwbGUpKSBvciBsZW4oZ2FpbnNfZGIpIT03IG9yIGFueSgKICAgICAgICAgICAgaXNpbnN0YW5jZSh2LGJvb2wpIG9yIG5vdCBpc2luc3RhbmNlKHYsKGludCxmbG9hdCkpCiAgICAgICAgICAgIG9yIG5vdCBtYXRoLmlzZmluaXRlKHYpIG9yIG5vdCAtNiA8PSB2IDw9IDYgZm9yIHYgaW4gZ2FpbnNfZGIpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ1Byb3ZpZGUgZXhhY3RseSBzZXZlbiBnYWlucyBiZXR3ZWVuIC02IGFuZCArNiBkQi4nKQogICAgc2hhcmVkPWF3YWl0IGJyaWRnZV9vcl9ub25lKCdlcXVhbGl6ZXInLGxpc3QoZ2FpbnNfZGIpKQogICAgaWYgc2hhcmVkIGlzIG5vdCBOb25lOiByZXR1cm4gc2hhcmVkCiAgICBhc3luYyBkZWYgcnVuKHNwZWFrZXIpOgogICAgICAgIGF3YWl0IHNwZWFrZXIucmVhZF9lcXVhbGl6ZXIoKQogICAgICAgIGJhbmRzPWF3YWl0IHNwZWFrZXIuc2V0X2VxdWFsaXplcihnYWluc19kYikKICAgICAgICByZXR1cm4geydjb25maXJtZWQnOlRydWUsJ2JhbmRzJzpbeydmcmVxdWVuY3lfaHonOmJbMF0sJ2dhaW5fZGInOmJbMV19IGZvciBiIGluIGJhbmRzXX0KICAgIHJldHVybiBhd2FpdCB3aXRoX3NwZWFrZXIocnVuKQoKQG1jcC50b29sKCkKYXN5bmMgZGVmIGFwcGx5X2VxdWFsaXplcl9wcmVzZXQobmFtZTogTGl0ZXJhbFsnYmFsYW5jZWQnLCdwb3AnLCdyb2NrJywndm9jYWwnLCdyZWxheGVkJywnYmFzcyddKSAtPiBkaWN0OgogICAgIiIiQXBwbHkgYSBzdWdnZXN0ZWQgbG9jYWwgRVEgY3VydmU7IHRoZXNlIGFyZSBjdXN0b20gc3VnZ2VzdGlvbnMsIG5vdCBvZmZpY2lhbCBtYW51ZmFjdHVyZXIgcHJlc2V0cy4iIiIKICAgIHByZXNldHNfbWFwPXsnYmFsYW5jZWQnOiflnYfooaEnLCdwb3AnOifmtYHooYwnLCdyb2NrJzon5pGH5ruaJywndm9jYWwnOifkurrlo7AnLCdyZWxheGVkJzon6L276Z+z5LmQJywnYmFzcyc6J+S9jumikeWinuW8uid9CiAgICBpZiBuYW1lIG5vdCBpbiBwcmVzZXRzX21hcDogcmFpc2UgVmFsdWVFcnJvcignVW5rbm93biBlcXVhbGl6ZXIgcHJlc2V0JykKICAgIGtleT1wcmVzZXRzX21hcFtuYW1lXQogICAgcmV0dXJuIGF3YWl0IHNldF9lcXVhbGl6ZXIobGlzdChSRUNPTU1FTkRFRFtrZXldKSkKCkBtY3AudG9vbCgpCmFzeW5jIGRlZiBzZXRfYXV0b19zdGFuZGJ5KG1pbnV0ZXM6IExpdGVyYWxbMCwxMCw2MCwxMjAsMjQwXSkgLT4gZGljdDoKICAgICIiIlNldCBhdXRvLXN0YW5kYnkgYWZ0ZXIgMTAvNjAvMTIwLzI0MCBtaW51dGVzOyAwIG1lYW5zIG5ldmVyLiIiIgogICAgaWYgdHlwZShtaW51dGVzKSBpcyBub3QgaW50IG9yIG1pbnV0ZXMgbm90IGluICgwLDEwLDYwLDEyMCwyNDApOiByYWlzZSBWYWx1ZUVycm9yKCdVbnN1cHBvcnRlZCBzdGFuZGJ5IHRpbWUnKQogICAgc2hhcmVkPWF3YWl0IGJyaWRnZV9vcl9ub25lKCdzdGFuZGJ5JyxtaW51dGVzKjYwKQogICAgaWYgc2hhcmVkIGlzIG5vdCBOb25lOiByZXR1cm4gc2hhcmVkCiAgICBhc3luYyBkZWYgcnVuKHNwZWFrZXIpOgogICAgICAgIHNldHRpbmcsXz1hd2FpdCBzcGVha2VyLnNldF9zdGFuZGJ5KG1pbnV0ZXMqNjApCiAgICAgICAgcmV0dXJuIHsnY29uZmlybWVkJzpUcnVlLCdhdXRvX3N0YW5kYnlfc2Vjb25kcyc6c2V0dGluZ30KICAgIHJldHVybiBhd2FpdCB3aXRoX3NwZWFrZXIocnVuKQoKQG1jcC50b29sKCkKYXN5bmMgZGVmIHNhdmVfbGlnaHRpbmdfd29yayhuYW1lOiBzdHIsIHN0ZXBzOiBsaXN0W2RpY3RdKSAtPiBkaWN0OgogICAgIiIiU2F2ZSBhIG5hbWVkIGxpZ2h0aW5nIHdvcmsgbG9jYWxseS4gRWFjaCBzdGVwIGhhcyBzZWNvbmRzICgyLTM2MDApIGFuZCBzY2VuZSBmaWVsZHMgbW9kZSwgY29sb3IgKCNSUkdHQkIpLCBicmlnaHRuZXNzLCBkeW5hbWljcywgYXJlYSwgZW5hYmxlZC4gTm8gZXhpc3RpbmcgbmFtZSBpcyBvdmVyd3JpdHRlbi4iIiIKICAgIHdvcms9c2NlbmVzLnZhbGlkYXRlX3dvcmsoeyduYW1lJzpuYW1lLCdzdGVwcyc6c3RlcHN9KTsgd29ya3M9c2NlbmVzLmxvYWQoKQogICAgaWYgYW55KHdbJ25hbWUnXS5jYXNlZm9sZCgpPT13b3JrWyduYW1lJ10uY2FzZWZvbGQoKSBmb3IgdyBpbiB3b3Jrcyk6IHJhaXNlIFZhbHVlRXJyb3IoJ0Egd29yayB3aXRoIHRoYXQgbmFtZSBhbHJlYWR5IGV4aXN0cycpCiAgICBzY2VuZXMuc3RvcmUod29ya3MrW3dvcmtdKQogICAgcmV0dXJuIHsnc2F2ZWQnOlRydWUsJ3dvcmsnOndvcmssJ25vdGUnOidVc2UgUmVmcmVzaCBXb3JrcyBpbiB0aGUgZGVza3RvcCBhcHAgdG8gdXBkYXRlIHRoZSBsaXN0LiBEZXZpY2UgY2FwYWJpbGl0eSBpcyBjaGVja2VkIHdoZW4gYXBwbGllZC4nfQoKQG1jcC50b29sKCkKYXN5bmMgZGVmIGxpc3RfbGlnaHRpbmdfd29ya3MoKSAtPiBkaWN0OgogICAgIiIiTGlzdCBzYXZlZCBsb2NhbCBsaWdodGluZyB3b3JrcyBhbmQgYnVpbHQtaW4gc2NlbmUgc3VnZ2VzdGlvbnMuIiIiCiAgICByZXR1cm4geyd3b3Jrcyc6c2NlbmVzLmxvYWQoKSwnYnVpbHRpbnMnOnNjZW5lcy5CVUlMVElOU30KCkBtY3AudG9vbCgpCmFzeW5jIGRlZiBwbGF5X2xpZ2h0aW5nX3dvcmsobmFtZTogc3RyKSAtPiBkaWN0OgogICAgIiIiU3RhcnQgYSBsb2NhbGx5IHNhdmVkIGxpZ2h0aW5nIHdvcmsgaW4gdGhlIGNvbm5lY3RlZCBkZXNrdG9wIGFwcC4gUmVxdWlyZXMgYXBwIG9wZW4gYW5kIGNvbm5lY3RlZDsgcGxheWJhY2sgaXMgYXN5bmNocm9ub3VzLiIiIgogICAgaWYgbm90IGlzaW5zdGFuY2UobmFtZSxzdHIpOiByYWlzZSBWYWx1ZUVycm9yKCdMaWdodGluZyB3b3JrIG5vdCBmb3VuZCcpCiAgICB3b3JrPW5leHQoKHcgZm9yIHcgaW4gc2NlbmVzLmxvYWQoKSBpZiB3WyduYW1lJ10uY2FzZWZvbGQoKT09bmFtZS5zdHJpcCgpLmNhc2Vmb2xkKCkpLE5vbmUpCiAgICBpZiBub3Qgd29yazogcmFpc2UgVmFsdWVFcnJvcignTGlnaHRpbmcgd29yayBub3QgZm91bmQnKQogICAgcmVzdWx0PWF3YWl0IGFzeW5jaW8udG9fdGhyZWFkKGJyaWRnZS5jYWxsLCdwbGF5X3dvcmsnLHdvcmspCiAgICBpZiByZXN1bHQgaXMgTm9uZTogcmFpc2UgUnVudGltZUVycm9yKCdPcGVuIHRoZSBkZXNrdG9wIGFwcCBhbmQgY29ubmVjdCB0aGUgc3BlYWtlciBmaXJzdCcpCiAgICByZXR1cm4gcmVzdWx0CgpAbWNwLnRvb2woKQphc3luYyBkZWYgc2hvd19hZ2VudF9zdGF0dXMoc3RhdHVzOiBMaXRlcmFsWyd3b3JraW5nJywnd2FpdGluZycsJ2RvbmUnLCdlcnJvciddKSAtPiBkaWN0OgogICAgIiIiU2V0IGEgbGlnaHRpbmcgc2NlbmUgZm9yIGFuIGV4cGxpY2l0bHkgc3VwcGxpZWQgYWdlbnQgc3RhdHVzLiBUaGlzIGRvZXMgbm90IGF1dG9tYXRpY2FsbHkgb2JzZXJ2ZSBDb2RleCB0YXNrcy4iIiIKICAgIGlmIG5vdCBpc2luc3RhbmNlKHN0YXR1cyxzdHIpIG9yIHN0YXR1cyBub3QgaW4gc2NlbmVzLkFHRU5UX1NUQVRFUzogcmFpc2UgVmFsdWVFcnJvcignVW5rbm93biBhZ2VudCBzdGF0dXMnKQogICAgc2NlbmU9eyoqc2NlbmVzLkJVSUxUSU5TW3NjZW5lcy5BR0VOVF9TVEFURVNbc3RhdHVzXV0sJ2VuYWJsZWQnOlRydWV9CiAgICBzaGFyZWQ9YXdhaXQgYnJpZGdlX29yX25vbmUoJ3NjZW5lJyxzY2VuZSkKICAgIGlmIHNoYXJlZCBpcyBub3QgTm9uZTogcmV0dXJuIHsnc3RhdHVzJzpzdGF0dXMsKipzaGFyZWR9CiAgICBhc3luYyBkZWYgcnVuKHNwZWFrZXIpOiByZXR1cm4geydzdGF0dXMnOnN0YXR1cywqKmF3YWl0IGFwcGx5X3NjZW5lKHNwZWFrZXIsc2NlbmUpfQogICAgcmV0dXJuIGF3YWl0IHdpdGhfc3BlYWtlcihydW4pCgpAbWNwLnRvb2woKQphc3luYyBkZWYgc3R1ZGlvX3N0YXR1cygpIC0+IGRpY3Q6CiAgICAiIiJSZWFkIGRlc2t0b3AgbXVzaWMvc2NyZWVuIG1vZGUgc3RhdHVzIGFuZCBjdXJyZW50IG1lZGlhIG1ldGFkYXRhIGlmIG11c2ljIG1vZGUgaXMgcnVubmluZy4iIiIKICAgIHJlc3VsdD1hd2FpdCBhc3luY2lvLnRvX3RocmVhZChicmlkZ2UuY2FsbCwnc3R1ZGlvX3N0YXRlJykKICAgIGlmIHJlc3VsdCBpcyBOb25lOiByYWlzZSBSdW50aW1lRXJyb3IoJ09wZW4gdGhlIGRlc2t0b3AgYXBwIGZpcnN0JykKICAgIHJldHVybiByZXN1bHQKCkBtY3AudG9vbCgpCmFzeW5jIGRlZiBzZXRfYXV0b21hdGljX21vZGUobW9kZTogTGl0ZXJhbFsnbXVzaWMnLCdzY3JlZW4nLCdzdG9wJ10pIC0+IGRpY3Q6CiAgICAiIiJTdGFydCBvciBzdG9wIGRlc2t0b3AgYXV0b21hdGljIG1vZGUgYXQgdGhlIHVzZXIncyBleHBsaWNpdCByZXF1ZXN0LiBNdXNpYyB1c2VzIHRoZSBzb3VyY2Ugc2VsZWN0ZWQgaW4gdGhlIGFwcCAoc3lzdGVtIG91dHB1dCBvciBtaWNyb3Bob25lKTsgc2NyZWVuIHJlYWRzIHByaW1hcnkgZGlzcGxheS4gQm90aCBydW4gbG9jYWxseSBhbmQgbmVlZCBhcHAgb3BlbiBhbmQgc3BlYWtlciBjb25uZWN0ZWQuIiIiCiAgICBhY3Rpb25zPXsnbXVzaWMnOidtdXNpY19zdGFydCcsJ3NjcmVlbic6J3NjcmVlbl9zdGFydCcsJ3N0b3AnOidhdXRvbWF0aWNfc3RvcCd9CiAgICBpZiBub3QgaXNpbnN0YW5jZShtb2RlLHN0cikgb3IgbW9kZSBub3QgaW4gYWN0aW9uczogcmFpc2UgVmFsdWVFcnJvcignVW5rbm93biBhdXRvbWF0aWMgbW9kZScpCiAgICByZXN1bHQ9YXdhaXQgYXN5bmNpby50b190aHJlYWQoYnJpZGdlLmNhbGwsYWN0aW9uc1ttb2RlXSkKICAgIGlmIHJlc3VsdCBpcyBOb25lOiByYWlzZSBSdW50aW1lRXJyb3IoJ09wZW4gdGhlIGRlc2t0b3AgYXBwIGZpcnN0JykKICAgIHJldHVybiByZXN1bHQKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtY3AucnVuKHRyYW5zcG9ydD0nc3RkaW8nKQo=
+"""Local stdio MCP server for user-directed Aura Studio 5 control.
+
+The server opens a short BLE session per tool call. Disconnect the desktop
+controller first if it owns the speaker's control connection.
+"""
+import asyncio
+import math
+from dataclasses import asdict
+from typing import Literal
+from mcp.server.fastmcp import FastMCP
+from transport import AuraSession
+from presets import RECOMMENDED
+import bridge
+import scenes
+from control import apply_scene
+from volume import ComputerVolume
+
+mcp = FastMCP('Aura Studio Companion')
+lock = asyncio.Lock()
+MODES = {'ocean':16, 'aurora':17, 'blossom':18, 'sunrise':19, 'fireplace':20, 'solid':21}
+
+DESKTOP_NOT_CONNECTED='请先在桌面应用连接音响'
+
+async def bridge_or_none(action,payload=None):
+    """Desktop result, or None when no desktop session can serve it.
+
+    A desktop app that is open but not connected must not block the
+    direct BLE path: nothing was executed, so falling back is safe.
+    """
+    try:
+        return await asyncio.to_thread(bridge.call,action,payload)
+    except RuntimeError as exc:
+        if str(exc)==DESKTOP_NOT_CONNECTED:
+            return None
+        raise
+
+async def with_speaker(operation):
+    async with lock:
+        speaker=AuraSession()
+        try:
+            await speaker.connect()
+            return await operation(speaker)
+        finally:
+            await speaker.close()
+
+@mcp.tool()
+async def speaker_status() -> dict:
+    """Read lighting, seven-band EQ and auto-standby from the connected speaker."""
+    shared=await bridge_or_none('remote_status')
+    if shared is not None: return shared
+    async def run(speaker):
+        warnings=[]; equalizer=[]; standby=None
+        try:
+            bands=await speaker.read_equalizer()
+            equalizer=[{'frequency_hz':v[0],'gain_db':v[1]} for v in bands]
+        except Exception as exc:
+            warnings.append('均衡器读取失败：'+str(exc))
+        try:
+            standby,_=await speaker.read_standby()
+        except Exception as exc:
+            warnings.append('自动待机读取失败：'+str(exc))
+        return {'model':'Aura Studio 5','lighting':asdict(speaker.light),
+                'equalizer':equalizer,'auto_standby_seconds':standby,
+                'warnings':warnings}
+    return await with_speaker(run)
+
+@mcp.tool()
+async def set_lighting(enabled: bool | None = None, mode: Literal['ocean','aurora','blossom','sunrise','fireplace','solid'] | None = None,
+                       brightness: int | None = None, color_hex: str | None = None,
+                       dynamics: Literal[1,2,3] | None = None, area: Literal[1,2,3] | None = None) -> dict:
+    """Set requested lighting fields. Brightness 0-100; RGB color is #RRGGBB; dynamics are low/medium/high; area is all/core/projection. Omit fields to keep them."""
+    if all(v is None for v in (enabled,mode,brightness,color_hex,dynamics,area)):
+        raise ValueError('Provide at least one lighting field.')
+    scene={}
+    if enabled is not None: scene['enabled']=enabled
+    if mode is not None: scene['mode']=mode
+    if brightness is not None: scene['brightness']=brightness
+    if color_hex is not None: scene['color']=color_hex
+    if dynamics is not None: scene['dynamics']=dynamics
+    if area is not None: scene['area']=area
+    scene=scenes.validate(scene)
+    rgb=tuple(bytes.fromhex(scene['color'][1:])) if 'color' in scene else None
+    shared=await bridge_or_none('scene',scene)
+    if shared is not None: return shared
+    async def run(speaker):
+        target=MODES[mode] if mode is not None else speaker.light.pattern
+        if target not in speaker.light.pattern_brightness:
+            raise ValueError('The speaker did not report this lighting mode.')
+        color=speaker.light.colors.get(target,())
+        if rgb is not None and (len(color)!=4 or color[0]!=0xc0):
+            raise ValueError('The speaker did not report custom RGB support for this mode.')
+        if mode is not None and target!=speaker.light.pattern: await speaker.set_pattern(target)
+        if rgb is not None: await speaker.set_color(target,(0xc0,*rgb))
+        if brightness is not None: await speaker.set_brightness(brightness)
+        if dynamics is not None: await speaker.set_dynamics(dynamics)
+        if area is not None: await speaker.set_element(area)
+        if enabled is not None: await speaker.set_switch(enabled)
+        return {'confirmed':True,'lighting':asdict(speaker.light)}
+    return await with_speaker(run)
+
+@mcp.tool()
+async def computer_volume_status() -> dict:
+    """Read the Windows computer-output volume for the Aura Studio 5 endpoint. This is not speaker hardware volume and does not affect phone Bluetooth playback."""
+    state=await asyncio.to_thread(ComputerVolume().read)
+    return {'device_name':state.device_name,'percent':state.percent,'muted':state.muted,
+            'scope':'windows_computer_output'}
+
+@mcp.tool()
+async def set_computer_volume(percent: int | None = None, muted: bool | None = None) -> dict:
+    """Set Windows computer-output volume (0-100) and/or mute for the Aura Studio 5 endpoint, with read-back. Does not affect phone Bluetooth playback."""
+    if percent is None and muted is None:
+        raise ValueError('Provide percent, muted, or both.')
+    if percent is not None and (type(percent) is not int or not 0 <= percent <= 100):
+        raise ValueError('percent must be an integer 0-100')
+    if muted is not None and type(muted) is not bool:
+        raise ValueError('muted must be a boolean')
+    def run():
+        controller=ComputerVolume()
+        state=controller.read()
+        if percent is not None:
+            state=controller.set_percent(percent)
+        if muted is not None:
+            state=controller.set_muted(muted)
+        return state
+    state=await asyncio.to_thread(run)
+    return {'confirmed':True,'device_name':state.device_name,'percent':state.percent,
+            'muted':state.muted,'scope':'windows_computer_output'}
+
+@mcp.tool()
+async def set_equalizer(gains_db: list[float]) -> dict:
+    """Set seven EQ gains in frequency order (125 Hz through 8 kHz), each from -6 to +6 dB. This writes the speaker's custom EQ."""
+    if not isinstance(gains_db,(list,tuple)) or len(gains_db)!=7 or any(
+            isinstance(v,bool) or not isinstance(v,(int,float))
+            or not math.isfinite(v) or not -6 <= v <= 6 for v in gains_db):
+        raise ValueError('Provide exactly seven gains between -6 and +6 dB.')
+    shared=await bridge_or_none('equalizer',list(gains_db))
+    if shared is not None: return shared
+    async def run(speaker):
+        await speaker.read_equalizer()
+        bands=await speaker.set_equalizer(gains_db)
+        return {'confirmed':True,'bands':[{'frequency_hz':b[0],'gain_db':b[1]} for b in bands]}
+    return await with_speaker(run)
+
+@mcp.tool()
+async def apply_equalizer_preset(name: Literal['balanced','pop','rock','vocal','relaxed','bass']) -> dict:
+    """Apply a suggested local EQ curve; these are custom suggestions, not official manufacturer presets."""
+    presets_map={'balanced':'均衡','pop':'流行','rock':'摇滚','vocal':'人声','relaxed':'轻音乐','bass':'低频增强'}
+    if name not in presets_map: raise ValueError('Unknown equalizer preset')
+    key=presets_map[name]
+    return await set_equalizer(list(RECOMMENDED[key]))
+
+@mcp.tool()
+async def set_auto_standby(minutes: Literal[0,10,60,120,240]) -> dict:
+    """Set auto-standby after 10/60/120/240 minutes; 0 means never."""
+    if type(minutes) is not int or minutes not in (0,10,60,120,240): raise ValueError('Unsupported standby time')
+    shared=await bridge_or_none('standby',minutes*60)
+    if shared is not None: return shared
+    async def run(speaker):
+        setting,_=await speaker.set_standby(minutes*60)
+        return {'confirmed':True,'auto_standby_seconds':setting}
+    return await with_speaker(run)
+
+@mcp.tool()
+async def save_lighting_work(name: str, steps: list[dict]) -> dict:
+    """Save a named lighting work locally. Each step has seconds (2-3600) and scene fields mode, color (#RRGGBB), brightness, dynamics, area, enabled. No existing name is overwritten."""
+    work=scenes.validate_work({'name':name,'steps':steps}); works=scenes.load()
+    if any(w['name'].casefold()==work['name'].casefold() for w in works): raise ValueError('A work with that name already exists')
+    scenes.store(works+[work])
+    return {'saved':True,'work':work,'note':'Use Refresh Works in the desktop app to update the list. Device capability is checked when applied.'}
+
+@mcp.tool()
+async def list_lighting_works() -> dict:
+    """List saved local lighting works and built-in scene suggestions."""
+    return {'works':scenes.load(),'builtins':scenes.BUILTINS}
+
+@mcp.tool()
+async def play_lighting_work(name: str) -> dict:
+    """Start a locally saved lighting work in the connected desktop app. Requires app open and connected; playback is asynchronous."""
+    if not isinstance(name,str): raise ValueError('Lighting work not found')
+    work=next((w for w in scenes.load() if w['name'].casefold()==name.strip().casefold()),None)
+    if not work: raise ValueError('Lighting work not found')
+    result=await asyncio.to_thread(bridge.call,'play_work',work)
+    if result is None: raise RuntimeError('Open the desktop app and connect the speaker first')
+    return result
+
+@mcp.tool()
+async def show_agent_status(status: Literal['working','waiting','done','error']) -> dict:
+    """Set a lighting scene for an explicitly supplied agent status. This does not automatically observe Codex tasks."""
+    if not isinstance(status,str) or status not in scenes.AGENT_STATES: raise ValueError('Unknown agent status')
+    scene={**scenes.BUILTINS[scenes.AGENT_STATES[status]],'enabled':True}
+    shared=await bridge_or_none('scene',scene)
+    if shared is not None: return {'status':status,**shared}
+    async def run(speaker): return {'status':status,**await apply_scene(speaker,scene)}
+    return await with_speaker(run)
+
+@mcp.tool()
+async def studio_status() -> dict:
+    """Read desktop music/screen mode status and current media metadata if music mode is running."""
+    result=await asyncio.to_thread(bridge.call,'studio_state')
+    if result is None: raise RuntimeError('Open the desktop app first')
+    return result
+
+@mcp.tool()
+async def set_automatic_mode(mode: Literal['music','screen','stop']) -> dict:
+    """Start or stop desktop automatic mode at the user's explicit request. Music uses the source selected in the app (system output or microphone); screen reads primary display. Both run locally and need app open and speaker connected."""
+    actions={'music':'music_start','screen':'screen_start','stop':'automatic_stop'}
+    if not isinstance(mode,str) or mode not in actions: raise ValueError('Unknown automatic mode')
+    result=await asyncio.to_thread(bridge.call,actions[mode])
+    if result is None: raise RuntimeError('Open the desktop app first')
+    return result
+
+if __name__ == '__main__':
+    mcp.run(transport='stdio')
