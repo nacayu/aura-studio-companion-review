@@ -1,1 +1,15 @@
-X19weWNhY2hlX18vCioucHljCmJ1aWxkLwpidWlsZC1xdC8KZGlzdC8KcmVzZWFyY2gvCnJlbGVhc2UtcHJldmlldy8KcmVsZWFzZS12Ki8KKi1wcmV2aWV3LnppcAoudmVudi8KKi5zcGVjCiMgRWFybGllciBsb2NhbCBwcm90b3R5cGVzLCByZXRhaW5lZCBvdXRzaWRlIHRoZSBzaGFyZWQgcHJvZHVjdC4KL2F1cmFfY29udHJvbGxlci5weQovbGlnaHRfdGVzdC5weQoudmVudi1hdWRpdC8K
+__pycache__/
+*.pyc
+build/
+build-qt/
+dist/
+research/
+release-preview/
+release-v*/
+*-preview.zip
+.venv/
+*.spec
+# Earlier local prototypes, retained outside the shared product.
+/aura_controller.py
+/light_test.py
+.venv-audit/
